@@ -1,0 +1,45 @@
+{
+ "date": "2026-11-28",
+ "title": "Women's International Friendly",
+ "note": "Goles con un modelo de Poisson sobre los últimos 10 partidos (los recientes pesan más), mezclado con las cuotas del mercado; córners y tarjetas con los últimos 6 que tienen estadísticas. Cada probabilidad se corrige con el historial de aciertos de ese mercado. Sin datos de árbitros.",
+ "matches": [
+  {
+   "comp": "Women's International Friendly",
+   "id": "401921575",
+   "time": "01:55",
+   "home": "Japan",
+   "away": "Brazil",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: JPN 4G 2E 4P · BRA 7G 1E 2P",
+   "picks": [
+    {
+     "market": "Japan o empate",
+     "prob": 71,
+     "conf": "alta",
+     "why": "Japan: 2,5 goles a favor y 1,3 en contra; Brazil: 2,3 y 1,1; el mercado da 41 % a Japan; cara a cara: BRA domina 3-2",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 60,
+     "conf": "media",
+     "why": "Se esperan 3,2 goles; más de 2,5 en 7 de 10 de Japan y 7 de 10 de Brazil",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 57,
+     "conf": "media",
+     "why": "Goles esperados: Japan 1,8, Brazil 1,5",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    }
+   ]
+  }
+ ]
+}
