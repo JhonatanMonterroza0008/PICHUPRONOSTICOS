@@ -1,0 +1,688 @@
+{
+ "date": "2026-11-30",
+ "sport": "nba",
+ "title": "NBA, 7 partidos",
+ "note": "Jugadores: líneas reales de una casa de apuestas (DraftKings, vía ESPN; en Rushbet suelen ser iguales o variar medio punto), mezclando sus últimos 10 partidos con la cuota. Si un partido aún no tiene líneas, el umbral es propio. Hándicap, total y cuotas: líneas de una casa de apuestas tomadas el día del partido. Cada probabilidad se corrige con el historial de aciertos de ese mercado.",
+ "matches": [
+  {
+   "comp": "NBA",
+   "id": "401910061",
+   "time": "21:00",
+   "home": "Charlotte Hornets",
+   "away": "Washington Wizards",
+   "score": null,
+   "meta": "hora UTC−3 · CHA 4-14 · WSH 7-13 · Bajas: Dennis Schroder, Kon Knueppel, Tristan Vukcevic, Reece Beekman, Justin Champagnie, Jamir Watkins",
+   "picks": [
+    {
+     "market": "Gana Hornets (cuota 1.71)",
+     "prob": 51,
+     "conf": "media",
+     "why": "52 % según el modelo de ESPN y 56 % según las cuotas",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Total: más de 214.5 puntos (cuota 1.91)",
+     "prob": 57,
+     "conf": "media",
+     "why": "Total esperado 225; lo superaron Hornets en 6 de 10 y Wizards en 6 de 10",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "AJ Dybantsa 16+ puntos (cuota 1.85)",
+     "prob": 63,
+     "conf": "media",
+     "why": "Línea de la casa 15,5; llegó a 16 en 8 de sus últimos 10; promedia 17,1; el mercado da 51 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Anthony Davis 22+ puntos (cuota 1.90)",
+     "prob": 62,
+     "conf": "media",
+     "why": "Línea de la casa 21,5; llegó a 22 en 8 de sus últimos 10; promedia 27,4; el mercado da 49 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Anthony Davis menos de 2.5 asistencias (cuota 1.51)",
+     "prob": 60,
+     "conf": "media",
+     "why": "Línea de la casa 2,5; llegó a 3 en 4 de sus últimos 10; promedia 2,0; el mercado da 38 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "AJ Dybantsa menos de 1.5 triples (cuota 1.50)",
+     "prob": 60,
+     "conf": "media",
+     "why": "Línea de la casa 1,5; llegó a 2 en 4 de sus últimos 10; promedia 1,1; el mercado da 38 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Anthony Davis 10+ rebotes (cuota 1.84)",
+     "prob": 57,
+     "conf": "media",
+     "why": "Línea de la casa 9,5; llegó a 10 en 7 de sus últimos 10; promedia 10,8; el mercado da 51 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "NBA",
+   "id": "401910062",
+   "time": "21:00",
+   "home": "Detroit Pistons",
+   "away": "Denver Nuggets",
+   "score": null,
+   "meta": "hora UTC−3 · DET 12-7 · DEN 11-7 · Bajas: Duncan Robinson, Jalen Duren, Cade Cunningham, Ebuka Okorie, Taurean Prince",
+   "picks": [
+    {
+     "market": "Gana Pistons",
+     "prob": 55,
+     "conf": "media",
+     "why": "58 % según el modelo de ESPN",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Daniss Jenkins 10+ puntos",
+     "prob": 83,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 15,7",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Christian Braun 10+ puntos",
+     "prob": 83,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 14,4",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Jamal Murray 20+ puntos",
+     "prob": 75,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 27,3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ausar Thompson 4+ asistencias",
+     "prob": 81,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 6,2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Nikola Jokic 6+ asistencias",
+     "prob": 73,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 8,9",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Nikola Jokic 8+ rebotes",
+     "prob": 82,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 11,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ausar Thompson 6+ rebotes",
+     "prob": 82,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 8,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Paul Reed 6+ rebotes",
+     "prob": 73,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 7,2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "NBA",
+   "id": "401910063",
+   "time": "21:30",
+   "home": "Brooklyn Nets",
+   "away": "Oklahoma City Thunder",
+   "score": null,
+   "meta": "hora UTC−3 · BKN 5-14 · OKC 10-10 · Bajas: Moritz Wagner, Nolan Traore, Jaylin Williams, Aday Mara, Nikola Topic, Jalen Williams",
+   "picks": [
+    {
+     "market": "Gana Thunder (cuota 1.30)",
+     "prob": 74,
+     "conf": "alta",
+     "why": "80 % según el modelo de ESPN y 74 % según las cuotas",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Hándicap Nets +8.5 (cuota 1.87)",
+     "prob": 56,
+     "conf": "media",
+     "why": "Diferencia esperada: Nets -0,9 con los últimos 10 y 10 partidos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Kenrich Williams 8+ puntos (cuota 1.78)",
+     "prob": 64,
+     "conf": "media",
+     "why": "Línea de la casa 7,5; llegó a 8 en 8 de sus últimos 10; promedia 10,1; el mercado da 53 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ajay Mitchell menos de 18.5 puntos (cuota 1.90)",
+     "prob": 58,
+     "conf": "media",
+     "why": "Línea de la casa 18,5; llegó a 19 en 3 de sus últimos 10; promedia 17,4; el mercado da 51 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Julius Randle 21+ puntos (cuota 1.98)",
+     "prob": 57,
+     "conf": "media",
+     "why": "Línea de la casa 20,5; llegó a 21 en 7 de sus últimos 10; promedia 23,5; el mercado da 48 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Michael Porter Jr. 2+ asistencias (cuota 1.59)",
+     "prob": 57,
+     "conf": "media",
+     "why": "Línea de la casa 1,5; llegó a 2 en 6 de sus últimos 10; promedia 2,1; el mercado da 59 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Julius Randle menos de 4.5 asistencias (cuota 1.72)",
+     "prob": 56,
+     "conf": "media",
+     "why": "Línea de la casa 4,5; llegó a 5 en 4 de sus últimos 10; promedia 4,0; el mercado da 46 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Day'Ron Sharpe menos de 0.5 triples (cuota 1.48)",
+     "prob": 65,
+     "conf": "alta",
+     "why": "Línea de la casa 0,5; llegó a 1 en 3 de sus últimos 10; promedia 0,4; el mercado da 37 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Jared McCain menos de 2.5 triples (cuota 1.60)",
+     "prob": 58,
+     "conf": "media",
+     "why": "Línea de la casa 2,5; llegó a 3 en 4 de sus últimos 10; promedia 2,6; el mercado da 42 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ajay Mitchell menos de 1.5 triples (cuota 1.45)",
+     "prob": 57,
+     "conf": "media",
+     "why": "Línea de la casa 1,5; llegó a 2 en 5 de sus últimos 10; promedia 1,4; el mercado da 35 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Shai Gilgeous-Alexander menos de 4.5 rebotes (cuota 1.65)",
+     "prob": 62,
+     "conf": "media",
+     "why": "Línea de la casa 4,5; llegó a 5 en 3 de sus últimos 10; promedia 3,6; el mercado da 43 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Michael Porter Jr. menos de 6.5 rebotes (cuota 1.76)",
+     "prob": 56,
+     "conf": "media",
+     "why": "Línea de la casa 6,5; llegó a 7 en 4 de sus últimos 10; promedia 6,3; el mercado da 47 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Jared McCain menos de 3.5 rebotes (cuota 1.83)",
+     "prob": 55,
+     "conf": "media",
+     "why": "Línea de la casa 3,5; llegó a 4 en 4 de sus últimos 10; promedia 3,3; el mercado da 49 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "NBA",
+   "id": "401910064",
+   "time": "21:30",
+   "home": "Houston Rockets",
+   "away": "Los Angeles Lakers",
+   "score": null,
+   "meta": "hora UTC−3 · HOU 15-5 · LAL 16-4 · Bajas: Steven Adams",
+   "picks": [
+    {
+     "market": "Gana Rockets (cuota 1.39)",
+     "prob": 63,
+     "conf": "media",
+     "why": "63 % según el modelo de ESPN y 69 % según las cuotas",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Luka Doncic 25+ puntos",
+     "prob": 88,
+     "conf": "alta",
+     "why": "Lo logró en 10 de sus últimos 10; promedia 34,7",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Austin Reaves 15+ puntos",
+     "prob": 88,
+     "conf": "alta",
+     "why": "Lo logró en 10 de sus últimos 10; promedia 23,8",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Walker Kessler 10+ puntos",
+     "prob": 88,
+     "conf": "alta",
+     "why": "Lo logró en 10 de sus últimos 10; promedia 12,9",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Luka Doncic 6+ asistencias",
+     "prob": 73,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 7,3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Alperen Sengun 4+ asistencias",
+     "prob": 73,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 6,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Luka Doncic 2+ triples",
+     "prob": 75,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 3,7",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Fred VanVleet 3+ triples",
+     "prob": 67,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 3,0",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Alperen Sengun 6+ rebotes",
+     "prob": 88,
+     "conf": "alta",
+     "why": "Lo logró en 10 de sus últimos 10; promedia 9,5",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Walker Kessler 10+ rebotes",
+     "prob": 82,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 12,0",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Amen Thompson 6+ rebotes",
+     "prob": 73,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 7,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "NBA",
+   "id": "401910065",
+   "time": "22:00",
+   "home": "Dallas Mavericks",
+   "away": "Boston Celtics",
+   "score": null,
+   "meta": "hora UTC−3 · DAL 12-7 · BOS 12-8 · Bajas: Tobi Lawal, Dereck Lively II, Sergio de Larrea, Mitchell Robinson",
+   "picks": [
+    {
+     "market": "Gana Celtics",
+     "prob": 59,
+     "conf": "media",
+     "why": "62 % según el modelo de ESPN",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Jayson Tatum 20+ puntos",
+     "prob": 88,
+     "conf": "alta",
+     "why": "Lo logró en 10 de sus últimos 10; promedia 25,7",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Kyrie Irving 10+ puntos",
+     "prob": 88,
+     "conf": "alta",
+     "why": "Lo logró en 10 de sus últimos 10; promedia 21,2",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Cooper Flagg 15+ puntos",
+     "prob": 83,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 25,6",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Cooper Flagg 4+ asistencias",
+     "prob": 81,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 7,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Jayson Tatum 4+ asistencias",
+     "prob": 81,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 5,7",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Kyrie Irving 4+ asistencias",
+     "prob": 81,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 4,7",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Jayson Tatum 2+ triples",
+     "prob": 67,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 3,3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Payton Pritchard 2+ triples",
+     "prob": 67,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 2,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Neemias Queta 6+ rebotes",
+     "prob": 82,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 9,3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Jayson Tatum 6+ rebotes",
+     "prob": 82,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 7,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "NBA",
+   "id": "401910066",
+   "time": "22:00",
+   "home": "Milwaukee Bucks",
+   "away": "San Antonio Spurs",
+   "score": null,
+   "meta": "hora UTC−3 · MIL 3-18 · SA 17-4 · Bajas: Myles Turner, Tobias Harris, Jayden Quaintance",
+   "picks": [
+    {
+     "market": "Gana Spurs",
+     "prob": 85,
+     "conf": "alta",
+     "why": "90 % según el modelo de ESPN",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Victor Wembanyama 25+ puntos",
+     "prob": 83,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 32,6",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Dylan Harper 10+ puntos",
+     "prob": 83,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 18,3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Tyler Herro 10+ puntos",
+     "prob": 75,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 22,0",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Stephon Castle 6+ asistencias",
+     "prob": 81,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 8,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Stephon Castle 2+ triples",
+     "prob": 67,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 2,8",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Cormac Ryan 2+ triples",
+     "prob": 67,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 2,6",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Victor Wembanyama 10+ rebotes",
+     "prob": 82,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 13,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "NBA",
+   "id": "401910067",
+   "time": "00:00",
+   "home": "Sacramento Kings",
+   "away": "New Orleans Pelicans",
+   "score": null,
+   "meta": "hora UTC−3 · SAC 2-16 · NO 6-15 · Bajas: Zach LaVine, Maxime Raynaud, Ben Simmons, Zion Williamson, Bennedict Mathurin, Dejounte Murray",
+   "picks": [
+    {
+     "market": "Gana Pelicans",
+     "prob": 49,
+     "conf": "baja",
+     "why": "52 % según el modelo de ESPN",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Darius Acuff Jr. 15+ puntos",
+     "prob": 83,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 23,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Jordan Poole 10+ puntos",
+     "prob": 83,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 17,2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Jeremiah Fears 10+ puntos",
+     "prob": 83,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 16,0",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Jeremiah Fears 4+ asistencias",
+     "prob": 88,
+     "conf": "alta",
+     "why": "Lo logró en 10 de sus últimos 10; promedia 6,2",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Darius Acuff Jr. 6+ asistencias",
+     "prob": 81,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 7,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Darius Acuff Jr. 2+ triples",
+     "prob": 75,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 2,9",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Domantas Sabonis 12+ rebotes",
+     "prob": 73,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 12,4",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  }
+ ]
+}

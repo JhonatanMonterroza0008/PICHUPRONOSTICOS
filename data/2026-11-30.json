@@ -1,0 +1,638 @@
+{
+ "date": "2026-11-30",
+ "title": "LALIGA 2, LALIGA, Serie A, Women's International Friendly y más",
+ "note": "Goles con un modelo de Poisson sobre los últimos 10 partidos (los recientes pesan más), mezclado con las cuotas del mercado; córners y tarjetas con los últimos 6 que tienen estadísticas. Cada probabilidad se corrige con el historial de aciertos de ese mercado. Sin datos de árbitros.",
+ "matches": [
+  {
+   "comp": "LALIGA 2",
+   "id": "401883303",
+   "time": "16:30",
+   "home": "Real Oviedo",
+   "away": "RC Celta Fortuna",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: OVI 5G 2E 3P · CEL 4G 2E 4P",
+   "picks": [
+    {
+     "market": "Más de 4.5 tarjetas",
+     "prob": 71,
+     "conf": "alta",
+     "why": "Se esperan 5,9 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Real Oviedo o empate",
+     "prob": 63,
+     "conf": "media",
+     "why": "Real Oviedo: 1,3 goles a favor y 1,0 en contra; RC Celta Fortuna: 1,6 y 1,3; sin cuotas del mercado",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 10.5 córners",
+     "prob": 62,
+     "conf": "media",
+     "why": "Se esperan 8,8 córners: Real Oviedo 5,2 y RC Celta Fortuna 3,7",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "LALIGA",
+   "id": "401882792",
+   "time": "17:00",
+   "home": "Espanyol",
+   "away": "Getafe",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: ESP 2G 2E 6P · GET 2G 3E 5P",
+   "picks": [
+    {
+     "market": "Espanyol o empate",
+     "prob": 78,
+     "conf": "alta",
+     "why": "Espanyol: 1,3 goles a favor y 1,6 en contra; Getafe: 0,9 y 1,7; el mercado da 49 % a Espanyol; cara a cara: GET domina 3-2",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Más de 3.5 tarjetas",
+     "prob": 74,
+     "conf": "alta",
+     "why": "Se esperan 5,2 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Menos de 8.5 córners",
+     "prob": 73,
+     "conf": "alta",
+     "why": "Se esperan 5,8 córners: Espanyol 2,4 y Getafe 3,4",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Serie A",
+   "id": "401875095",
+   "time": "14:30",
+   "home": "Lecce",
+   "away": "Atalanta",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: LEC 4G 0E 6P · ATA 5G 1E 4P",
+   "picks": [
+    {
+     "market": "Atalanta o empate",
+     "prob": 76,
+     "conf": "alta",
+     "why": "Lecce: 0,9 goles a favor y 1,5 en contra; Atalanta: 1,2 y 0,8; el mercado da 52 % a Atalanta; cara a cara: ATA domina 4-0-1",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 70,
+     "conf": "alta",
+     "why": "Se esperan 2,8 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 9.5 córners",
+     "prob": 62,
+     "conf": "media",
+     "why": "Se esperan 7,9 córners: Lecce 4,0 y Atalanta 3,9",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Serie A",
+   "id": "401875019",
+   "time": "16:45",
+   "home": "Cagliari",
+   "away": "AC Milan",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: CAG 5G 2E 3P · MIL 4G 4E 2P",
+   "picks": [
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 74,
+     "conf": "alta",
+     "why": "Se esperan 2,5 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "AC Milan o empate",
+     "prob": 73,
+     "conf": "alta",
+     "why": "Cagliari: 0,7 goles a favor y 0,7 en contra; AC Milan: 1,7 y 1,5; el mercado da 54 % a AC Milan; cara a cara: MIL domina 2-1-2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 9.5 córners",
+     "prob": 64,
+     "conf": "media",
+     "why": "Se esperan 7,7 córners: Cagliari 4,5 y AC Milan 3,2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Women's International Friendly",
+   "id": "401936395",
+   "time": "06:00",
+   "home": "Cyprus",
+   "away": "Luxembourg",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: CYP 1G 1E 8P · LUX 4G 1E 5P",
+   "picks": [
+    {
+     "market": "Luxembourg o empate",
+     "prob": 74,
+     "conf": "alta",
+     "why": "Cyprus: 0,4 goles a favor y 5,3 en contra; Luxembourg: 1,6 y 3,4; el mercado da 42 % a Luxembourg",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 74,
+     "conf": "alta",
+     "why": "Se esperan 4,3 goles; más de 2,5 en 8 de 10 de Cyprus y 9 de 10 de Luxembourg",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 67,
+     "conf": "alta",
+     "why": "Goles esperados: Cyprus 1,7, Luxembourg 2,6",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Indian Super League",
+   "id": "401925402",
+   "time": "11:00",
+   "home": "NorthEast United FC",
+   "away": "Punjab FC",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: NEU 3G 3E 1P · PFC 2G 2E 1P",
+   "picks": [
+    {
+     "market": "NorthEast United FC o empate",
+     "prob": 76,
+     "conf": "alta",
+     "why": "NorthEast United FC: 1,4 goles a favor y 0,5 en contra; Punjab FC: 1,6 y 1,4; el mercado da 47 % a NorthEast United FC; cara a cara: empatados 1-1-3",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Más de 7.5 córners",
+     "prob": 69,
+     "conf": "alta",
+     "why": "Se esperan 9,9 córners: NorthEast United FC 4,8 y Punjab FC 5,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 3.5 tarjetas",
+     "prob": 69,
+     "conf": "alta",
+     "why": "Se esperan 4,6 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Turkish Super Lig",
+   "id": "401888239",
+   "time": "13:00",
+   "home": "Goztepe",
+   "away": "Trabzonspor",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: GOZ 4G 3E 3P · TRAB 3G 1E 6P",
+   "picks": [
+    {
+     "market": "Goztepe o empate",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Goztepe: 2,0 goles a favor y 1,9 en contra; Trabzonspor: 0,8 y 1,5; cara a cara: GOZ domina 2-1-2; sin cuotas del mercado",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 10.5 córners",
+     "prob": 64,
+     "conf": "media",
+     "why": "Se esperan 8,6 córners: Goztepe 4,0 y Trabzonspor 4,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 60,
+     "conf": "media",
+     "why": "Se esperan 3,6 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 59,
+     "conf": "media",
+     "why": "Se esperan 3,2 goles; más de 2,5 en 8 de 10 de Goztepe y 6 de 10 de Trabzonspor",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 56,
+     "conf": "media",
+     "why": "Goles esperados: Goztepe 1,9, Trabzonspor 1,2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Russian Premier",
+   "id": "401879792",
+   "time": "13:30",
+   "home": "Fakel Voronezh",
+   "away": "Spartak Moscow",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: VOR 1G 3E 6P · SPM 6G 2E 2P",
+   "picks": [
+    {
+     "market": "Spartak Moscow o empate",
+     "prob": 71,
+     "conf": "alta",
+     "why": "Fakel Voronezh: 0,7 goles a favor y 1,4 en contra; Spartak Moscow: 1,8 y 0,8; cara a cara: empatados 2-2-1; sin cuotas del mercado",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Se esperan 3,0 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 8.5 córners",
+     "prob": 65,
+     "conf": "alta",
+     "why": "Se esperan 10,4 córners: Fakel Voronezh 4,8 y Spartak Moscow 5,6",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 2.5 goles",
+     "prob": 57,
+     "conf": "media",
+     "why": "Se esperan 2,3 goles; más de 2,5 en 4 de 10 de Fakel Voronezh y 6 de 10 de Spartak Moscow",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Women's International Friendly",
+   "id": "401934137",
+   "time": "14:00",
+   "home": "Algeria",
+   "away": "Nigeria",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: ALG 5G 3E 2P · NGA 4G 3E 3P",
+   "picks": [
+    {
+     "market": "Nigeria o empate",
+     "prob": 74,
+     "conf": "alta",
+     "why": "Algeria: 1,3 goles a favor y 0,6 en contra; Nigeria: 0,9 y 0,8; el mercado da 64 % a Nigeria",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 66,
+     "conf": "alta",
+     "why": "Se esperan 3,1 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 7.5 córners",
+     "prob": 63,
+     "conf": "media",
+     "why": "Se esperan 9,0 córners: Algeria 4,5 y Nigeria 4,6",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 2.5 goles",
+     "prob": 59,
+     "conf": "media",
+     "why": "Se esperan 2,2 goles; más de 2,5 en 3 de 10 de Algeria y 3 de 10 de Nigeria",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Turkish Super Lig",
+   "id": "401888237",
+   "time": "15:00",
+   "home": "Besiktas",
+   "away": "Galatasaray",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: BES 7G 1E 2P · GAL 4G 2E 4P",
+   "picks": [
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 81,
+     "conf": "alta",
+     "why": "Se esperan 1,3 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Besiktas o empate",
+     "prob": 73,
+     "conf": "alta",
+     "why": "Besiktas: 1,3 goles a favor y 0,6 en contra; Galatasaray: 2,2 y 2,0; el mercado da 44 % a Besiktas; cara a cara: GAL domina 3-1-1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 59,
+     "conf": "media",
+     "why": "Se esperan 3,2 goles; más de 2,5 en 3 de 10 de Besiktas y 9 de 10 de Galatasaray",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 57,
+     "conf": "media",
+     "why": "Goles esperados: Besiktas 1,8, Galatasaray 1,3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 9.5 córners",
+     "prob": 57,
+     "conf": "media",
+     "why": "Se esperan 8,4 córners: Besiktas 4,1 y Galatasaray 4,3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Danish Superliga",
+   "id": "401874578",
+   "time": "15:00",
+   "home": "Odense Boldklub",
+   "away": "FC Nordsjælland",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: OBK 2G 3E 5P · FCN 8G 1E 1P",
+   "picks": [
+    {
+     "market": "FC Nordsjælland o empate",
+     "prob": 80,
+     "conf": "alta",
+     "why": "Odense Boldklub: 1,0 goles a favor y 1,6 en contra; FC Nordsjælland: 2,2 y 0,4; el mercado da 50 % a FC Nordsjælland; cara a cara: OBK domina 2-1-2",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Más de 10.5 córners",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Se esperan 13,0 córners: Odense Boldklub 5,2 y FC Nordsjælland 7,8",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "FC Nordsjælland saca más córners",
+     "prob": 66,
+     "conf": "alta",
+     "why": "Se esperan 13,0 córners: Odense Boldklub 5,2 y FC Nordsjælland 7,8",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 60,
+     "conf": "media",
+     "why": "Se esperan 3,5 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 55,
+     "conf": "media",
+     "why": "Se esperan 2,9 goles; más de 2,5 en 5 de 10 de Odense Boldklub y 4 de 10 de FC Nordsjælland",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Norwegian Eliteserien",
+   "id": "401843496",
+   "time": "15:00",
+   "home": "Lillestrom",
+   "away": "Hamarkameratene",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: LSK 6G 1E 3P · HAM 5G 2E 3P",
+   "picks": [
+    {
+     "market": "Más de 8.5 córners",
+     "prob": 65,
+     "conf": "alta",
+     "why": "Se esperan 10,5 córners: Lillestrom 5,2 y Hamarkameratene 5,3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Gana Lillestrom",
+     "prob": 60,
+     "conf": "media",
+     "why": "Lillestrom: 1,8 goles a favor y 0,8 en contra; Hamarkameratene: 1,6 y 1,7; el mercado da 58 % a Lillestrom; cara a cara: HAM domina 2-1-2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 59,
+     "conf": "media",
+     "why": "Se esperan 3,2 goles; más de 2,5 en 5 de 10 de Lillestrom y 6 de 10 de Hamarkameratene",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 58,
+     "conf": "media",
+     "why": "Se esperan 3,7 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 55,
+     "conf": "media",
+     "why": "Goles esperados: Lillestrom 2,0, Hamarkameratene 1,2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Italian Serie B",
+   "id": "401899526",
+   "time": "16:30",
+   "home": "Catanzaro",
+   "away": "US Avellino",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: CAT 1G 3E 6P · AVE 3G 3E 4P",
+   "picks": [
+    {
+     "market": "Más de 3.5 tarjetas",
+     "prob": 69,
+     "conf": "alta",
+     "why": "Se esperan 4,7 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "US Avellino o empate",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Catanzaro: 1,3 goles a favor y 2,2 en contra; US Avellino: 1,2 y 1,4; el mercado da 34 % a US Avellino; cara a cara: CAT domina 2-0-1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 7.5 córners",
+     "prob": 61,
+     "conf": "media",
+     "why": "Se esperan 8,9 córners: Catanzaro 4,9 y US Avellino 4,0",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 55,
+     "conf": "media",
+     "why": "Se esperan 2,9 goles; más de 2,5 en 7 de 10 de Catanzaro y 5 de 10 de US Avellino",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Women's International Friendly",
+   "id": "401936537",
+   "time": "17:00",
+   "home": "Tunisia",
+   "away": "Russia ",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: TUN 0G 1E 4P · RUS 2G 0E 8P",
+   "picks": [
+    {
+     "market": "Tunisia o empate",
+     "prob": 70,
+     "conf": "alta",
+     "why": "Tunisia: 1,1 goles a favor y 2,6 en contra; Russia : 0,4 y 3,1; sin cuotas del mercado",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 66,
+     "conf": "alta",
+     "why": "Se esperan 3,6 goles; más de 2,5 en 4 de 5 de Tunisia y 6 de 10 de Russia ",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 60,
+     "conf": "media",
+     "why": "Goles esperados: Tunisia 2,3, Russia  1,4",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  }
+ ]
+}
