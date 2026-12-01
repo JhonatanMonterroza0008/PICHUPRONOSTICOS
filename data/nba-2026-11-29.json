@@ -946,7 +946,7 @@
    "time": "23:00",
    "home": "Sacramento Kings",
    "away": "Minnesota Timberwolves",
-   "score": null,
+   "score": "98-116",
    "meta": "hora UTC−3 · SAC 2-16 · MIN 14-6 · Bajas: Maxime Raynaud, Ben Simmons, LaMelo Ball, Donte DiVincenzo, Jaylen Clark, Anthony Edwards",
    "picks": [
     {
@@ -954,8 +954,8 @@
      "prob": 73,
      "conf": "alta",
      "why": "78 % según el modelo de ESPN y 73 % según las cuotas",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "98-116",
      "top": false
     },
     {
@@ -963,8 +963,8 @@
      "prob": 83,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 23,5",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "31 puntos",
      "top": false
     },
     {
@@ -972,8 +972,8 @@
      "prob": 83,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 12,7",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "2 puntos",
      "top": false
     },
     {
@@ -981,8 +981,8 @@
      "prob": 80,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 18,4 · en duda por lesión",
-     "result": "pending",
-     "fact": null,
+     "result": "void",
+     "fact": "No jugó",
      "top": false
     },
     {
@@ -990,8 +990,8 @@
      "prob": 82,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 7,5",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "5 asistencias",
      "top": false
     },
     {
@@ -999,8 +999,8 @@
      "prob": 74,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 2,9",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "2 triples",
      "top": false
     },
     {
@@ -1008,8 +1008,8 @@
      "prob": 66,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 3,0",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "4 triples",
      "top": false
     },
     {
@@ -1017,8 +1017,8 @@
      "prob": 58,
      "conf": "media",
      "why": "Lo logró en 8 de sus últimos 10; promedia 2,7 · en duda por lesión",
-     "result": "pending",
-     "fact": null,
+     "result": "void",
+     "fact": "No jugó",
      "top": false
     },
     {
@@ -1026,8 +1026,8 @@
      "prob": 73,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 12,4",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "19 rebotes",
      "top": false
     },
     {
@@ -1035,8 +1035,8 @@
      "prob": 65,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 8,6 · en duda por lesión",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "11 rebotes",
      "top": false
     }
    ]
