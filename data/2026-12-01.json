@@ -9,7 +9,7 @@
    "time": "17:00",
    "home": "Coventry City",
    "away": "Ipswich Town",
-   "score": null,
+   "score": "2-0",
    "meta": "hora UTC−3 · últimos partidos: COV 5G 0E 5P · IPS 6G 0E 4P",
    "picks": [
     {
@@ -17,8 +17,8 @@
      "prob": 68,
      "conf": "alta",
      "why": "Coventry City: 1,6 goles a favor y 1,6 en contra; Ipswich Town: 2,4 y 1,7; el mercado da 41 % a Coventry City; cara a cara: IPS domina 5-0",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "2-0",
      "top": false
     },
     {
@@ -26,8 +26,8 @@
      "prob": 65,
      "conf": "alta",
      "why": "Se esperan 3,2 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "2 tarjetas",
      "top": false
     },
     {
@@ -35,8 +35,8 @@
      "prob": 64,
      "conf": "media",
      "why": "Se esperan 8,5 córners: Coventry City 4,3 y Ipswich Town 4,2",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "11 córners",
      "top": false
     },
     {
@@ -44,8 +44,8 @@
      "prob": 61,
      "conf": "media",
      "why": "Se esperan 3,3 goles; más de 2,5 en 6 de 10 de Coventry City y 8 de 10 de Ipswich Town",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "2 goles",
      "top": false
     },
     {
@@ -53,8 +53,8 @@
      "prob": 58,
      "conf": "media",
      "why": "Goles esperados: Coventry City 1,6, Ipswich Town 1,7",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "2-0",
      "top": false
     }
    ]
@@ -65,7 +65,7 @@
    "time": "16:00",
    "home": "Albacete",
    "away": "Las Palmas",
-   "score": null,
+   "score": "2-1",
    "meta": "hora UTC−3 · últimos partidos: ALB 1G 2E 7P · LPA 4G 2E 4P",
    "picks": [
     {
@@ -73,8 +73,8 @@
      "prob": 69,
      "conf": "alta",
      "why": "Albacete: 0,8 goles a favor y 1,4 en contra; Las Palmas: 1,7 y 1,5; el mercado da 46 % a Albacete; cara a cara: LPA domina 3-2",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "2-1",
      "top": false
     },
     {
@@ -82,8 +82,8 @@
      "prob": 69,
      "conf": "alta",
      "why": "Se esperan 9,9 córners: Albacete 5,5 y Las Palmas 4,4",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "0 córners",
      "top": false
     },
     {
@@ -91,8 +91,8 @@
      "prob": 61,
      "conf": "media",
      "why": "Se esperan 3,4 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "10 tarjetas",
      "top": false
     }
    ]
@@ -103,7 +103,7 @@
    "time": "17:00",
    "home": "CE Europa",
    "away": "Rayo Vallecano",
-   "score": null,
+   "score": "4-4",
    "meta": "hora UTC−3 · últimos partidos: CEE 1G 2E 2P · RAY 2G 3E 5P",
    "picks": [
     {
@@ -111,8 +111,8 @@
      "prob": 71,
      "conf": "alta",
      "why": "CE Europa: 0,5 goles a favor y 0,7 en contra; Rayo Vallecano: 1,2 y 2,4; sin cuotas del mercado",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "4-4",
      "top": false
     },
     {
@@ -120,8 +120,8 @@
      "prob": 56,
      "conf": "media",
      "why": "Se esperan 2,4 goles; más de 2,5 en 2 de 5 de CE Europa y 7 de 10 de Rayo Vallecano",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "8 goles",
      "top": false
     }
    ]
@@ -132,7 +132,7 @@
    "time": "17:00",
    "home": "Gimnástica Torrelavega",
    "away": "Alavés",
-   "score": null,
+   "score": "0-2",
    "meta": "hora UTC−3 · últimos partidos: TOR 3G 2E 1P · ALA 3G 3E 4P",
    "picks": [
     {
@@ -140,8 +140,8 @@
      "prob": 78,
      "conf": "alta",
      "why": "Gimnástica Torrelavega: 1,3 goles a favor y 1,0 en contra; Alavés: 1,5 y 1,0; el mercado da 71 % a Alavés",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "0-2",
      "top": true
     }
    ]
@@ -152,7 +152,7 @@
    "time": "20:20",
    "home": "Atlético Bucaramanga",
    "away": "Deportivo Cali",
-   "score": null,
+   "score": "4-1",
    "meta": "hora UTC−3 · últimos partidos: BUC 4G 5E 1P · DCI 3G 3E 4P",
    "picks": [
     {
@@ -160,8 +160,8 @@
      "prob": 75,
      "conf": "alta",
      "why": "Atlético Bucaramanga: 1,7 goles a favor y 0,8 en contra; Deportivo Cali: 1,2 y 1,0; el mercado da 41 % a Atlético Bucaramanga; cara a cara: DCI domina 2-0-3",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "4-1",
      "top": true
     },
     {
@@ -169,8 +169,8 @@
      "prob": 72,
      "conf": "alta",
      "why": "Se esperan 6,1 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "4 tarjetas",
      "top": false
     },
     {
@@ -178,8 +178,8 @@
      "prob": 57,
      "conf": "media",
      "why": "Se esperan 7,5 córners: Atlético Bucaramanga 4,4 y Deportivo Cali 3,1",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "9 córners",
      "top": false
     },
     {
@@ -187,8 +187,8 @@
      "prob": 56,
      "conf": "media",
      "why": "Se esperan 2,4 goles; más de 2,5 en 6 de 10 de Atlético Bucaramanga y 4 de 10 de Deportivo Cali",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "5 goles",
      "top": false
     }
    ]
@@ -199,7 +199,7 @@
    "time": "22:30",
    "home": "América de Cali",
    "away": "Millonarios",
-   "score": null,
+   "score": "0-1",
    "meta": "hora UTC−3 · últimos partidos: AME 6G 1E 3P · MIL 2G 3E 5P",
    "picks": [
     {
@@ -207,8 +207,8 @@
      "prob": 79,
      "conf": "alta",
      "why": "América de Cali: 1,6 goles a favor y 0,7 en contra; Millonarios: 0,6 y 1,1; el mercado da 40 % a América de Cali; cara a cara: empatados 1-1-3",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "0-1",
      "top": true
     },
     {
@@ -216,8 +216,8 @@
      "prob": 77,
      "conf": "alta",
      "why": "Se esperan 6,6 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "2 tarjetas",
      "top": true
     },
     {
@@ -225,8 +225,8 @@
      "prob": 69,
      "conf": "alta",
      "why": "Se esperan 6,1 córners: América de Cali 3,0 y Millonarios 3,1",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "12 córners",
      "top": false
     },
     {
@@ -234,8 +234,8 @@
      "prob": 60,
      "conf": "media",
      "why": "Se esperan 2,2 goles; más de 2,5 en 6 de 10 de América de Cali y 5 de 10 de Millonarios",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "1 goles",
      "top": false
     }
    ]
@@ -246,7 +246,7 @@
    "time": "16:45",
    "home": "Dunfermline Athletic",
    "away": "Arbroath",
-   "score": null,
+   "score": "1-0",
    "meta": "hora UTC−3 · últimos partidos: DFA 4G 3E 3P · ARB 4G 2E 4P",
    "picks": [
     {
@@ -254,8 +254,8 @@
      "prob": 65,
      "conf": "alta",
      "why": "Dunfermline Athletic: 1,6 goles a favor y 1,1 en contra; Arbroath: 0,7 y 1,4; el mercado da 67 % a Dunfermline Athletic; cara a cara: empatados 1-1-3",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "1-0",
      "top": false
     }
    ]
@@ -295,7 +295,7 @@
    "time": "19:00",
    "home": "Canada",
    "away": "Mexico",
-   "score": null,
+   "score": "1-0",
    "meta": "hora UTC−3 · últimos partidos: CAN 7G 2E 1P · MEX 5G 2E 3P",
    "picks": [
     {
@@ -303,8 +303,8 @@
      "prob": 72,
      "conf": "alta",
      "why": "Canada: 2,7 goles a favor y 0,5 en contra; Mexico: 1,7 y 0,9; cara a cara: CAN domina 2-1-2; sin cuotas del mercado",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "1-0",
      "top": false
     },
     {
@@ -312,8 +312,8 @@
      "prob": 56,
      "conf": "media",
      "why": "Se esperan 3,0 goles; más de 2,5 en 6 de 10 de Canada y 4 de 10 de Mexico",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "1 goles",
      "top": false
     }
    ]
@@ -324,7 +324,7 @@
    "time": "22:30",
    "home": "United States",
    "away": "Jamaica",
-   "score": null,
+   "score": "0-1",
    "meta": "hora UTC−3 · últimos partidos: USA 8G 0E 2P · JAM 3G 2E 5P",
    "picks": [
     {
@@ -332,8 +332,8 @@
      "prob": 62,
      "conf": "media",
      "why": "United States: 2,9 goles a favor y 0,5 en contra; Jamaica: 1,0 y 1,3; cara a cara: USA domina 5-0; sin cuotas del mercado",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "0-1",
      "top": false
     },
     {
@@ -341,8 +341,8 @@
      "prob": 56,
      "conf": "media",
      "why": "Se esperan 3,0 goles; más de 2,5 en 9 de 10 de United States y 5 de 10 de Jamaica",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "1 goles",
      "top": false
     }
    ]
@@ -353,7 +353,7 @@
    "time": "16:00",
    "home": "Leyton Orient",
    "away": "Peterborough United",
-   "score": null,
+   "score": "2-1",
    "meta": "hora UTC−3 · últimos partidos: LEY 3G 3E 4P · PET 3G 3E 4P",
    "picks": [
     {
@@ -361,8 +361,8 @@
      "prob": 74,
      "conf": "alta",
      "why": "Leyton Orient: 1,5 goles a favor y 1,1 en contra; Peterborough United: 1,3 y 1,4; el mercado da 45 % a Leyton Orient; cara a cara: LEY domina 2-1-2",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "2-1",
      "top": true
     },
     {
@@ -370,8 +370,8 @@
      "prob": 66,
      "conf": "alta",
      "why": "Se esperan 3,9 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "7 tarjetas",
      "top": false
     },
     {
@@ -379,8 +379,8 @@
      "prob": 62,
      "conf": "media",
      "why": "Se esperan 8,8 córners: Leyton Orient 4,2 y Peterborough United 4,5",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "5 córners",
      "top": false
     },
     {
@@ -388,8 +388,8 @@
      "prob": 56,
      "conf": "media",
      "why": "Se esperan 3,0 goles; más de 2,5 en 5 de 10 de Leyton Orient y 5 de 10 de Peterborough United",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "3 goles",
      "top": false
     }
    ]
@@ -400,7 +400,7 @@
    "time": "16:45",
    "home": "Barnsley",
    "away": "Wycombe Wanderers",
-   "score": null,
+   "score": "2-2",
    "meta": "hora UTC−3 · últimos partidos: BAR 3G 4E 3P · WYC 3G 4E 3P",
    "picks": [
     {
@@ -408,8 +408,8 @@
      "prob": 72,
      "conf": "alta",
      "why": "Se esperan 12,8 córners: Barnsley 8,2 y Wycombe Wanderers 4,6",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "7 a 4",
      "top": false
     },
     {
@@ -417,8 +417,8 @@
      "prob": 67,
      "conf": "alta",
      "why": "Barnsley: 1,3 goles a favor y 1,5 en contra; Wycombe Wanderers: 1,4 y 1,8; el mercado da 34 % a Barnsley; cara a cara: WYC domina 2-1-2",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "2-2",
      "top": false
     },
     {
@@ -426,8 +426,8 @@
      "prob": 66,
      "conf": "alta",
      "why": "Se esperan 12,8 córners: Barnsley 8,2 y Wycombe Wanderers 4,6",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "11 córners",
      "top": false
     },
     {
@@ -435,8 +435,8 @@
      "prob": 60,
      "conf": "media",
      "why": "Se esperan 3,5 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "2 tarjetas",
      "top": false
     },
     {
@@ -444,8 +444,8 @@
      "prob": 59,
      "conf": "media",
      "why": "Se esperan 3,1 goles; más de 2,5 en 6 de 10 de Barnsley y 6 de 10 de Wycombe Wanderers",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "4 goles",
      "top": false
     },
     {
@@ -453,8 +453,8 @@
      "prob": 56,
      "conf": "media",
      "why": "Goles esperados: Barnsley 1,8, Wycombe Wanderers 1,4",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "2-2",
      "top": false
     }
    ]
@@ -465,7 +465,7 @@
    "time": "16:45",
    "home": "Blackpool",
    "away": "Luton Town",
-   "score": null,
+   "score": "0-2",
    "meta": "hora UTC−3 · últimos partidos: BLP 3G 2E 5P · LTN 4G 2E 4P",
    "picks": [
     {
@@ -473,8 +473,8 @@
      "prob": 74,
      "conf": "alta",
      "why": "Blackpool: 1,9 goles a favor y 1,8 en contra; Luton Town: 2,2 y 1,7; el mercado da 61 % a Luton Town; cara a cara: LTN domina 3-0-2",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "0-2",
      "top": true
     },
     {
@@ -482,8 +482,8 @@
      "prob": 69,
      "conf": "alta",
      "why": "Se esperan 11,0 córners: Blackpool 4,0 y Luton Town 7,0",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "6 córners",
      "top": false
     },
     {
@@ -491,8 +491,8 @@
      "prob": 69,
      "conf": "alta",
      "why": "Se esperan 11,0 córners: Blackpool 4,0 y Luton Town 7,0",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "3 a 3",
      "top": false
     },
     {
@@ -500,8 +500,8 @@
      "prob": 65,
      "conf": "alta",
      "why": "Se esperan 3,6 goles; más de 2,5 en 9 de 10 de Blackpool y 6 de 10 de Luton Town",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "2 goles",
      "top": false
     },
     {
@@ -509,8 +509,8 @@
      "prob": 61,
      "conf": "media",
      "why": "Goles esperados: Blackpool 1,8, Luton Town 1,7",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "0-2",
      "top": false
     },
     {
@@ -518,8 +518,8 @@
      "prob": 56,
      "conf": "media",
      "why": "Se esperan 3,7 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "1 tarjetas",
      "top": false
     }
    ]
@@ -530,7 +530,7 @@
    "time": "16:45",
    "home": "Bradford City",
    "away": "Milton Keynes Dons",
-   "score": null,
+   "score": "1-1",
    "meta": "hora UTC−3 · últimos partidos: BRD 7G 1E 2P · MKD 1G 6E 3P",
    "picks": [
     {
@@ -538,8 +538,8 @@
      "prob": 78,
      "conf": "alta",
      "why": "Bradford City: 1,2 goles a favor y 0,4 en contra; Milton Keynes Dons: 1,1 y 1,7; el mercado da 45 % a Bradford City; cara a cara: BRD domina 4-1",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "1-1",
      "top": true
     },
     {
@@ -547,8 +547,8 @@
      "prob": 74,
      "conf": "alta",
      "why": "Se esperan 2,4 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "2 tarjetas",
      "top": true
     },
     {
@@ -556,8 +556,8 @@
      "prob": 67,
      "conf": "alta",
      "why": "Se esperan 12,9 córners: Bradford City 7,3 y Milton Keynes Dons 5,6",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "15 córners",
      "top": false
     }
    ]

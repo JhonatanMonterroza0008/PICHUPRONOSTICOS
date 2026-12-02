@@ -607,7 +607,7 @@
    "time": "00:00",
    "home": "Sacramento Kings",
    "away": "New Orleans Pelicans",
-   "score": null,
+   "score": "105-113",
    "meta": "hora UTC−3 · SAC 2-16 · NO 6-15 · Bajas: Zach LaVine, Maxime Raynaud, Ben Simmons, Zion Williamson, Bennedict Mathurin, Dejounte Murray",
    "picks": [
     {
@@ -615,8 +615,8 @@
      "prob": 49,
      "conf": "baja",
      "why": "52 % según el modelo de ESPN",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "105-113",
      "top": false
     },
     {
@@ -624,8 +624,8 @@
      "prob": 83,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 23,5",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "32 puntos",
      "top": false
     },
     {
@@ -633,8 +633,8 @@
      "prob": 83,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 17,2",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "10 puntos",
      "top": false
     },
     {
@@ -642,8 +642,8 @@
      "prob": 83,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 16,0",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "21 puntos",
      "top": false
     },
     {
@@ -651,8 +651,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 6,2",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "6 asistencias",
      "top": true
     },
     {
@@ -660,8 +660,8 @@
      "prob": 81,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 7,5",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "7 asistencias",
      "top": false
     },
     {
@@ -669,8 +669,8 @@
      "prob": 75,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 2,9",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "2 triples",
      "top": false
     },
     {
@@ -678,8 +678,8 @@
      "prob": 73,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 12,4",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "7 rebotes",
      "top": false
     }
    ]
