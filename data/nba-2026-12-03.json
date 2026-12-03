@@ -1,0 +1,311 @@
+{
+ "date": "2026-12-03",
+ "sport": "nba",
+ "title": "NBA, 3 partidos",
+ "note": "Jugadores: líneas reales de una casa de apuestas (DraftKings, vía ESPN; en Rushbet suelen ser iguales o variar medio punto), mezclando sus últimos 10 partidos con la cuota. Si un partido aún no tiene líneas, el umbral es propio. Hándicap, total y cuotas: líneas de una casa de apuestas tomadas el día del partido. Cada probabilidad se corrige con el historial de aciertos de ese mercado.",
+ "matches": [
+  {
+   "comp": "NBA",
+   "id": "401910086",
+   "time": "21:30",
+   "home": "Miami Heat",
+   "away": "Washington Wizards",
+   "score": null,
+   "meta": "hora UTC−3 · MIA 13-7 · WSH 7-14 · Bajas: Tristan Vukcevic, Justin Champagnie, Jamir Watkins",
+   "picks": [
+    {
+     "market": "Gana Heat (cuota 1.21)",
+     "prob": 74,
+     "conf": "alta",
+     "why": "76 % según el modelo de ESPN y 79 % según las cuotas",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Kyshawn George 10+ puntos",
+     "prob": 88,
+     "conf": "alta",
+     "why": "Lo logró en 10 de sus últimos 10; promedia 17,3",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Davion Mitchell 10+ puntos",
+     "prob": 88,
+     "conf": "alta",
+     "why": "Lo logró en 10 de sus últimos 10; promedia 17,2",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Anthony Davis 20+ puntos",
+     "prob": 83,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 26,8",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Davion Mitchell 8+ asistencias",
+     "prob": 74,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 9,0",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Trae Young 6+ asistencias",
+     "prob": 74,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 8,8",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Klay Thompson 2+ triples",
+     "prob": 77,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 4,0",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Giannis Antetokounmpo 8+ rebotes",
+     "prob": 88,
+     "conf": "alta",
+     "why": "Lo logró en 10 de sus últimos 10; promedia 13,0",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Anthony Davis 8+ rebotes",
+     "prob": 73,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 10,8",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "AJ Dybantsa 6+ rebotes",
+     "prob": 73,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 7,7",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "NBA",
+   "id": "401910087",
+   "time": "22:00",
+   "home": "Chicago Bulls",
+   "away": "Cleveland Cavaliers",
+   "score": null,
+   "meta": "hora UTC−3 · CHI 8-12 · CLE 9-12 · Bajas: Norman Powell, Caleb Wilson, Norchad Omier, Nae'Qwan Tomlin, Evan Mobley",
+   "picks": [
+    {
+     "market": "Gana Cavaliers",
+     "prob": 57,
+     "conf": "media",
+     "why": "61 % según el modelo de ESPN",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Donovan Mitchell 20+ puntos",
+     "prob": 83,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 26,4",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Matas Buzelis 15+ puntos",
+     "prob": 74,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 19,4",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Jalen Smith 10+ puntos",
+     "prob": 74,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 16,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Josh Giddey 6+ asistencias",
+     "prob": 83,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 10,2",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "James Harden 4+ asistencias",
+     "prob": 80,
+     "conf": "alta",
+     "why": "Lo logró en 10 de sus últimos 10; promedia 6,6 · en duda por lesión",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Buddy Hield 2+ triples",
+     "prob": 85,
+     "conf": "alta",
+     "why": "Lo logró en 10 de sus últimos 10; promedia 3,6",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Matas Buzelis 2+ triples",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 2,7",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "James Harden 2+ triples",
+     "prob": 60,
+     "conf": "media",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 2,8 · en duda por lesión",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Jarrett Allen 6+ rebotes",
+     "prob": 73,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 9,2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "NBA",
+   "id": "401910089",
+   "time": "00:00",
+   "home": "Portland Trail Blazers",
+   "away": "Utah Jazz",
+   "score": null,
+   "meta": "hora UTC−3 · POR 14-7 · UTAH 5-17 · Bajas: Chris Youngblood, Yang Hansen, Damian Lillard, Vit Krejci, Josh Green, Svi Mykhailiuk",
+   "picks": [
+    {
+     "market": "Gana Trail Blazers",
+     "prob": 77,
+     "conf": "alta",
+     "why": "81 % según el modelo de ESPN",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Keyonte George 10+ puntos",
+     "prob": 88,
+     "conf": "alta",
+     "why": "Lo logró en 10 de sus últimos 10; promedia 21,8",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Ja Morant 10+ puntos",
+     "prob": 87,
+     "conf": "alta",
+     "why": "Lo logró en 6 de sus últimos 6; promedia 16,5",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Deni Avdija 20+ puntos",
+     "prob": 83,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 25,0",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Keyonte George 4+ asistencias",
+     "prob": 83,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 6,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Deni Avdija 4+ asistencias",
+     "prob": 83,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 5,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Jrue Holiday 4+ asistencias",
+     "prob": 74,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 5,4",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Keyonte George 2+ triples",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 3,2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Donovan Clingan 10+ rebotes",
+     "prob": 81,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 12,3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Deni Avdija 6+ rebotes",
+     "prob": 73,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 7,6",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  }
+ ]
+}

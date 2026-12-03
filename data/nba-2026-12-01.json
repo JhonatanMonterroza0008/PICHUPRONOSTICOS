@@ -441,7 +441,7 @@
    "time": "22:30",
    "home": "Houston Rockets",
    "away": "Toronto Raptors",
-   "score": null,
+   "score": "119-114",
    "meta": "hora UTC−3 · HOU 16-5 · TOR 8-11 · Bajas: Isaiah Crawford, Kawhi Leonard, RJ Barrett",
    "picks": [
     {
@@ -449,8 +449,8 @@
      "prob": 72,
      "conf": "alta",
      "why": "77 % según el modelo de ESPN y 70 % según las cuotas",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "119-114",
      "top": false
     },
     {
@@ -458,8 +458,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 20,9",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "23 puntos",
      "top": false
     },
     {
@@ -467,8 +467,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 17,8",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "15 puntos",
      "top": false
     },
     {
@@ -476,8 +476,8 @@
      "prob": 83,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 29,4",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "39 puntos",
      "top": false
     },
     {
@@ -485,8 +485,8 @@
      "prob": 82,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 5,2",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "9 asistencias",
      "top": false
     },
     {
@@ -494,8 +494,8 @@
      "prob": 73,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 7,9",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "9 asistencias",
      "top": false
     },
     {
@@ -503,8 +503,8 @@
      "prob": 73,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 6,5",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "8 asistencias",
      "top": false
     },
     {
@@ -512,8 +512,8 @@
      "prob": 84,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 2,8",
-     "result": "pending",
-     "fact": null,
+     "result": "void",
+     "fact": "No jugó",
      "top": false
     },
     {
@@ -521,8 +521,8 @@
      "prob": 76,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 2,7",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "3 triples",
      "top": false
     },
     {
@@ -530,8 +530,8 @@
      "prob": 81,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 8,7",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "10 rebotes",
      "top": false
     },
     {
@@ -539,8 +539,8 @@
      "prob": 73,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 7,6",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "8 rebotes",
      "top": false
     },
     {
@@ -548,8 +548,8 @@
      "prob": 73,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 7,3",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "2 rebotes",
      "top": false
     }
    ]
@@ -560,7 +560,7 @@
    "time": "23:00",
    "home": "Phoenix Suns",
    "away": "LA Clippers",
-   "score": null,
+   "score": "94-104",
    "meta": "hora UTC−3 · PHX 9-10 · LAC 4-15 · Bajas: Mark Williams, Bradley Beal, Jordan Miller",
    "picks": [
     {
@@ -568,8 +568,8 @@
      "prob": 67,
      "conf": "alta",
      "why": "72 % según el modelo de ESPN y 67 % según las cuotas",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "94-104",
      "top": false
     },
     {
@@ -577,8 +577,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 19,0",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "28 puntos",
      "top": false
     },
     {
@@ -586,8 +586,8 @@
      "prob": 74,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 23,7",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "13 puntos",
      "top": false
     },
     {
@@ -595,8 +595,8 @@
      "prob": 74,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 14,6",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "17 puntos",
      "top": false
     },
     {
@@ -604,8 +604,8 @@
      "prob": 82,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 6,3",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "7 asistencias",
      "top": false
     },
     {
@@ -613,8 +613,8 @@
      "prob": 73,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 5,6",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "6 asistencias",
      "top": false
     },
     {
@@ -622,8 +622,8 @@
      "prob": 76,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 2,6",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "1 triples",
      "top": false
     },
     {
@@ -631,8 +631,8 @@
      "prob": 68,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 2,4",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "5 triples",
      "top": false
     }
    ]
@@ -643,7 +643,7 @@
    "time": "00:00",
    "home": "Golden State Warriors",
    "away": "Utah Jazz",
-   "score": null,
+   "score": "110-114",
    "meta": "hora UTC−3 · GS 11-9 · UTAH 4-17 · Bajas: Stephen Curry, Kristaps Porzingis, Svi Mykhailiuk, Lauri Markkanen, Jaren Jackson Jr.",
    "picks": [
     {
@@ -651,8 +651,8 @@
      "prob": 53,
      "conf": "media",
      "why": "51 % según el modelo de ESPN y 59 % según las cuotas",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "110-114",
      "top": false
     },
     {
@@ -660,8 +660,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 21,3",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "18 puntos",
      "top": false
     },
     {
@@ -669,8 +669,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 21,0",
-     "result": "pending",
-     "fact": null,
+     "result": "void",
+     "fact": "No jugó",
      "top": false
     },
     {
@@ -678,8 +678,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 17,4",
-     "result": "pending",
-     "fact": null,
+     "result": "void",
+     "fact": "No jugó",
      "top": false
     },
     {
@@ -687,8 +687,8 @@
      "prob": 82,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 6,7",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "5 asistencias",
      "top": false
     },
     {
@@ -696,8 +696,8 @@
      "prob": 73,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 4,8",
-     "result": "pending",
-     "fact": null,
+     "result": "void",
+     "fact": "No jugó",
      "top": false
     },
     {
@@ -705,8 +705,8 @@
      "prob": 68,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 3,3",
-     "result": "pending",
-     "fact": null,
+     "result": "void",
+     "fact": "No jugó",
      "top": false
     },
     {
@@ -714,8 +714,8 @@
      "prob": 68,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 3,2",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "2 triples",
      "top": false
     },
     {
@@ -723,8 +723,8 @@
      "prob": 60,
      "conf": "media",
      "why": "Lo logró en 8 de sus últimos 10; promedia 2,9 · en duda por lesión",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "3 triples",
      "top": false
     },
     {
@@ -732,8 +732,8 @@
      "prob": 81,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 7,6",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "8 rebotes",
      "top": false
     }
    ]
@@ -744,7 +744,7 @@
    "time": "01:00",
    "home": "Portland Trail Blazers",
    "away": "Minnesota Timberwolves",
-   "score": null,
+   "score": "104-113",
    "meta": "hora UTC−3 · POR 14-6 · MIN 15-6 · Bajas: Chris Youngblood, Robert Williams III, Yang Hansen, Damian Lillard, Vit Krejci, LaMelo Ball",
    "picks": [
     {
@@ -752,8 +752,8 @@
      "prob": 58,
      "conf": "media",
      "why": "59 % según el modelo de ESPN y 62 % según las cuotas",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "104-113",
      "top": false
     },
     {
@@ -761,8 +761,8 @@
      "prob": 59,
      "conf": "media",
      "why": "Línea de la casa 22,5; llegó a 23 en 7 de sus últimos 10; promedia 24,5; el mercado da 51 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "20 puntos",
      "top": true
     },
     {
@@ -770,8 +770,8 @@
      "prob": 59,
      "conf": "media",
      "why": "Línea de la casa 9,5; llegó a 10 en 3 de sus últimos 10; promedia 8,8; el mercado da 49 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "13 puntos",
      "top": true
     },
     {
@@ -779,8 +779,8 @@
      "prob": 58,
      "conf": "media",
      "why": "Línea de la casa 14,5; llegó a 15 en 3 de sus últimos 10; promedia 14,2; el mercado da 51 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "17 puntos",
      "top": false
     },
     {
@@ -788,8 +788,8 @@
      "prob": 64,
      "conf": "media",
      "why": "Línea de la casa 2,5; llegó a 3 en 3 de sus últimos 10; promedia 2,7; el mercado da 38 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "3 asistencias",
      "top": true
     },
     {
@@ -797,8 +797,8 @@
      "prob": 62,
      "conf": "media",
      "why": "Línea de la casa 2,5; llegó a 3 en 7 de sus últimos 10; promedia 3,6; el mercado da 60 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "2 asistencias",
      "top": true
     },
     {
@@ -806,8 +806,8 @@
      "prob": 60,
      "conf": "media",
      "why": "Línea de la casa 1,5; llegó a 2 en 7 de sus últimos 10; promedia 2,3; el mercado da 55 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "3 asistencias",
      "top": true
     },
     {
@@ -815,8 +815,8 @@
      "prob": 67,
      "conf": "alta",
      "why": "Línea de la casa 2,5; llegó a 3 en 2 de sus últimos 10; promedia 1,7; el mercado da 41 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "6 triples",
      "top": true
     },
     {
@@ -824,8 +824,8 @@
      "prob": 62,
      "conf": "media",
      "why": "Línea de la casa 1,5; llegó a 2 en 3 de sus últimos 10; promedia 1,0; el mercado da 43 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "2 triples",
      "top": true
     },
     {
@@ -833,8 +833,8 @@
      "prob": 61,
      "conf": "media",
      "why": "Línea de la casa 1,5; llegó a 2 en 3 de sus últimos 10; promedia 1,0; el mercado da 44 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "3 triples",
      "top": true
     },
     {
@@ -842,8 +842,8 @@
      "prob": 59,
      "conf": "media",
      "why": "Línea de la casa 5,5; llegó a 6 en 3 de sus últimos 10; promedia 4,8; el mercado da 48 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "7 rebotes",
      "top": true
     },
     {
@@ -851,8 +851,8 @@
      "prob": 59,
      "conf": "media",
      "why": "Línea de la casa 3,5; llegó a 4 en 7 de sus últimos 10; promedia 3,9; el mercado da 55 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "3 rebotes",
      "top": true
     },
     {
@@ -860,8 +860,8 @@
      "prob": 58,
      "conf": "media",
      "why": "Línea de la casa 11,5; llegó a 12 en 7 de sus últimos 10; promedia 12,2; el mercado da 52 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "13 rebotes",
      "top": false
     }
    ]

@@ -10,7 +10,7 @@
    "time": "21:00",
    "home": "Detroit Pistons",
    "away": "Memphis Grizzlies",
-   "score": null,
+   "score": "97-89",
    "meta": "hora UTC−3 · DET 13-7 · MEM 15-7 · Bajas: Jalen Duren, Cade Cunningham, Ebuka Okorie, Zach Edey, Scotty Pippen Jr., Cameron Boozer",
    "picks": [
     {
@@ -18,8 +18,8 @@
      "prob": 58,
      "conf": "media",
      "why": "60 % según el modelo de ESPN",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "97-89",
      "top": false
     },
     {
@@ -27,8 +27,8 @@
      "prob": 83,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 19,5",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "12 puntos",
      "top": false
     },
     {
@@ -36,8 +36,8 @@
      "prob": 83,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 15,6",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "12 puntos",
      "top": false
     },
     {
@@ -45,8 +45,8 @@
      "prob": 83,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 12,1",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "11 puntos",
      "top": false
     },
     {
@@ -54,8 +54,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 6,6",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "5 asistencias",
      "top": true
     },
     {
@@ -63,8 +63,8 @@
      "prob": 82,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 6,4",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "6 asistencias",
      "top": false
     },
     {
@@ -72,8 +72,8 @@
      "prob": 84,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 3,4",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "1 triples",
      "top": false
     },
     {
@@ -81,8 +81,8 @@
      "prob": 82,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 7,9",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "4 rebotes",
      "top": false
     },
     {
@@ -90,8 +90,8 @@
      "prob": 65,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 7,2 · en duda por lesión",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "7 rebotes",
      "top": false
     }
    ]
@@ -102,7 +102,7 @@
    "time": "21:00",
    "home": "Philadelphia 76ers",
    "away": "Denver Nuggets",
-   "score": null,
+   "score": "119-103",
    "meta": "hora UTC−3 · PHI 17-5 · DEN 11-8 · Bajas: Dean Wade, Jaylen Brown, Ariel Hukporti, Spencer Jones",
    "picks": [
     {
@@ -110,8 +110,8 @@
      "prob": 57,
      "conf": "media",
      "why": "59 % según el modelo de ESPN",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "119-103",
      "top": false
     },
     {
@@ -119,8 +119,8 @@
      "prob": 83,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 23,1",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "26 puntos",
      "top": false
     },
     {
@@ -128,8 +128,8 @@
      "prob": 83,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 20,3",
-     "result": "pending",
-     "fact": null,
+     "result": "void",
+     "fact": "No jugó",
      "top": false
     },
     {
@@ -137,8 +137,8 @@
      "prob": 83,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 14,4",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "26 puntos",
      "top": false
     },
     {
@@ -146,8 +146,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 8,5",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "11 asistencias",
      "top": true
     },
     {
@@ -155,8 +155,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 5,9",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "7 asistencias",
      "top": true
     },
     {
@@ -164,8 +164,8 @@
      "prob": 73,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 6,4",
-     "result": "pending",
-     "fact": null,
+     "result": "void",
+     "fact": "No jugó",
      "top": false
     },
     {
@@ -173,8 +173,8 @@
      "prob": 82,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 11,3",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "13 rebotes",
      "top": false
     },
     {
@@ -182,8 +182,8 @@
      "prob": 73,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 9,2",
-     "result": "pending",
-     "fact": null,
+     "result": "void",
+     "fact": "No jugó",
      "top": false
     },
     {
@@ -191,8 +191,8 @@
      "prob": 73,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 6,6",
-     "result": "pending",
-     "fact": null,
+     "result": "void",
+     "fact": "No jugó",
      "top": false
     }
    ]
@@ -203,7 +203,7 @@
    "time": "21:30",
    "home": "Boston Celtics",
    "away": "Charlotte Hornets",
-   "score": null,
+   "score": "105-99",
    "meta": "hora UTC−3 · BOS 13-8 · CHA 5-14 · Bajas: Dennis Schroder, Kon Knueppel",
    "picks": [
     {
@@ -211,8 +211,8 @@
      "prob": 82,
      "conf": "alta",
      "why": "86 % según el modelo de ESPN y 83 % según las cuotas",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "105-99",
      "top": false
     },
     {
@@ -220,8 +220,8 @@
      "prob": 55,
      "conf": "media",
      "why": "Diferencia esperada: Celtics +7,5 con los últimos 10 y 10 partidos",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "105-99",
      "top": false
     },
     {
@@ -229,8 +229,8 @@
      "prob": 55,
      "conf": "media",
      "why": "Total esperado 213; lo superaron Celtics en 6 de 10 y Hornets en 8 de 10",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "204 puntos",
      "top": false
     },
     {
@@ -238,8 +238,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 25,8",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "17 puntos",
      "top": true
     },
     {
@@ -247,8 +247,8 @@
      "prob": 83,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 19,0",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "25 puntos",
      "top": false
     },
     {
@@ -256,8 +256,8 @@
      "prob": 75,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 19,2",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "9 puntos",
      "top": false
     },
     {
@@ -265,8 +265,8 @@
      "prob": 82,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 6,1",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "7 asistencias",
      "top": false
     },
     {
@@ -274,8 +274,8 @@
      "prob": 68,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 3,3",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "2 triples",
      "top": false
     },
     {
@@ -283,8 +283,8 @@
      "prob": 68,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 3,0",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "0 triples",
      "top": false
     },
     {
@@ -292,8 +292,8 @@
      "prob": 68,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 2,5",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "2 triples",
      "top": false
     },
     {
@@ -301,8 +301,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 7,8",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "11 rebotes",
      "top": true
     },
     {
@@ -310,8 +310,8 @@
      "prob": 73,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 11,0",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "9 rebotes",
      "top": false
     },
     {
@@ -319,8 +319,8 @@
      "prob": 73,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 8,9",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "5 rebotes",
      "top": false
     }
    ]
@@ -331,7 +331,7 @@
    "time": "22:00",
    "home": "Dallas Mavericks",
    "away": "Orlando Magic",
-   "score": null,
+   "score": "96-104",
    "meta": "hora UTC−3 · DAL 12-8 · ORL 9-10 · Bajas: Tobi Lawal, Marcus Sasser, Tarik Biberovic, Dereck Lively II, Paolo Banchero, Izaiyah Nelson",
    "picks": [
     {
@@ -339,8 +339,8 @@
      "prob": 48,
      "conf": "baja",
      "why": "52 % según el modelo de ESPN y 50 % según las cuotas",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "96-104",
      "top": false
     },
     {
@@ -348,8 +348,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 19,8",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "15 puntos",
      "top": true
     },
     {
@@ -357,8 +357,8 @@
      "prob": 83,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 27,9",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "26 puntos",
      "top": false
     },
     {
@@ -366,8 +366,8 @@
      "prob": 83,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 24,8",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "28 puntos",
      "top": false
     },
     {
@@ -375,8 +375,8 @@
      "prob": 82,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 7,2",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "6 asistencias",
      "top": false
     },
     {
@@ -384,8 +384,8 @@
      "prob": 82,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 6,7",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "3 asistencias",
      "top": false
     },
     {
@@ -393,8 +393,8 @@
      "prob": 82,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 6,4",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "10 asistencias",
      "top": false
     },
     {
@@ -402,8 +402,8 @@
      "prob": 84,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 3,5",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "7 triples",
      "top": false
     },
     {
@@ -411,8 +411,8 @@
      "prob": 76,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 4,4",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "7 triples",
      "top": false
     },
     {
@@ -420,8 +420,8 @@
      "prob": 82,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 8,1",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "9 rebotes",
      "top": false
     },
     {
@@ -429,8 +429,8 @@
      "prob": 73,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 7,2",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "12 rebotes",
      "top": false
     }
    ]
@@ -441,7 +441,7 @@
    "time": "22:00",
    "home": "Milwaukee Bucks",
    "away": "New York Knicks",
-   "score": null,
+   "score": "114-103",
    "meta": "hora UTC−3 · MIL 4-18 · NY 12-9 · Bajas: Kasparas Jakucionis, Myles Turner, Josh Hart, Jordan Clarkson, Andre Drummond",
    "picks": [
     {
@@ -449,8 +449,8 @@
      "prob": 80,
      "conf": "alta",
      "why": "82 % según el modelo de ESPN",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "114-103",
      "top": false
     },
     {
@@ -458,8 +458,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 15,6",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "20 puntos",
      "top": true
     },
     {
@@ -467,8 +467,8 @@
      "prob": 83,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 25,8",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "13 puntos",
      "top": false
     },
     {
@@ -476,8 +476,8 @@
      "prob": 83,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 22,1",
-     "result": "pending",
-     "fact": null,
+     "result": "void",
+     "fact": "No jugó",
      "top": false
     },
     {
@@ -485,8 +485,8 @@
      "prob": 82,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 6,6",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "9 asistencias",
      "top": false
     },
     {
@@ -494,8 +494,8 @@
      "prob": 82,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 5,5",
-     "result": "pending",
-     "fact": null,
+     "result": "void",
+     "fact": "No jugó",
      "top": false
     },
     {
@@ -503,8 +503,8 @@
      "prob": 68,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 2,6",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "3 triples",
      "top": false
     },
     {
@@ -512,8 +512,8 @@
      "prob": 68,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 2,6",
-     "result": "pending",
-     "fact": null,
+     "result": "void",
+     "fact": "No jugó",
      "top": false
     },
     {
@@ -521,8 +521,8 @@
      "prob": 68,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 2,6",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "2 triples",
      "top": false
     },
     {
@@ -530,8 +530,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 12,8",
-     "result": "pending",
-     "fact": null,
+     "result": "void",
+     "fact": "No jugó",
      "top": true
     }
    ]
@@ -542,7 +542,7 @@
    "time": "22:00",
    "home": "New Orleans Pelicans",
    "away": "Los Angeles Lakers",
-   "score": null,
+   "score": "123-129",
    "meta": "hora UTC−3 · NO 7-15 · LAL 16-5",
    "picks": [
     {
@@ -550,8 +550,8 @@
      "prob": 75,
      "conf": "alta",
      "why": "78 % según el modelo de ESPN",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "123-129",
      "top": false
     },
     {
@@ -559,8 +559,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 32,0",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "45 puntos",
      "top": true
     },
     {
@@ -568,8 +568,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 24,0",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "19 puntos",
      "top": true
     },
     {
@@ -577,8 +577,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 12,3",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "11 puntos",
      "top": false
     },
     {
@@ -586,8 +586,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 6,3",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "10 asistencias",
      "top": false
     },
     {
@@ -595,8 +595,8 @@
      "prob": 82,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 7,7",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "11 asistencias",
      "top": false
     },
     {
@@ -604,8 +604,8 @@
      "prob": 73,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 4,0",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "4 asistencias",
      "top": false
     },
     {
@@ -613,8 +613,8 @@
      "prob": 76,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 3,4",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "7 triples",
      "top": false
     },
     {
@@ -622,8 +622,8 @@
      "prob": 82,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 12,0",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "10 rebotes",
      "top": false
     }
    ]
@@ -634,7 +634,7 @@
    "time": "22:00",
    "home": "Oklahoma City Thunder",
    "away": "Brooklyn Nets",
-   "score": null,
+   "score": "111-119",
    "meta": "hora UTC−3 · OKC 11-10 · BKN 5-15 · Bajas: Jaylin Williams, Jalen Williams, Thomas Sorber, Cason Wallace, Chet Holmgren, Moritz Wagner",
    "picks": [
     {
@@ -642,8 +642,8 @@
      "prob": 81,
      "conf": "alta",
      "why": "87 % según el modelo de ESPN y 80 % según las cuotas",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "111-119",
      "top": false
     },
     {
@@ -651,8 +651,8 @@
      "prob": 57,
      "conf": "media",
      "why": "Total esperado 232; lo superaron Thunder en 8 de 10 y Nets en 8 de 10",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "230 puntos",
      "top": false
     },
     {
@@ -660,8 +660,8 @@
      "prob": 83,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 34,0",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "33 puntos",
      "top": false
     },
     {
@@ -669,8 +669,8 @@
      "prob": 83,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 17,4",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "35 puntos",
      "top": false
     },
     {
@@ -678,8 +678,8 @@
      "prob": 83,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 15,5",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "13 puntos",
      "top": false
     },
     {
@@ -687,8 +687,8 @@
      "prob": 68,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 2,9",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "6 triples",
      "top": false
     },
     {
@@ -696,8 +696,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 12,1",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "11 rebotes",
      "top": false
     },
     {
@@ -705,8 +705,8 @@
      "prob": 73,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 8,3",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "8 rebotes",
      "top": false
     }
    ]
@@ -717,7 +717,7 @@
    "time": "22:00",
    "home": "Atlanta Hawks",
    "away": "Indiana Pacers",
-   "score": null,
+   "score": "119-127",
    "meta": "hora UTC−3 · ATL 13-7 · IND 7-14 · Bajas: Jock Landale, Asa Newell, CJ McCollum, Mouhamed Gueye, Henri Veesaar, Tyrese Haliburton",
    "picks": [
     {
@@ -725,8 +725,8 @@
      "prob": 60,
      "conf": "media",
      "why": "62 % según el modelo de ESPN",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "119-127",
      "top": false
     },
     {
@@ -734,8 +734,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 19,5",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "9 puntos",
      "top": false
     },
     {
@@ -743,8 +743,8 @@
      "prob": 75,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 23,1",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "24 puntos",
      "top": false
     },
     {
@@ -752,8 +752,8 @@
      "prob": 75,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 21,9",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "26 puntos",
      "top": false
     },
     {
@@ -761,8 +761,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 6,2",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "6 asistencias",
      "top": false
     },
     {
@@ -770,8 +770,8 @@
      "prob": 73,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 7,5",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "12 asistencias",
      "top": false
     },
     {
@@ -779,8 +779,8 @@
      "prob": 73,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 5,9",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "4 asistencias",
      "top": false
     },
     {
@@ -788,8 +788,8 @@
      "prob": 76,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 2,7",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "0 triples",
      "top": false
     },
     {
@@ -797,8 +797,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 9,8",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "8 rebotes",
      "top": false
     },
     {
@@ -806,8 +806,8 @@
      "prob": 82,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 8,0",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "3 rebotes",
      "top": false
     },
     {
@@ -815,8 +815,8 @@
      "prob": 73,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 11,5",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "4 rebotes",
      "top": false
     }
    ]
@@ -827,7 +827,7 @@
    "time": "22:00",
    "home": "San Antonio Spurs",
    "away": "Toronto Raptors",
-   "score": null,
+   "score": "120-109",
    "meta": "hora UTC−3 · SA 17-5 · TOR 8-12 · Bajas: Stephon Castle, Tobias Harris, Jayden Quaintance, Kawhi Leonard, RJ Barrett",
    "picks": [
     {
@@ -835,8 +835,8 @@
      "prob": 82,
      "conf": "alta",
      "why": "84 % según el modelo de ESPN",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "120-109",
      "top": false
     },
     {
@@ -844,8 +844,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 18,0",
-     "result": "pending",
-     "fact": null,
+     "result": "void",
+     "fact": "No jugó",
      "top": false
     },
     {
@@ -853,8 +853,8 @@
      "prob": 83,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 32,6",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "34 puntos",
      "top": false
     },
     {
@@ -862,8 +862,8 @@
      "prob": 83,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 18,3",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "31 puntos",
      "top": false
     },
     {
@@ -871,8 +871,8 @@
      "prob": 74,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 5,6 · en duda por lesión",
-     "result": "pending",
-     "fact": null,
+     "result": "void",
+     "fact": "No jugó",
      "top": false
     },
     {
@@ -880,8 +880,8 @@
      "prob": 73,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 8,1",
-     "result": "pending",
-     "fact": null,
+     "result": "void",
+     "fact": "No jugó",
      "top": false
     },
     {
@@ -889,8 +889,8 @@
      "prob": 76,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 2,8",
-     "result": "pending",
-     "fact": null,
+     "result": "void",
+     "fact": "No jugó",
      "top": false
     },
     {
@@ -898,8 +898,8 @@
      "prob": 82,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 13,1",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "11 rebotes",
      "top": false
     },
     {
@@ -907,8 +907,8 @@
      "prob": 73,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 7,6",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "10 rebotes",
      "top": false
     }
    ]
