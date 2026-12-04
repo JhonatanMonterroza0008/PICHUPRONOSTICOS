@@ -1,0 +1,620 @@
+{
+ "date": "2026-12-04",
+ "title": "LALIGA, Serie A, 2. Bundesliga, Austrian Bundesliga y más",
+ "note": "Goles con un modelo de Poisson sobre los últimos 10 partidos (los recientes pesan más), mezclado con las cuotas del mercado; córners y tarjetas con los últimos 6 que tienen estadísticas. Cada probabilidad se corrige con el historial de aciertos de ese mercado. Sin datos de árbitros.",
+ "matches": [
+  {
+   "comp": "LALIGA",
+   "id": "401882786",
+   "time": "17:00",
+   "home": "Alavés",
+   "away": "Espanyol",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: ALA 3G 3E 4P · ESP 2G 2E 6P",
+   "picks": [
+    {
+     "market": "Alavés o empate",
+     "prob": 79,
+     "conf": "alta",
+     "why": "Alavés: 1,5 goles a favor y 1,0 en contra; Espanyol: 1,3 y 1,6; el mercado da 49 % a Alavés; cara a cara: ALA domina 3-2",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Más de 4.5 tarjetas",
+     "prob": 71,
+     "conf": "alta",
+     "why": "Se esperan 6,2 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 10.5 córners",
+     "prob": 63,
+     "conf": "media",
+     "why": "Se esperan 8,5 córners: Alavés 5,0 y Espanyol 3,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Serie A",
+   "id": "401874984",
+   "time": "16:45",
+   "home": "Bologna",
+   "away": "AS Roma",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: BOL 2G 3E 5P · ROMA 5G 3E 2P",
+   "picks": [
+    {
+     "market": "AS Roma o empate",
+     "prob": 76,
+     "conf": "alta",
+     "why": "Bologna: 0,7 goles a favor y 1,2 en contra; AS Roma: 2,3 y 1,9; el mercado da 55 % a AS Roma; cara a cara: ROMA domina 2-1-2",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Menos de 5.5 tarjetas",
+     "prob": 65,
+     "conf": "alta",
+     "why": "Se esperan 4,0 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 7.5 córners",
+     "prob": 61,
+     "conf": "media",
+     "why": "Se esperan 9,0 córners: Bologna 4,4 y AS Roma 4,6",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 55,
+     "conf": "media",
+     "why": "Se esperan 3,0 goles; más de 2,5 en 3 de 10 de Bologna y 8 de 10 de AS Roma",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "2. Bundesliga",
+   "id": "401885031",
+   "time": "14:30",
+   "home": "Arminia Bielefeld",
+   "away": "Dynamo Dresden",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: DSC 3G 4E 3P · SGD 3G 2E 5P",
+   "picks": [
+    {
+     "market": "Arminia Bielefeld o empate",
+     "prob": 76,
+     "conf": "alta",
+     "why": "Arminia Bielefeld: 1,7 goles a favor y 1,8 en contra; Dynamo Dresden: 1,8 y 1,8; el mercado da 52 % a Arminia Bielefeld; cara a cara: DSC domina 3-1-1",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Se esperan 3,0 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 10.5 córners",
+     "prob": 60,
+     "conf": "media",
+     "why": "Se esperan 12,1 córners: Arminia Bielefeld 5,2 y Dynamo Dresden 6,9",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 59,
+     "conf": "media",
+     "why": "Se esperan 3,2 goles; más de 2,5 en 9 de 10 de Arminia Bielefeld y 6 de 10 de Dynamo Dresden",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 57,
+     "conf": "media",
+     "why": "Goles esperados: Arminia Bielefeld 1,7, Dynamo Dresden 1,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "2. Bundesliga",
+   "id": "401885030",
+   "time": "14:30",
+   "home": "Energie Cottbus",
+   "away": "VfL Osnabruck",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: COT 2G 4E 4P · OSN 4G 1E 5P",
+   "picks": [
+    {
+     "market": "Energie Cottbus o empate",
+     "prob": 69,
+     "conf": "alta",
+     "why": "Energie Cottbus: 1,8 goles a favor y 2,2 en contra; VfL Osnabruck: 2,0 y 2,5; el mercado da 37 % a Energie Cottbus; cara a cara: empatados 1-1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Energie Cottbus saca más córners",
+     "prob": 66,
+     "conf": "alta",
+     "why": "Se esperan 11,5 córners: Energie Cottbus 7,0 y VfL Osnabruck 4,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 65,
+     "conf": "alta",
+     "why": "Se esperan 3,6 goles; más de 2,5 en 7 de 10 de Energie Cottbus y 8 de 10 de VfL Osnabruck",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 9.5 córners",
+     "prob": 64,
+     "conf": "media",
+     "why": "Se esperan 11,5 córners: Energie Cottbus 7,0 y VfL Osnabruck 4,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 62,
+     "conf": "media",
+     "why": "Goles esperados: Energie Cottbus 2,0, VfL Osnabruck 1,6",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 61,
+     "conf": "media",
+     "why": "Se esperan 3,5 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Austrian Bundesliga",
+   "id": "401881732",
+   "time": "15:30",
+   "home": "SC Rheindorf Altach",
+   "away": "RB Salzburg",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: SCR 3G 0E 7P · SLZ 6G 3E 1P",
+   "picks": [
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 77,
+     "conf": "alta",
+     "why": "Se esperan 2,1 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "RB Salzburg o empate",
+     "prob": 75,
+     "conf": "alta",
+     "why": "SC Rheindorf Altach: 1,2 goles a favor y 1,5 en contra; RB Salzburg: 1,6 y 1,3; el mercado da 54 % a RB Salzburg; cara a cara: SLZ domina 2-0-3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 8.5 córners",
+     "prob": 65,
+     "conf": "alta",
+     "why": "Se esperan 10,6 córners: SC Rheindorf Altach 4,6 y RB Salzburg 6,0",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Ligue 1",
+   "id": "401876378",
+   "time": "16:45",
+   "home": "Toulouse",
+   "away": "Paris Saint-Germain",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: TOU 2G 3E 5P · PSG 4G 3E 3P",
+   "picks": [
+    {
+     "market": "Paris Saint-Germain o empate",
+     "prob": 79,
+     "conf": "alta",
+     "why": "Toulouse: 1,2 goles a favor y 2,0 en contra; Paris Saint-Germain: 1,4 y 1,5; el mercado da 67 % a Paris Saint-Germain; cara a cara: PSG domina 4-1",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 75,
+     "conf": "alta",
+     "why": "Se esperan 2,3 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 9.5 córners",
+     "prob": 62,
+     "conf": "media",
+     "why": "Se esperan 7,7 córners: Toulouse 3,3 y Paris Saint-Germain 4,4",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 61,
+     "conf": "media",
+     "why": "Se esperan 3,3 goles; más de 2,5 en 8 de 10 de Toulouse y 7 de 10 de Paris Saint-Germain",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 58,
+     "conf": "media",
+     "why": "Goles esperados: Toulouse 1,6, Paris Saint-Germain 1,7",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "English FA Cup",
+   "id": "401933793",
+   "time": "16:30",
+   "home": "Wimborne Town",
+   "away": "Bradford City",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: WIM 4G 3E 0P · BRD 7G 1E 2P",
+   "picks": [
+    {
+     "market": "Gana Bradford City",
+     "prob": 61,
+     "conf": "media",
+     "why": "Wimborne Town: 1,4 goles a favor y 0,6 en contra; Bradford City: 1,2 y 0,4; el mercado da 77 % a Bradford City",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 2.5 goles",
+     "prob": 55,
+     "conf": "media",
+     "why": "Se esperan 2,5 goles; más de 2,5 en 2 de 7 de Wimborne Town y 2 de 10 de Bradford City",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "English FA Cup",
+   "id": "401933818",
+   "time": "16:45",
+   "home": "Wycombe Wanderers",
+   "away": "Milton Keynes Dons",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: WYC 3G 4E 3P · MKD 1G 6E 3P",
+   "picks": [
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 74,
+     "conf": "alta",
+     "why": "Se esperan 2,4 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Wycombe Wanderers o empate",
+     "prob": 72,
+     "conf": "alta",
+     "why": "Wycombe Wanderers: 1,4 goles a favor y 1,8 en contra; Milton Keynes Dons: 1,1 y 1,7; el mercado da 41 % a Wycombe Wanderers; cara a cara: WYC domina 2-1-2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 8.5 córners",
+     "prob": 67,
+     "conf": "alta",
+     "why": "Se esperan 10,8 córners: Wycombe Wanderers 5,6 y Milton Keynes Dons 5,2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 56,
+     "conf": "media",
+     "why": "Se esperan 3,0 goles; más de 2,5 en 6 de 10 de Wycombe Wanderers y 5 de 10 de Milton Keynes Dons",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "SPFL Championship",
+   "id": "401878515",
+   "time": "16:30",
+   "home": "Livingston",
+   "away": "Raith Rovers",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: LIV 5G 2E 3P · RRFC 6G 3E 1P",
+   "picks": [
+    {
+     "market": "Livingston o empate",
+     "prob": 78,
+     "conf": "alta",
+     "why": "Livingston: 2,1 goles a favor y 0,5 en contra; Raith Rovers: 1,5 y 0,6; el mercado da 47 % a Livingston; cara a cara: LIV domina 3-1-1",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Menos de 2.5 goles",
+     "prob": 56,
+     "conf": "media",
+     "why": "Se esperan 2,4 goles; más de 2,5 en 2 de 10 de Livingston y 3 de 10 de Raith Rovers",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "EFL Championship",
+   "id": "401880116",
+   "time": "17:00",
+   "home": "Sheffield United",
+   "away": "West Ham United",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: SHU 4G 3E 3P · WHU 6G 2E 2P",
+   "picks": [
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 73,
+     "conf": "alta",
+     "why": "Se esperan 2,6 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "West Ham United o empate",
+     "prob": 71,
+     "conf": "alta",
+     "why": "Sheffield United: 1,4 goles a favor y 0,9 en contra; West Ham United: 2,7 y 1,4; el mercado da 40 % a West Ham United; cara a cara: WHU domina 3-1-1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "West Ham United saca más córners",
+     "prob": 66,
+     "conf": "alta",
+     "why": "Se esperan 10,5 córners: Sheffield United 4,0 y West Ham United 6,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 8.5 córners",
+     "prob": 64,
+     "conf": "media",
+     "why": "Se esperan 10,5 córners: Sheffield United 4,0 y West Ham United 6,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Women's International Friendly",
+   "id": "401934257",
+   "time": "04:00",
+   "home": "Albania",
+   "away": "Thailand",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: ALB 4G 0E 6P · THA 0G 1E 9P",
+   "picks": [
+    {
+     "market": "Albania o empate",
+     "prob": 76,
+     "conf": "alta",
+     "why": "Albania: 1,6 goles a favor y 3,1 en contra; Thailand: 0,3 y 4,4; sin cuotas del mercado",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 76,
+     "conf": "alta",
+     "why": "Se esperan 4,8 goles; más de 2,5 en 10 de 10 de Albania y 6 de 10 de Thailand",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 66,
+     "conf": "alta",
+     "why": "Goles esperados: Albania 3,2, Thailand 1,6",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Japanese J1 League",
+   "id": "401877522",
+   "time": "06:30",
+   "home": "FC Tokyo",
+   "away": "Kawasaki Frontale",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: TOK 4G 5E 1P · KAW 3G 3E 4P",
+   "picks": [
+    {
+     "market": "FC Tokyo o empate",
+     "prob": 79,
+     "conf": "alta",
+     "why": "FC Tokyo: 1,3 goles a favor y 0,8 en contra; Kawasaki Frontale: 1,6 y 1,8; el mercado da 57 % a FC Tokyo; cara a cara: TOK domina 3-2",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 70,
+     "conf": "alta",
+     "why": "Se esperan 2,8 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "FC Tokyo saca más córners",
+     "prob": 62,
+     "conf": "media",
+     "why": "Se esperan 10,0 córners: FC Tokyo 6,0 y Kawasaki Frontale 4,0",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 8.5 córners",
+     "prob": 60,
+     "conf": "media",
+     "why": "Se esperan 10,0 córners: FC Tokyo 6,0 y Kawasaki Frontale 4,0",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 56,
+     "conf": "media",
+     "why": "Se esperan 3,0 goles; más de 2,5 en 4 de 10 de FC Tokyo y 5 de 10 de Kawasaki Frontale",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Women's International Friendly",
+   "id": "401933862",
+   "time": "08:00",
+   "home": "Türkiye",
+   "away": "Cameroon",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: TUR 4G 2E 4P · CMR 2G 0E 8P",
+   "picks": [
+    {
+     "market": "Gana Türkiye",
+     "prob": 62,
+     "conf": "media",
+     "why": "Türkiye: 1,3 goles a favor y 1,1 en contra; Cameroon: 0,5 y 2,9; sin cuotas del mercado",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 56,
+     "conf": "media",
+     "why": "Se esperan 3,0 goles; más de 2,5 en 4 de 10 de Türkiye y 7 de 10 de Cameroon",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Women's International Friendly",
+   "id": "401934221",
+   "time": "08:35",
+   "home": "China",
+   "away": "Malawi",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: CHN 5G 2E 3P · MWI 7G 0E 3P",
+   "picks": [
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 76,
+     "conf": "alta",
+     "why": "Se esperan 4,7 goles; más de 2,5 en 5 de 10 de China y 10 de 10 de Malawi",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 70,
+     "conf": "alta",
+     "why": "Goles esperados: China 2,0, Malawi 2,7",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Malawi o empate",
+     "prob": 65,
+     "conf": "alta",
+     "why": "China: 1,8 goles a favor y 1,1 en contra; Malawi: 4,7 y 2,0; sin cuotas del mercado",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  }
+ ]
+}

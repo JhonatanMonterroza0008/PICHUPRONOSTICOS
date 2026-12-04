@@ -488,7 +488,7 @@
    "time": "23:00",
    "home": "CD Guastatoya",
    "away": "Xelajú MC",
-   "score": null,
+   "score": "1-0",
    "meta": "hora UTC−3 · últimos partidos: GUA 6G 1E 3P · XEL 2G 3E 5P",
    "picks": [
     {
@@ -496,8 +496,8 @@
      "prob": 71,
      "conf": "alta",
      "why": "CD Guastatoya: 1,5 goles a favor y 1,0 en contra; Xelajú MC: 1,0 y 1,5; cara a cara: empatados 2-2-1; sin cuotas del mercado",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "1-0",
      "top": false
     }
    ]
