@@ -212,7 +212,7 @@
    "time": "00:00",
    "home": "Portland Trail Blazers",
    "away": "Utah Jazz",
-   "score": null,
+   "score": "118-109",
    "meta": "hora UTC−3 · POR 14-7 · UTAH 5-17 · Bajas: Chris Youngblood, Yang Hansen, Damian Lillard, Vit Krejci, Josh Green, Svi Mykhailiuk",
    "picks": [
     {
@@ -220,8 +220,8 @@
      "prob": 77,
      "conf": "alta",
      "why": "81 % según el modelo de ESPN",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "118-109",
      "top": false
     },
     {
@@ -229,8 +229,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 21,8",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "19 puntos",
      "top": true
     },
     {
@@ -238,8 +238,8 @@
      "prob": 87,
      "conf": "alta",
      "why": "Lo logró en 6 de sus últimos 6; promedia 16,5",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "14 puntos",
      "top": true
     },
     {
@@ -247,8 +247,8 @@
      "prob": 83,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 25,0",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "27 puntos",
      "top": true
     },
     {
@@ -256,8 +256,8 @@
      "prob": 83,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 6,5",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "3 asistencias",
      "top": false
     },
     {
@@ -265,8 +265,8 @@
      "prob": 83,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 5,5",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "10 asistencias",
      "top": false
     },
     {
@@ -274,8 +274,8 @@
      "prob": 74,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 5,4",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "3 asistencias",
      "top": false
     },
     {
@@ -283,8 +283,8 @@
      "prob": 68,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 3,2",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "1 triples",
      "top": false
     },
     {
@@ -292,8 +292,8 @@
      "prob": 81,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 12,3",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "14 rebotes",
      "top": false
     },
     {
@@ -301,8 +301,8 @@
      "prob": 73,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 7,6",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "8 rebotes",
      "top": false
     }
    ]

@@ -10,7 +10,7 @@
    "time": "21:00",
    "home": "Atlanta Hawks",
    "away": "Philadelphia 76ers",
-   "score": null,
+   "score": "107-98",
    "meta": "hora UTC−3 · ATL 13-8 · PHI 18-5 · Bajas: Asa Newell, CJ McCollum, Mouhamed Gueye, Henri Veesaar, Dean Wade, Jaylen Brown",
    "picks": [
     {
@@ -18,8 +18,8 @@
      "prob": 46,
      "conf": "baja",
      "why": "51 % según el modelo de ESPN y 48 % según las cuotas",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "107-98",
      "top": false
     },
     {
@@ -27,8 +27,8 @@
      "prob": 66,
      "conf": "alta",
      "why": "Línea de la casa 20,5; llegó a 21 en 1 de sus últimos 10; promedia 18,4; el mercado da 52 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "21 puntos",
      "top": true
     },
     {
@@ -36,8 +36,8 @@
      "prob": 62,
      "conf": "media",
      "why": "Línea de la casa 4,5; llegó a 5 en 8 de sus últimos 10; promedia 7,1; el mercado da 51 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "4 puntos",
      "top": false
     },
     {
@@ -45,8 +45,8 @@
      "prob": 58,
      "conf": "media",
      "why": "Línea de la casa 10,5; llegó a 11 en 3 de sus últimos 10; promedia 8,9; el mercado da 51 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "17 puntos",
      "top": false
     },
     {
@@ -54,8 +54,8 @@
      "prob": 65,
      "conf": "alta",
      "why": "Línea de la casa 7,5; llegó a 8 en 2 de sus últimos 10; promedia 5,7; el mercado da 46 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "6 asistencias",
      "top": true
     },
     {
@@ -63,8 +63,8 @@
      "prob": 63,
      "conf": "media",
      "why": "Línea de la casa 7,5; llegó a 8 en 2 de sus últimos 10; promedia 6,4; el mercado da 50 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "4 asistencias",
      "top": false
     },
     {
@@ -72,8 +72,8 @@
      "prob": 63,
      "conf": "media",
      "why": "Línea de la casa 2,5; llegó a 3 en 2 de sus últimos 10; promedia 1,9; el mercado da 49 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "2 asistencias",
      "top": false
     },
     {
@@ -81,8 +81,8 @@
      "prob": 66,
      "conf": "alta",
      "why": "Línea de la casa 3,5; llegó a 4 en 2 de sus últimos 10; promedia 2,5; el mercado da 42 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "3 triples",
      "top": true
     },
     {
@@ -90,8 +90,8 @@
      "prob": 64,
      "conf": "media",
      "why": "Línea de la casa 0,5; llegó a 1 en 8 de sus últimos 10; promedia 1,5; el mercado da 66 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "1 triples",
      "top": true
     },
     {
@@ -99,8 +99,8 @@
      "prob": 64,
      "conf": "media",
      "why": "Línea de la casa 1,5; llegó a 2 en 3 de sus últimos 10; promedia 1,0; el mercado da 39 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "0 triples",
      "top": true
     },
     {
@@ -108,8 +108,8 @@
      "prob": 64,
      "conf": "media",
      "why": "Línea de la casa 7,5; llegó a 8 en 2 de sus últimos 10; promedia 6,6; el mercado da 47 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "4 rebotes",
      "top": false
     },
     {
@@ -117,8 +117,8 @@
      "prob": 63,
      "conf": "media",
      "why": "Línea de la casa 3,5; llegó a 4 en 3 de sus últimos 10; promedia 2,9; el mercado da 41 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "7 rebotes",
      "top": false
     },
     {
@@ -126,8 +126,8 @@
      "prob": 59,
      "conf": "media",
      "why": "Línea de la casa 6,5; llegó a 7 en 3 de sus últimos 10; promedia 5,5; el mercado da 49 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "6 rebotes",
      "top": false
     }
    ]

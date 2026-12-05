@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-05",
+ "sport": "nba",
+ "title": "NBA, 2 partidos",
+ "note": "Jugadores: líneas reales de una casa de apuestas (DraftKings, vía ESPN; en Rushbet suelen ser iguales o variar medio punto), mezclando sus últimos 10 partidos con la cuota. Si un partido aún no tiene líneas, el umbral es propio. Hándicap, total y cuotas: líneas de una casa de apuestas tomadas el día del partido. Cada probabilidad se corrige con el historial de aciertos de ese mercado.",
+ "matches": [
+  {
+   "comp": "NBA",
+   "id": "401909452",
+   "time": "21:30",
+   "home": "Detroit Pistons",
+   "away": "Boston Celtics",
+   "score": null,
+   "meta": "hora UTC−3 · DET 14-7 · BOS 14-8 · Bajas: Ebuka Okorie, Cade Cunningham, Jalen Duren, Taurean Prince",
+   "picks": [
+    {
+     "market": "Gana Celtics (cuota 1.54)",
+     "prob": 57,
+     "conf": "media",
+     "why": "58 % según el modelo de ESPN y 62 % según las cuotas",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Hándicap Pistons +4.5 (cuota 1.93)",
+     "prob": 57,
+     "conf": "media",
+     "why": "Diferencia esperada: Pistons +2,2 con los últimos 10 y 10 partidos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Derrick White 12+ puntos (cuota 1.79)",
+     "prob": 63,
+     "conf": "media",
+     "why": "Línea de la casa 11,5; llegó a 12 en 8 de sus últimos 10; promedia 13,3; el mercado da 53 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Duncan Robinson 12+ puntos (cuota 1.83)",
+     "prob": 62,
+     "conf": "media",
+     "why": "Línea de la casa 11,5; llegó a 12 en 8 de sus últimos 10; promedia 15,6; el mercado da 51 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Neemias Queta 10+ puntos (cuota 1.92)",
+     "prob": 61,
+     "conf": "media",
+     "why": "Línea de la casa 9,5; llegó a 10 en 8 de sus últimos 10; promedia 12,5; el mercado da 49 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Neemias Queta 2+ asistencias (cuota 1.59)",
+     "prob": 62,
+     "conf": "media",
+     "why": "Línea de la casa 1,5; llegó a 2 en 7 de sus últimos 10; promedia 2,0; el mercado da 59 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Derrick White 4+ asistencias (cuota 1.62)",
+     "prob": 61,
+     "conf": "media",
+     "why": "Línea de la casa 3,5; llegó a 4 en 7 de sus últimos 10; promedia 4,6; el mercado da 58 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Duncan Robinson 2+ asistencias (cuota 1.61)",
+     "prob": 61,
+     "conf": "media",
+     "why": "Línea de la casa 1,5; llegó a 2 en 7 de sus últimos 10; promedia 1,9; el mercado da 58 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Kevin Huerter menos de 1.5 triples (cuota 1.54)",
+     "prob": 64,
+     "conf": "media",
+     "why": "Línea de la casa 1,5; llegó a 2 en 3 de sus últimos 10; promedia 1,1; el mercado da 39 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Derrick White 2+ triples (cuota 1.60)",
+     "prob": 60,
+     "conf": "media",
+     "why": "Línea de la casa 1,5; llegó a 2 en 8 de sus últimos 10; promedia 2,2; el mercado da 58 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "John Collins menos de 1.5 triples (cuota 1.48)",
+     "prob": 57,
+     "conf": "media",
+     "why": "Línea de la casa 1,5; llegó a 2 en 5 de sus últimos 10; promedia 2,0; el mercado da 37 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Daniss Jenkins menos de 4.5 rebotes (cuota 1.64)",
+     "prob": 70,
+     "conf": "alta",
+     "why": "Línea de la casa 4,5; llegó a 5 en 1 de sus últimos 10; promedia 3,5; el mercado da 43 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Derrick White 3+ rebotes (cuota 1.58)",
+     "prob": 61,
+     "conf": "media",
+     "why": "Línea de la casa 2,5; llegó a 3 en 7 de sus últimos 10; promedia 3,2; el mercado da 59 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Kevin Huerter 3+ rebotes (cuota 1.64)",
+     "prob": 56,
+     "conf": "media",
+     "why": "Línea de la casa 2,5; llegó a 3 en 6 de sus últimos 10; promedia 3,7; el mercado da 57 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "NBA",
+   "id": "401909453",
+   "time": "00:00",
+   "home": "Portland Trail Blazers",
+   "away": "Memphis Grizzlies",
+   "score": null,
+   "meta": "hora UTC−3 · POR 15-7 · MEM 15-8 · Bajas: Yang Hansen, Robert Williams III, Damian Lillard, Vit Krejci, Scotty Pippen Jr., Cameron Boozer",
+   "picks": [
+    {
+     "market": "Gana Trail Blazers (cuota 1.58)",
+     "prob": 58,
+     "conf": "media",
+     "why": "60 % según el modelo de ESPN y 61 % según las cuotas",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ty Jerome menos de 21.5 puntos (cuota 1.84)",
+     "prob": 59,
+     "conf": "media",
+     "why": "Línea de la casa 21,5; llegó a 22 en 3 de sus últimos 10; promedia 18,8; el mercado da 49 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ja Morant menos de 18.5 puntos (cuota 1.83)",
+     "prob": 59,
+     "conf": "media",
+     "why": "Línea de la casa 18,5; llegó a 19 en 2 de sus últimos 7; promedia 16,1; el mercado da 49 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Deni Avdija 26+ puntos (cuota 1.83)",
+     "prob": 58,
+     "conf": "media",
+     "why": "Línea de la casa 25,5; llegó a 26 en 7 de sus últimos 10; promedia 25,3; el mercado da 51 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Donovan Clingan menos de 2.5 asistencias (cuota 1.52)",
+     "prob": 60,
+     "conf": "media",
+     "why": "Línea de la casa 2,5; llegó a 3 en 4 de sus últimos 10; promedia 2,7; el mercado da 38 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ja Morant menos de 6.5 asistencias (cuota 1.65)",
+     "prob": 56,
+     "conf": "media",
+     "why": "Línea de la casa 6,5; llegó a 7 en 3 de sus últimos 7; promedia 5,6; el mercado da 43 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ty Jerome menos de 4.5 asistencias (cuota 1.80)",
+     "prob": 55,
+     "conf": "media",
+     "why": "Línea de la casa 4,5; llegó a 5 en 4 de sus últimos 10; promedia 4,7; el mercado da 48 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Cedric Coward menos de 2.5 triples (cuota 1.52)",
+     "prob": 60,
+     "conf": "media",
+     "why": "Línea de la casa 2,5; llegó a 3 en 4 de sus últimos 10; promedia 2,4; el mercado da 39 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ty Jerome menos de 2.5 triples (cuota 1.78)",
+     "prob": 60,
+     "conf": "media",
+     "why": "Línea de la casa 2,5; llegó a 3 en 3 de sus últimos 10; promedia 2,3; el mercado da 48 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Sidy Cissoko menos de 1.5 triples (cuota 1.58)",
+     "prob": 59,
+     "conf": "media",
+     "why": "Línea de la casa 1,5; llegó a 2 en 4 de sus últimos 10; promedia 1,4; el mercado da 41 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ty Jerome 3+ rebotes (cuota 1.63)",
+     "prob": 61,
+     "conf": "media",
+     "why": "Línea de la casa 2,5; llegó a 3 en 7 de sus últimos 10; promedia 3,5; el mercado da 57 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Donovan Clingan 12+ rebotes (cuota 1.91)",
+     "prob": 60,
+     "conf": "media",
+     "why": "Línea de la casa 11,5; llegó a 12 en 8 de sus últimos 10; promedia 12,6; el mercado da 49 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ja Morant menos de 3.5 rebotes (cuota 1.72)",
+     "prob": 60,
+     "conf": "media",
+     "why": "Línea de la casa 3,5; llegó a 4 en 2 de sus últimos 7; promedia 2,6; el mercado da 46 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  }
+ ]
+}
