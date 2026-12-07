@@ -1,0 +1,647 @@
+{
+ "date": "2026-12-07",
+ "title": "LALIGA 2, LALIGA, Serie A, English FA Cup y más",
+ "note": "Goles con un modelo de Poisson sobre los últimos 10 partidos (los recientes pesan más), mezclado con las cuotas del mercado; córners y tarjetas con los últimos 6 que tienen estadísticas. Cada probabilidad se corrige con el historial de aciertos de ese mercado. Sin datos de árbitros.",
+ "matches": [
+  {
+   "comp": "LALIGA 2",
+   "id": "401882293",
+   "time": "12:15",
+   "home": "Burgos",
+   "away": "Cádiz",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: BUR 4G 3E 3P · CAD 1G 4E 5P",
+   "picks": [
+    {
+     "market": "Burgos o empate",
+     "prob": 79,
+     "conf": "alta",
+     "why": "Burgos: 1,2 goles a favor y 1,0 en contra; Cádiz: 1,0 y 1,5; el mercado da 47 % a Burgos; cara a cara: BUR domina 1-0-3",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Más de 3.5 tarjetas",
+     "prob": 64,
+     "conf": "media",
+     "why": "Se esperan 4,5 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 9.5 córners",
+     "prob": 56,
+     "conf": "media",
+     "why": "Se esperan 8,1 córners: Burgos 3,4 y Cádiz 4,7",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 2.5 goles",
+     "prob": 55,
+     "conf": "media",
+     "why": "Se esperan 2,4 goles; más de 2,5 en 5 de 10 de Burgos y 5 de 10 de Cádiz",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "LALIGA 2",
+   "id": "401883098",
+   "time": "14:30",
+   "home": "Córdoba",
+   "away": "Las Palmas",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: COR 4G 0E 6P · LPA 4G 2E 4P",
+   "picks": [
+    {
+     "market": "Córdoba o empate",
+     "prob": 71,
+     "conf": "alta",
+     "why": "Córdoba: 1,4 goles a favor y 2,3 en contra; Las Palmas: 1,7 y 1,5; el mercado da 53 % a Córdoba; cara a cara: empatados 2-2-1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Córdoba saca más córners",
+     "prob": 65,
+     "conf": "alta",
+     "why": "Se esperan 8,3 córners: Córdoba 5,2 y Las Palmas 3,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 5.5 tarjetas",
+     "prob": 64,
+     "conf": "media",
+     "why": "Se esperan 4,2 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 63,
+     "conf": "media",
+     "why": "Se esperan 3,4 goles; más de 2,5 en 9 de 10 de Córdoba y 7 de 10 de Las Palmas",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 61,
+     "conf": "media",
+     "why": "Goles esperados: Córdoba 1,6, Las Palmas 1,9",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "LALIGA",
+   "id": "401882778",
+   "time": "17:00",
+   "home": "Sevilla",
+   "away": "Málaga",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: SEV 4G 2E 4P · MCF 1G 4E 5P",
+   "picks": [
+    {
+     "market": "Gana Sevilla",
+     "prob": 62,
+     "conf": "media",
+     "why": "Sevilla: 1,5 goles a favor y 1,6 en contra; Málaga: 1,3 y 1,9; el mercado da 66 % a Sevilla; cara a cara: SEV domina 4-1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 56,
+     "conf": "media",
+     "why": "Se esperan 3,0 goles; más de 2,5 en 7 de 10 de Sevilla y 5 de 10 de Málaga",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 55,
+     "conf": "media",
+     "why": "Goles esperados: Sevilla 1,7, Málaga 1,3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Serie A",
+   "id": "401875011",
+   "time": "14:30",
+   "home": "Venezia",
+   "away": "Sassuolo",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: VEN 2G 1E 7P · SAS 3G 3E 4P",
+   "picks": [
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 78,
+     "conf": "alta",
+     "why": "Se esperan 2,0 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Venezia o empate",
+     "prob": 71,
+     "conf": "alta",
+     "why": "Venezia: 1,6 goles a favor y 1,9 en contra; Sassuolo: 1,9 y 1,7; el mercado da 42 % a Venezia; cara a cara: SAS domina 2-0",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 7.5 córners",
+     "prob": 64,
+     "conf": "media",
+     "why": "Se esperan 9,2 córners: Venezia 5,0 y Sassuolo 4,2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 58,
+     "conf": "media",
+     "why": "Se esperan 3,1 goles; más de 2,5 en 7 de 10 de Venezia y 8 de 10 de Sassuolo",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 57,
+     "conf": "media",
+     "why": "Goles esperados: Venezia 1,6, Sassuolo 1,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Serie A",
+   "id": "401875107",
+   "time": "16:45",
+   "home": "Fiorentina",
+   "away": "Cagliari",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: FIO 4G 3E 3P · CAG 5G 2E 3P",
+   "picks": [
+    {
+     "market": "Fiorentina o empate",
+     "prob": 79,
+     "conf": "alta",
+     "why": "Fiorentina: 2,1 goles a favor y 1,8 en contra; Cagliari: 0,7 y 0,7; el mercado da 56 % a Fiorentina; cara a cara: FIO domina 3-1-1",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 64,
+     "conf": "media",
+     "why": "Se esperan 3,3 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "English FA Cup",
+   "id": "401933801",
+   "time": "16:30",
+   "home": "Guiseley",
+   "away": "Notts County",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: GUI 5G 1E 0P · NCO 2G 5E 3P",
+   "picks": [
+    {
+     "market": "Notts County o empate",
+     "prob": 69,
+     "conf": "alta",
+     "why": "Guiseley: 2,2 goles a favor y 0,8 en contra; Notts County: 1,2 y 1,2; el mercado da 62 % a Notts County",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 55,
+     "conf": "media",
+     "why": "Se esperan 2,9 goles; más de 2,5 en 4 de 6 de Guiseley y 4 de 10 de Notts County",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Saudi Pro League",
+   "id": "401900898",
+   "time": "10:40",
+   "home": "Abha",
+   "away": "Al Kholood",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: ABH 0G 3E 7P · KHO 4G 3E 3P",
+   "picks": [
+    {
+     "market": "Al Kholood o empate",
+     "prob": 76,
+     "conf": "alta",
+     "why": "Abha: 0,6 goles a favor y 1,7 en contra; Al Kholood: 2,1 y 1,5; el mercado da 43 % a Al Kholood",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Más de 3.5 tarjetas",
+     "prob": 64,
+     "conf": "media",
+     "why": "Se esperan 4,5 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Abha saca más córners",
+     "prob": 63,
+     "conf": "media",
+     "why": "Se esperan 7,4 córners: Abha 4,6 y Al Kholood 2,8",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "AFC Champions League Elite",
+   "id": "401912580",
+   "time": "10:45",
+   "home": "Pakhtakor",
+   "away": "Tractor",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: PAK 1G 2E 3P · TRA 0G 2E 3P",
+   "picks": [
+    {
+     "market": "Pakhtakor o empate",
+     "prob": 76,
+     "conf": "alta",
+     "why": "Pakhtakor: 1,3 goles a favor y 1,6 en contra; Tractor: 0,7 y 1,8; el mercado da 42 % a Pakhtakor; cara a cara: ",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 74,
+     "conf": "alta",
+     "why": "Se esperan 2,5 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Más de 7.5 córners",
+     "prob": 61,
+     "conf": "media",
+     "why": "Se esperan 8,9 córners: Pakhtakor 5,1 y Tractor 3,8",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "AFC Champions League Elite",
+   "id": "401912589",
+   "time": "13:00",
+   "home": "Al Qadsiah",
+   "away": "Al-Shamal",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: QAD 8G 1E 1P · ALS 2G 2E 1P",
+   "picks": [
+    {
+     "market": "Gana Al Qadsiah",
+     "prob": 70,
+     "conf": "alta",
+     "why": "Al Qadsiah: 2,8 goles a favor y 0,8 en contra; Al-Shamal: 1,3 y 0,9; el mercado da 72 % a Al Qadsiah",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 63,
+     "conf": "media",
+     "why": "Se esperan 3,4 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 60,
+     "conf": "media",
+     "why": "Se esperan 3,3 goles; más de 2,5 en 7 de 10 de Al Qadsiah y 2 de 5 de Al-Shamal",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Turkish Super Lig",
+   "id": "401888235",
+   "time": "14:00",
+   "home": "Kasimpasa",
+   "away": "Goztepe",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: KAS 5G 4E 1P · GOZ 4G 3E 3P",
+   "picks": [
+    {
+     "market": "Más de 3.5 tarjetas",
+     "prob": 72,
+     "conf": "alta",
+     "why": "Se esperan 5,2 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Kasimpasa o empate",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Kasimpasa: 1,7 goles a favor y 0,8 en contra; Goztepe: 2,0 y 1,9; cara a cara: GOZ domina 3-1-1; sin cuotas del mercado",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 7.5 córners",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Se esperan 9,8 córners: Kasimpasa 3,7 y Goztepe 6,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Goztepe saca más córners",
+     "prob": 66,
+     "conf": "alta",
+     "why": "Se esperan 9,8 córners: Kasimpasa 3,7 y Goztepe 6,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 59,
+     "conf": "media",
+     "why": "Se esperan 3,2 goles; más de 2,5 en 6 de 10 de Kasimpasa y 8 de 10 de Goztepe",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 57,
+     "conf": "media",
+     "why": "Goles esperados: Kasimpasa 1,9, Goztepe 1,3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Greek Super League",
+   "id": "401896715",
+   "time": "14:00",
+   "home": "Panetolikos",
+   "away": "Atromitos",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: PAN 3G 1E 6P · ATRO 1G 2E 7P",
+   "picks": [
+    {
+     "market": "Más de 4.5 tarjetas",
+     "prob": 71,
+     "conf": "alta",
+     "why": "Se esperan 6,3 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Atromitos o empate",
+     "prob": 69,
+     "conf": "alta",
+     "why": "Panetolikos: 1,2 goles a favor y 1,5 en contra; Atromitos: 0,8 y 1,5; el mercado da 44 % a Atromitos; cara a cara: ATRO domina 3-1-1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 10.5 córners",
+     "prob": 61,
+     "conf": "media",
+     "why": "Se esperan 8,5 córners: Panetolikos 4,7 y Atromitos 3,8",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Danish Superliga",
+   "id": "401874729",
+   "time": "15:00",
+   "home": "Viborg FF",
+   "away": "Sønderjyske Fodbold",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: VIB 5G 2E 3P · SON 1G 2E 7P",
+   "picks": [
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 70,
+     "conf": "alta",
+     "why": "Se esperan 2,9 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Gana Viborg FF",
+     "prob": 67,
+     "conf": "alta",
+     "why": "Viborg FF: 1,4 goles a favor y 0,9 en contra; Sønderjyske Fodbold: 1,1 y 2,3; el mercado da 65 % a Viborg FF; cara a cara: VIB domina 2-1-2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 9.5 córners",
+     "prob": 66,
+     "conf": "alta",
+     "why": "Se esperan 11,7 córners: Viborg FF 5,6 y Sønderjyske Fodbold 6,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 58,
+     "conf": "media",
+     "why": "Se esperan 3,2 goles; más de 2,5 en 5 de 10 de Viborg FF y 7 de 10 de Sønderjyske Fodbold",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "AFC Champions League Elite",
+   "id": "401912578",
+   "time": "15:15",
+   "home": "Al Hilal",
+   "away": "Al Ain",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: HIL 9G 0E 1P · AlN 5G 1E 0P",
+   "picks": [
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 79,
+     "conf": "alta",
+     "why": "Se esperan 2,0 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Al Hilal saca más córners",
+     "prob": 72,
+     "conf": "alta",
+     "why": "Se esperan 9,6 córners: Al Hilal 6,4 y Al Ain 3,2",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Más de 7.5 córners",
+     "prob": 67,
+     "conf": "alta",
+     "why": "Se esperan 9,6 córners: Al Hilal 6,4 y Al Ain 3,2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 64,
+     "conf": "media",
+     "why": "Se esperan 3,5 goles; más de 2,5 en 7 de 10 de Al Hilal y 4 de 6 de Al Ain",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Gana Al Hilal",
+     "prob": 62,
+     "conf": "media",
+     "why": "Al Hilal: 3,1 goles a favor y 0,8 en contra; Al Ain: 2,9 y 0,6; el mercado da 69 % a Al Hilal; cara a cara: HIL domina 4-1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 62,
+     "conf": "media",
+     "why": "Goles esperados: Al Hilal 1,9, Al Ain 1,6",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "AFC Champions League Elite",
+   "id": "401912568",
+   "time": "15:15",
+   "home": "Al Sadd",
+   "away": "Al-Quwa Al-Jawiya",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: ALS 1G 3E 3P · AQAJ 2G 0E 3P",
+   "picks": [
+    {
+     "market": "Más de 8.5 córners",
+     "prob": 66,
+     "conf": "alta",
+     "why": "Se esperan 10,5 córners: Al Sadd 6,1 y Al-Quwa Al-Jawiya 4,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 66,
+     "conf": "alta",
+     "why": "Se esperan 3,2 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Gana Al Sadd",
+     "prob": 62,
+     "conf": "media",
+     "why": "Al Sadd: 0,6 goles a favor y 1,2 en contra; Al-Quwa Al-Jawiya: 1,2 y 2,0; el mercado da 69 % a Al Sadd",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 56,
+     "conf": "media",
+     "why": "Se esperan 3,0 goles; más de 2,5 en 2 de 7 de Al Sadd y 3 de 5 de Al-Quwa Al-Jawiya",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 56,
+     "conf": "media",
+     "why": "Goles esperados: Al Sadd 1,7, Al-Quwa Al-Jawiya 1,4",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,403 @@
+{
+ "date": "2026-12-07",
+ "sport": "nba",
+ "title": "NBA, 4 partidos",
+ "note": "Jugadores: líneas reales de una casa de apuestas (DraftKings, vía ESPN; en Rushbet suelen ser iguales o variar medio punto), mezclando sus últimos 10 partidos con la cuota. Si un partido aún no tiene líneas, el umbral es propio. Hándicap, total y cuotas: líneas de una casa de apuestas tomadas el día del partido. Cada probabilidad se corrige con el historial de aciertos de ese mercado.",
+ "matches": [
+  {
+   "comp": "NBA",
+   "id": "401937103",
+   "time": "21:00",
+   "home": "Indiana Pacers",
+   "away": "Miami Heat",
+   "score": null,
+   "meta": "hora UTC−3 · IND 8-14 · MIA 14-7 · Bajas: Johnny Furphy, Quenton Jackson, Ben Sheppard",
+   "picks": [
+    {
+     "market": "Gana Pacers (cuota 1.87)",
+     "prob": 55,
+     "conf": "media",
+     "why": "64 % según el modelo de ESPN y 51 % según las cuotas",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Kelly Oubre Jr. 12+ puntos (cuota 1.89)",
+     "prob": 65,
+     "conf": "alta",
+     "why": "Línea de la casa 11,5; llegó a 12 en 9 de sus últimos 10; promedia 15,9; el mercado da 50 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Andrew Nembhard menos de 14.5 puntos (cuota 1.87)",
+     "prob": 58,
+     "conf": "media",
+     "why": "Línea de la casa 14,5; llegó a 15 en 3 de sus últimos 10; promedia 12,2; el mercado da 50 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Aaron Nesmith menos de 12.5 puntos (cuota 1.94)",
+     "prob": 58,
+     "conf": "media",
+     "why": "Línea de la casa 12,5; llegó a 13 en 3 de sus últimos 10; promedia 9,2; el mercado da 52 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ivica Zubac menos de 2.5 asistencias (cuota 1.57)",
+     "prob": 67,
+     "conf": "alta",
+     "why": "Línea de la casa 2,5; llegó a 3 en 2 de sus últimos 10; promedia 2,0; el mercado da 40 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Kelly Oubre Jr. menos de 1.5 asistencias (cuota 1.47)",
+     "prob": 61,
+     "conf": "media",
+     "why": "Línea de la casa 1,5; llegó a 2 en 4 de sus últimos 10; promedia 0,8; el mercado da 36 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Pascal Siakam menos de 3.5 asistencias (cuota 1.74)",
+     "prob": 60,
+     "conf": "media",
+     "why": "Línea de la casa 3,5; llegó a 4 en 3 de sus últimos 10; promedia 2,7; el mercado da 46 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Pascal Siakam 2+ triples (cuota 1.64)",
+     "prob": 55,
+     "conf": "media",
+     "why": "Línea de la casa 1,5; llegó a 2 en 7 de sus últimos 10; promedia 1,8; el mercado da 57 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Kelly Oubre Jr. 4+ rebotes (cuota 1.68)",
+     "prob": 64,
+     "conf": "media",
+     "why": "Línea de la casa 3,5; llegó a 4 en 8 de sus últimos 10; promedia 4,2; el mercado da 56 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Pascal Siakam menos de 6.5 rebotes (cuota 1.72)",
+     "prob": 61,
+     "conf": "media",
+     "why": "Línea de la casa 6,5; llegó a 7 en 3 de sus últimos 10; promedia 4,7; el mercado da 46 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Aaron Nesmith menos de 4.5 rebotes (cuota 1.68)",
+     "prob": 57,
+     "conf": "media",
+     "why": "Línea de la casa 4,5; llegó a 5 en 4 de sus últimos 10; promedia 4,6; el mercado da 44 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "NBA",
+   "id": "401937104",
+   "time": "21:30",
+   "home": "Toronto Raptors",
+   "away": "Charlotte Hornets",
+   "score": null,
+   "meta": "hora UTC−3 · TOR 8-13 · CHA 5-15 · Bajas: Trayce Jackson-Davis, RJ Barrett, Kawhi Leonard, Kon Knueppel",
+   "picks": [
+    {
+     "market": "Gana Raptors (cuota 1.46)",
+     "prob": 64,
+     "conf": "media",
+     "why": "67 % según el modelo de ESPN y 66 % según las cuotas",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Total: más de 210.5 puntos (cuota 1.94)",
+     "prob": 57,
+     "conf": "media",
+     "why": "Total esperado 220; lo superaron Raptors en 8 de 10 y Hornets en 7 de 10",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Immanuel Quickley 10+ puntos",
+     "prob": 88,
+     "conf": "alta",
+     "why": "Lo logró en 10 de sus últimos 10; promedia 18,0",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Scottie Barnes 20+ puntos",
+     "prob": 82,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 29,2",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Grayson Allen 10+ puntos",
+     "prob": 82,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 15,0",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Scottie Barnes 4+ asistencias",
+     "prob": 82,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 5,6",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Immanuel Quickley 6+ asistencias",
+     "prob": 74,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 8,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Grayson Allen 2+ triples",
+     "prob": 77,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 3,4",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Immanuel Quickley 2+ triples",
+     "prob": 77,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 2,8",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Moussa Diabate 8+ rebotes",
+     "prob": 74,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 11,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Jakob Poeltl 6+ rebotes",
+     "prob": 74,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 7,8",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "NBA",
+   "id": "401937105",
+   "time": "22:00",
+   "home": "Chicago Bulls",
+   "away": "Brooklyn Nets",
+   "score": null,
+   "meta": "hora UTC−3 · CHI 8-13 · BKN 6-15 · Bajas: Norman Powell, Caleb Wilson, Moritz Wagner, Nolan Traore",
+   "picks": [
+    {
+     "market": "Gana Bulls (cuota 1.69)",
+     "prob": 58,
+     "conf": "media",
+     "why": "64 % según el modelo de ESPN y 57 % según las cuotas",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Matas Buzelis 15+ puntos",
+     "prob": 82,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 19,9",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Michael Porter Jr. 10+ puntos",
+     "prob": 82,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 19,0",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Jalen Smith 10+ puntos",
+     "prob": 82,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 17,1",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Josh Giddey 6+ asistencias",
+     "prob": 74,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 10,0",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Buddy Hield 3+ triples",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 3,9",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Michael Porter Jr. 2+ triples",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 3,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Jalen Smith 2+ triples",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 3,0",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "NBA",
+   "id": "401937106",
+   "time": "22:00",
+   "home": "New Orleans Pelicans",
+   "away": "Golden State Warriors",
+   "score": null,
+   "meta": "hora UTC−3 · NO 7-16 · GS 11-10 · Bajas: Stephen Curry, Kristaps Porzingis, Moses Moody, Jimmy Butler III",
+   "picks": [
+    {
+     "market": "Gana Warriors (cuota 1.68)",
+     "prob": 53,
+     "conf": "media",
+     "why": "54 % según el modelo de ESPN y 57 % según las cuotas",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Hándicap Pelicans +3.5 (cuota 1.91)",
+     "prob": 61,
+     "conf": "media",
+     "why": "Diferencia esperada: Pelicans +6,9 con los últimos 10 y 10 partidos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Total: menos de 230.5 puntos (cuota 1.88)",
+     "prob": 59,
+     "conf": "media",
+     "why": "Total esperado 219; lo superaron Pelicans en 4 de 10 y Warriors en 1 de 10",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Yaxel Lendeborg 10+ puntos",
+     "prob": 82,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 17,3",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Jeremiah Fears 10+ puntos",
+     "prob": 82,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 16,9",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Brandin Podziemski 10+ puntos",
+     "prob": 82,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 16,2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Jeremiah Fears 4+ asistencias",
+     "prob": 88,
+     "conf": "alta",
+     "why": "Lo logró en 10 de sus últimos 10; promedia 6,6",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Brandin Podziemski 2+ triples",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 2,7",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Yaxel Lendeborg 6+ rebotes",
+     "prob": 82,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 7,7",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  }
+ ]
+}
