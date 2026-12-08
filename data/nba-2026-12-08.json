@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-08",
+ "sport": "nba",
+ "title": "NBA, 2 partidos",
+ "note": "Jugadores: líneas reales de una casa de apuestas (DraftKings, vía ESPN; en Rushbet suelen ser iguales o variar medio punto), mezclando sus últimos 10 partidos con la cuota. Si un partido aún no tiene líneas, el umbral es propio. Hándicap, total y cuotas: líneas de una casa de apuestas tomadas el día del partido. Cada probabilidad se corrige con el historial de aciertos de ese mercado.",
+ "matches": [
+  {
+   "comp": "NBA",
+   "id": "401937079",
+   "time": "21:00",
+   "home": "Atlanta Hawks",
+   "away": "Boston Celtics",
+   "score": null,
+   "meta": "hora UTC−3 · ATL 14-8 · BOS 15-8 · Bajas: Luguentz Dort, Asa Newell, CJ McCollum, Mouhamed Gueye, Henri Veesaar",
+   "picks": [
+    {
+     "market": "Gana Celtics (cuota 1.49)",
+     "prob": 59,
+     "conf": "media",
+     "why": "58 % según el modelo de ESPN y 65 % según las cuotas",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Hándicap Hawks +5.5 (cuota 1.87)",
+     "prob": 61,
+     "conf": "media",
+     "why": "Diferencia esperada: Hawks +3,9 con los últimos 10 y 10 partidos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Nickeil Alexander-Walker menos de 20.5 puntos (cuota 1.82)",
+     "prob": 63,
+     "conf": "media",
+     "why": "Línea de la casa 20,5; llegó a 21 en 2 de sus últimos 10; promedia 18,5; el mercado da 48 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Neemias Queta 9+ puntos (cuota 1.77)",
+     "prob": 63,
+     "conf": "media",
+     "why": "Línea de la casa 8,5; llegó a 9 en 8 de sus últimos 10; promedia 12,4; el mercado da 53 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Jalen Johnson 22+ puntos (cuota 1.94)",
+     "prob": 56,
+     "conf": "media",
+     "why": "Línea de la casa 21,5; llegó a 22 en 7 de sus últimos 10; promedia 22,3; el mercado da 49 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Onyeka Okongwu menos de 2.5 asistencias (cuota 1.60)",
+     "prob": 71,
+     "conf": "alta",
+     "why": "Línea de la casa 2,5; llegó a 3 en 1 de sus últimos 10; promedia 1,8; el mercado da 42 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Kingston Flemings menos de 4.5 asistencias (cuota 1.68)",
+     "prob": 57,
+     "conf": "media",
+     "why": "Línea de la casa 4,5; llegó a 5 en 4 de sus últimos 10; promedia 4,3; el mercado da 44 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Jalen Johnson 6+ asistencias (cuota 1.66)",
+     "prob": 56,
+     "conf": "media",
+     "why": "Línea de la casa 5,5; llegó a 6 en 6 de sus últimos 10; promedia 5,9; el mercado da 56 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Neemias Queta menos de 0.5 triples (cuota 1.10)",
+     "prob": 77,
+     "conf": "alta",
+     "why": "Línea de la casa 0,5; llegó a 1 en 3 de sus últimos 10; promedia 0,3; el mercado da 13 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Nickeil Alexander-Walker menos de 3.5 triples (cuota 1.73)",
+     "prob": 69,
+     "conf": "alta",
+     "why": "Línea de la casa 3,5; llegó a 4 en 1 de sus últimos 10; promedia 2,4; el mercado da 46 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Jalen Johnson menos de 1.5 triples (cuota 1.56)",
+     "prob": 63,
+     "conf": "media",
+     "why": "Línea de la casa 1,5; llegó a 2 en 3 de sus últimos 10; promedia 1,0; el mercado da 40 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Dyson Daniels 8+ rebotes (cuota 1.69)",
+     "prob": 64,
+     "conf": "media",
+     "why": "Línea de la casa 7,5; llegó a 8 en 8 de sus últimos 10; promedia 9,2; el mercado da 55 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Payton Pritchard menos de 3.5 rebotes (cuota 1.62)",
+     "prob": 62,
+     "conf": "media",
+     "why": "Línea de la casa 3,5; llegó a 4 en 3 de sus últimos 10; promedia 2,6; el mercado da 42 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Paul George menos de 5.5 rebotes (cuota 1.70)",
+     "prob": 57,
+     "conf": "media",
+     "why": "Línea de la casa 5,5; llegó a 6 en 4 de sus últimos 10; promedia 5,3; el mercado da 45 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "NBA",
+   "id": "401937080",
+   "time": "23:30",
+   "home": "Memphis Grizzlies",
+   "away": "San Antonio Spurs",
+   "score": null,
+   "meta": "hora UTC−3 · MEM 16-8 · SA 19-5 · Bajas: Jerami Grant, Scotty Pippen Jr., Cameron Boozer, Tobias Harris, Jayden Quaintance",
+   "picks": [
+    {
+     "market": "Gana Spurs (cuota 1.28)",
+     "prob": 72,
+     "conf": "alta",
+     "why": "74 % según el modelo de ESPN y 75 % según las cuotas",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Hándicap Grizzlies +8.5 (cuota 1.93)",
+     "prob": 61,
+     "conf": "media",
+     "why": "Diferencia esperada: Grizzlies +1,2 con los últimos 10 y 10 partidos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Stephon Castle 17+ puntos (cuota 1.84)",
+     "prob": 61,
+     "conf": "media",
+     "why": "Línea de la casa 16,5; llegó a 17 en 8 de sus últimos 10; promedia 20,2; el mercado da 51 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Jaylen Wells menos de 10.5 puntos (cuota 1.82)",
+     "prob": 59,
+     "conf": "media",
+     "why": "Línea de la casa 10,5; llegó a 11 en 3 de sus últimos 10; promedia 10,9; el mercado da 48 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Julian Champagnie 9+ puntos (cuota 1.80)",
+     "prob": 58,
+     "conf": "media",
+     "why": "Línea de la casa 8,5; llegó a 9 en 7 de sus últimos 10; promedia 13,0; el mercado da 52 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Dylan Harper menos de 4.5 asistencias (cuota 1.73)",
+     "prob": 64,
+     "conf": "media",
+     "why": "Línea de la casa 4,5; llegó a 5 en 2 de sus últimos 10; promedia 4,5; el mercado da 46 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Jaylen Wells menos de 1.5 asistencias (cuota 1.59)",
+     "prob": 63,
+     "conf": "media",
+     "why": "Línea de la casa 1,5; llegó a 2 en 3 de sus últimos 10; promedia 0,9; el mercado da 41 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Stephon Castle 7+ asistencias (cuota 1.98)",
+     "prob": 60,
+     "conf": "media",
+     "why": "Línea de la casa 6,5; llegó a 7 en 8 de sus últimos 10; promedia 8,4; el mercado da 47 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Stephon Castle 2+ triples (cuota 1.51)",
+     "prob": 66,
+     "conf": "alta",
+     "why": "Línea de la casa 1,5; llegó a 2 en 9 de sus últimos 10; promedia 3,0; el mercado da 62 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Dylan Harper menos de 1.5 triples (cuota 1.49)",
+     "prob": 61,
+     "conf": "media",
+     "why": "Línea de la casa 1,5; llegó a 2 en 4 de sus últimos 10; promedia 1,1; el mercado da 37 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Victor Wembanyama menos de 2.5 triples (cuota 1.52)",
+     "prob": 56,
+     "conf": "media",
+     "why": "Línea de la casa 2,5; llegó a 3 en 5 de sus últimos 10; promedia 2,4; el mercado da 39 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Julian Champagnie 4+ rebotes (cuota 1.66)",
+     "prob": 65,
+     "conf": "alta",
+     "why": "Línea de la casa 3,5; llegó a 4 en 8 de sus últimos 10; promedia 5,0; el mercado da 56 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Devin Vassell 4+ rebotes (cuota 1.77)",
+     "prob": 55,
+     "conf": "media",
+     "why": "Línea de la casa 3,5; llegó a 4 en 6 de sus últimos 10; promedia 3,8; el mercado da 53 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,746 @@
+{
+ "date": "2026-12-08",
+ "title": "UEFA Champions League, Colombian Primera A, EFL Championship",
+ "note": "Goles con un modelo de Poisson sobre los últimos 10 partidos (los recientes pesan más), mezclado con las cuotas del mercado; córners y tarjetas con los últimos 6 que tienen estadísticas. Cada probabilidad se corrige con el historial de aciertos de ese mercado. Sin datos de árbitros.",
+ "matches": [
+  {
+   "comp": "UEFA Champions League",
+   "id": "401915372",
+   "time": "14:45",
+   "home": "Villarreal",
+   "away": "Sabah FK",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: VIL 4G 2E 4P · SAB 7G 0E 3P",
+   "picks": [
+    {
+     "market": "Gana Villarreal",
+     "prob": 67,
+     "conf": "alta",
+     "why": "Villarreal: 2,0 goles a favor y 1,6 en contra; Sabah FK: 2,0 y 0,9; el mercado da 81 % a Villarreal",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 8.5 córners",
+     "prob": 67,
+     "conf": "alta",
+     "why": "Se esperan 6,0 córners: Villarreal 3,7 y Sabah FK 2,4",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 66,
+     "conf": "alta",
+     "why": "Se esperan 3,7 goles; más de 2,5 en 9 de 10 de Villarreal y 6 de 10 de Sabah FK",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 65,
+     "conf": "alta",
+     "why": "Goles esperados: Villarreal 1,8, Sabah FK 1,9",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 57,
+     "conf": "media",
+     "why": "Se esperan 3,8 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "UEFA Champions League",
+   "id": "401915289",
+   "time": "17:00",
+   "home": "AEK Athens",
+   "away": "Galatasaray",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: AEK 6G 3E 1P · GAL 4G 2E 4P",
+   "picks": [
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 78,
+     "conf": "alta",
+     "why": "Se esperan 2,1 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "AEK Athens o empate",
+     "prob": 74,
+     "conf": "alta",
+     "why": "AEK Athens: 2,2 goles a favor y 0,4 en contra; Galatasaray: 2,2 y 2,0; el mercado da 37 % a AEK Athens",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 60,
+     "conf": "media",
+     "why": "Se esperan 3,3 goles; más de 2,5 en 6 de 10 de AEK Athens y 9 de 10 de Galatasaray",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 8.5 córners",
+     "prob": 58,
+     "conf": "media",
+     "why": "Se esperan 7,1 córners: AEK Athens 3,7 y Galatasaray 3,3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 56,
+     "conf": "media",
+     "why": "Goles esperados: AEK Athens 2,2, Galatasaray 1,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "UEFA Champions League",
+   "id": "401915288",
+   "time": "17:00",
+   "home": "AS Roma",
+   "away": "Sporting CP",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: ROMA 5G 3E 2P · SCP 7G 3E 0P",
+   "picks": [
+    {
+     "market": "AS Roma o empate",
+     "prob": 76,
+     "conf": "alta",
+     "why": "AS Roma: 2,3 goles a favor y 1,9 en contra; Sporting CP: 2,6 y 1,1; el mercado da 65 % a AS Roma; cara a cara: empatados 1-1-1",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Menos de 5.5 tarjetas",
+     "prob": 67,
+     "conf": "alta",
+     "why": "Se esperan 4,0 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 66,
+     "conf": "alta",
+     "why": "Se esperan 3,7 goles; más de 2,5 en 8 de 10 de AS Roma y 7 de 10 de Sporting CP",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 65,
+     "conf": "alta",
+     "why": "Goles esperados: AS Roma 1,8, Sporting CP 1,9",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 8.5 córners",
+     "prob": 56,
+     "conf": "media",
+     "why": "Se esperan 7,2 córners: AS Roma 3,1 y Sporting CP 4,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "UEFA Champions League",
+   "id": "401915286",
+   "time": "17:00",
+   "home": "Aston Villa",
+   "away": "Paris Saint-Germain",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: AVL 3G 1E 6P · PSG 4G 3E 3P",
+   "picks": [
+    {
+     "market": "Paris Saint-Germain o empate",
+     "prob": 73,
+     "conf": "alta",
+     "why": "Aston Villa: 1,1 goles a favor y 1,9 en contra; Paris Saint-Germain: 1,4 y 1,5; el mercado da 50 % a Paris Saint-Germain; cara a cara: PSG domina 2-1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 69,
+     "conf": "alta",
+     "why": "Se esperan 3,0 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 8.5 córners",
+     "prob": 63,
+     "conf": "media",
+     "why": "Se esperan 6,5 córners: Aston Villa 2,5 y Paris Saint-Germain 4,0",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 59,
+     "conf": "media",
+     "why": "Se esperan 3,2 goles; más de 2,5 en 8 de 10 de Aston Villa y 7 de 10 de Paris Saint-Germain",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 59,
+     "conf": "media",
+     "why": "Goles esperados: Aston Villa 1,5, Paris Saint-Germain 1,6",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "UEFA Champions League",
+   "id": "401915285",
+   "time": "17:00",
+   "home": "Barcelona",
+   "away": "Manchester City",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: BAR 9G 1E 0P · MNC 8G 1E 1P",
+   "picks": [
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 80,
+     "conf": "alta",
+     "why": "Se esperan 1,7 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Barcelona o empate",
+     "prob": 78,
+     "conf": "alta",
+     "why": "Barcelona: 3,9 goles a favor y 1,2 en contra; Manchester City: 2,1 y 1,1; el mercado da 49 % a Barcelona; cara a cara: BAR domina 3-1-1",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 70,
+     "conf": "alta",
+     "why": "Se esperan 4,0 goles; más de 2,5 en 9 de 10 de Barcelona y 6 de 10 de Manchester City",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 65,
+     "conf": "alta",
+     "why": "Goles esperados: Barcelona 2,6, Manchester City 1,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 7.5 córners",
+     "prob": 65,
+     "conf": "alta",
+     "why": "Se esperan 9,3 córners: Barcelona 4,9 y Manchester City 4,4",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "UEFA Champions League",
+   "id": "401915371",
+   "time": "17:00",
+   "home": "Manchester United",
+   "away": "RB Leipzig",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: MAN 4G 3E 3P · RBL 5G 0E 5P",
+   "picks": [
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 81,
+     "conf": "alta",
+     "why": "Se esperan 1,5 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Manchester United o empate",
+     "prob": 73,
+     "conf": "alta",
+     "why": "Manchester United: 2,0 goles a favor y 1,3 en contra; RB Leipzig: 2,2 y 1,6; el mercado da 49 % a Manchester United; cara a cara: empatados 1-1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 8.5 córners",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Se esperan 5,8 córners: Manchester United 2,8 y RB Leipzig 3,0",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 66,
+     "conf": "alta",
+     "why": "Se esperan 3,7 goles; más de 2,5 en 6 de 10 de Manchester United y 7 de 10 de RB Leipzig",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 64,
+     "conf": "media",
+     "why": "Goles esperados: Manchester United 2,0, RB Leipzig 1,7",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "UEFA Champions League",
+   "id": "401915287",
+   "time": "17:00",
+   "home": "Napoli",
+   "away": "Club Brugge",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: NAP 4G 2E 4P · BRU 6G 0E 4P",
+   "picks": [
+    {
+     "market": "Napoli o empate",
+     "prob": 75,
+     "conf": "alta",
+     "why": "Napoli: 2,0 goles a favor y 1,3 en contra; Club Brugge: 1,7 y 1,1; el mercado da 53 % a Napoli; cara a cara: NAP domina 2-0",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Club Brugge saca más córners",
+     "prob": 75,
+     "conf": "alta",
+     "why": "Se esperan 10,6 córners: Napoli 3,0 y Club Brugge 7,6",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 71,
+     "conf": "alta",
+     "why": "Se esperan 2,8 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 8.5 córners",
+     "prob": 66,
+     "conf": "alta",
+     "why": "Se esperan 10,6 córners: Napoli 3,0 y Club Brugge 7,6",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 60,
+     "conf": "media",
+     "why": "Se esperan 3,3 goles; más de 2,5 en 5 de 10 de Napoli y 7 de 10 de Club Brugge",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 60,
+     "conf": "media",
+     "why": "Goles esperados: Napoli 1,8, Club Brugge 1,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Colombian Primera A",
+   "id": "401937811",
+   "time": "22:15",
+   "home": "América de Cali",
+   "away": "Atlético Bucaramanga",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: AME 6G 1E 3P · BUC 4G 5E 1P",
+   "picks": [
+    {
+     "market": "América de Cali o empate",
+     "prob": 76,
+     "conf": "alta",
+     "why": "América de Cali: 1,6 goles a favor y 0,7 en contra; Atlético Bucaramanga: 1,7 y 0,8; el mercado da 46 % a América de Cali; cara a cara: AME domina 2-0-3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 4.5 tarjetas",
+     "prob": 72,
+     "conf": "alta",
+     "why": "Se esperan 6,3 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 8.5 córners",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Se esperan 5,8 córners: América de Cali 1,8 y Atlético Bucaramanga 4,0",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Atlético Bucaramanga saca más córners",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Se esperan 5,8 córners: América de Cali 1,8 y Atlético Bucaramanga 4,0",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 2.5 goles",
+     "prob": 55,
+     "conf": "media",
+     "why": "Se esperan 2,4 goles; más de 2,5 en 6 de 10 de América de Cali y 6 de 10 de Atlético Bucaramanga",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Colombian Primera A",
+   "id": "401937812",
+   "time": "22:15",
+   "home": "Millonarios",
+   "away": "Deportivo Cali",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: MIL 2G 3E 5P · DCI 3G 3E 4P",
+   "picks": [
+    {
+     "market": "Millonarios o empate",
+     "prob": 78,
+     "conf": "alta",
+     "why": "Millonarios: 0,6 goles a favor y 1,1 en contra; Deportivo Cali: 1,2 y 1,0; el mercado da 63 % a Millonarios; cara a cara: DCI domina 1-0-4",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Más de 4.5 tarjetas",
+     "prob": 73,
+     "conf": "alta",
+     "why": "Se esperan 6,4 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 2.5 goles",
+     "prob": 59,
+     "conf": "media",
+     "why": "Se esperan 2,2 goles; más de 2,5 en 5 de 10 de Millonarios y 4 de 10 de Deportivo Cali",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 9.5 córners",
+     "prob": 59,
+     "conf": "media",
+     "why": "Se esperan 7,8 córners: Millonarios 3,5 y Deportivo Cali 4,3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "EFL Championship",
+   "id": "401880111",
+   "time": "16:45",
+   "home": "Blackburn Rovers",
+   "away": "Norwich City",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: BLK 3G 3E 4P · NOR 5G 0E 5P",
+   "picks": [
+    {
+     "market": "Norwich City o empate",
+     "prob": 70,
+     "conf": "alta",
+     "why": "Blackburn Rovers: 1,5 goles a favor y 1,5 en contra; Norwich City: 2,0 y 1,8; el mercado da 45 % a Norwich City; cara a cara: NOR domina 2-0-3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 8.5 córners",
+     "prob": 64,
+     "conf": "media",
+     "why": "Se esperan 10,4 córners: Blackburn Rovers 5,0 y Norwich City 5,4",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 5.5 tarjetas",
+     "prob": 61,
+     "conf": "media",
+     "why": "Se esperan 4,4 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 58,
+     "conf": "media",
+     "why": "Se esperan 3,1 goles; más de 2,5 en 9 de 10 de Blackburn Rovers y 9 de 10 de Norwich City",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 58,
+     "conf": "media",
+     "why": "Goles esperados: Blackburn Rovers 1,7, Norwich City 1,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "EFL Championship",
+   "id": "401880110",
+   "time": "16:45",
+   "home": "Millwall",
+   "away": "Sheffield United",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: MIL 4G 2E 4P · SHU 4G 3E 3P",
+   "picks": [
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 80,
+     "conf": "alta",
+     "why": "Se esperan 1,8 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Millwall o empate",
+     "prob": 70,
+     "conf": "alta",
+     "why": "Millwall: 1,5 goles a favor y 1,3 en contra; Sheffield United: 1,4 y 0,9; el mercado da 38 % a Millwall; cara a cara: MIL domina 3-1-1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 7.5 córners",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Se esperan 9,8 córners: Millwall 5,8 y Sheffield United 4,0",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "EFL Championship",
+   "id": "401880109",
+   "time": "16:45",
+   "home": "Queens Park Rangers",
+   "away": "Wolverhampton Wanderers",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: QPR 3G 6E 1P · WOL 6G 2E 2P",
+   "picks": [
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 80,
+     "conf": "alta",
+     "why": "Se esperan 1,8 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Wolverhampton Wanderers o empate",
+     "prob": 72,
+     "conf": "alta",
+     "why": "Queens Park Rangers: 1,3 goles a favor y 0,9 en contra; Wolverhampton Wanderers: 2,3 y 1,1; el mercado da 42 % a Wolverhampton Wanderers; cara a cara: empatados 2-2-1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 7.5 córners",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Se esperan 9,8 córners: Queens Park Rangers 5,0 y Wolverhampton Wanderers 4,8",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "EFL Championship",
+   "id": "401880108",
+   "time": "16:45",
+   "home": "Swansea City",
+   "away": "Bolton Wanderers",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: SWA 6G 2E 2P · BOL 3G 1E 6P",
+   "picks": [
+    {
+     "market": "Menos de 5.5 tarjetas",
+     "prob": 67,
+     "conf": "alta",
+     "why": "Se esperan 4,0 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 8.5 córners",
+     "prob": 63,
+     "conf": "media",
+     "why": "Se esperan 10,1 córners: Swansea City 5,2 y Bolton Wanderers 5,0",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Gana Swansea City",
+     "prob": 62,
+     "conf": "media",
+     "why": "Swansea City: 1,3 goles a favor y 0,7 en contra; Bolton Wanderers: 1,0 y 1,6; el mercado da 56 % a Swansea City; cara a cara: SWA domina 2-1-2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "EFL Championship",
+   "id": "401880107",
+   "time": "16:45",
+   "home": "West Bromwich Albion",
+   "away": "Cardiff City",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: WBA 5G 2E 3P · CAR 2G 4E 4P",
+   "picks": [
+    {
+     "market": "West Bromwich Albion o empate",
+     "prob": 79,
+     "conf": "alta",
+     "why": "West Bromwich Albion: 2,0 goles a favor y 1,3 en contra; Cardiff City: 1,9 y 1,6; el mercado da 57 % a West Bromwich Albion; cara a cara: WBA domina 2-0-3",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 76,
+     "conf": "alta",
+     "why": "Se esperan 2,3 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 8.5 córners",
+     "prob": 66,
+     "conf": "alta",
+     "why": "Se esperan 10,6 córners: West Bromwich Albion 4,3 y Cardiff City 6,3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 61,
+     "conf": "media",
+     "why": "Se esperan 3,4 goles; más de 2,5 en 5 de 10 de West Bromwich Albion y 6 de 10 de Cardiff City",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Cardiff City saca más córners",
+     "prob": 61,
+     "conf": "media",
+     "why": "Se esperan 10,6 córners: West Bromwich Albion 4,3 y Cardiff City 6,3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 60,
+     "conf": "media",
+     "why": "Goles esperados: West Bromwich Albion 1,9, Cardiff City 1,4",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  }
+ ]
+}
