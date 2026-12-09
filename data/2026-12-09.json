@@ -1,0 +1,710 @@
+{
+ "date": "2026-12-09",
+ "title": "UEFA Champions League, LALIGA, LALIGA 2, Liga MX Femenil",
+ "note": "Goles con un modelo de Poisson sobre los últimos 10 partidos (los recientes pesan más), mezclado con las cuotas del mercado; córners y tarjetas con los últimos 6 que tienen estadísticas. Cada probabilidad se corrige con el historial de aciertos de ese mercado. Sin datos de árbitros.",
+ "matches": [
+  {
+   "comp": "UEFA Champions League",
+   "id": "401915283",
+   "time": "14:45",
+   "home": "Real Betis",
+   "away": "Como",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: BET 7G 1E 2P · COMO 4G 4E 2P",
+   "picks": [
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 80,
+     "conf": "alta",
+     "why": "Se esperan 1,4 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Real Betis o empate",
+     "prob": 70,
+     "conf": "alta",
+     "why": "Real Betis: 1,6 goles a favor y 1,2 en contra; Como: 1,3 y 1,0; el mercado da 38 % a Real Betis",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 10.5 córners",
+     "prob": 58,
+     "conf": "media",
+     "why": "Se esperan 8,8 córners: Real Betis 3,7 y Como 5,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 56,
+     "conf": "media",
+     "why": "Goles esperados: Real Betis 1,6, Como 1,3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "UEFA Champions League",
+   "id": "401915282",
+   "time": "14:45",
+   "home": "Slovan Bratislava",
+   "away": "Shakhtar Donetsk",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: SLB 4G 2E 4P · SHK 2G 1E 3P",
+   "picks": [
+    {
+     "market": "Shakhtar Donetsk o empate",
+     "prob": 79,
+     "conf": "alta",
+     "why": "Slovan Bratislava: 1,3 goles a favor y 1,6 en contra; Shakhtar Donetsk: 1,3 y 0,8; el mercado da 58 % a Shakhtar Donetsk",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Menos de 8.5 córners",
+     "prob": 74,
+     "conf": "alta",
+     "why": "Se esperan 4,9 córners: Slovan Bratislava 2,4 y Shakhtar Donetsk 2,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 3.5 tarjetas",
+     "prob": 67,
+     "conf": "alta",
+     "why": "Se esperan 4,7 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "UEFA Champions League",
+   "id": "401915367",
+   "time": "17:00",
+   "home": "Arsenal",
+   "away": "Real Madrid",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: ARS 7G 1E 2P · RMA 8G 1E 1P",
+   "picks": [
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 77,
+     "conf": "alta",
+     "why": "Se esperan 2,1 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Arsenal o empate",
+     "prob": 70,
+     "conf": "alta",
+     "why": "Arsenal: 2,1 goles a favor y 1,2 en contra; Real Madrid: 2,5 y 0,9; el mercado da 43 % a Arsenal; cara a cara: ARS domina 3-1-1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 60,
+     "conf": "media",
+     "why": "Goles esperados: Arsenal 1,6, Real Madrid 1,6",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 59,
+     "conf": "media",
+     "why": "Se esperan 3,2 goles; más de 2,5 en 6 de 10 de Arsenal y 8 de 10 de Real Madrid",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 9.5 córners",
+     "prob": 58,
+     "conf": "media",
+     "why": "Se esperan 8,0 córners: Arsenal 4,2 y Real Madrid 3,8",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "UEFA Champions League",
+   "id": "401915368",
+   "time": "17:00",
+   "home": "Borussia Dortmund",
+   "away": "Internazionale",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: DOR 6G 1E 3P · INT 7G 2E 1P",
+   "picks": [
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 78,
+     "conf": "alta",
+     "why": "Se esperan 1,9 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Borussia Dortmund o empate",
+     "prob": 70,
+     "conf": "alta",
+     "why": "Borussia Dortmund: 1,9 goles a favor y 1,2 en contra; Internazionale: 1,9 y 1,1; el mercado da 38 % a Borussia Dortmund; cara a cara: INT domina 2-1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 61,
+     "conf": "media",
+     "why": "Goles esperados: Borussia Dortmund 1,7, Internazionale 1,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 60,
+     "conf": "media",
+     "why": "Se esperan 3,2 goles; más de 2,5 en 7 de 10 de Borussia Dortmund y 6 de 10 de Internazionale",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 10.5 córners",
+     "prob": 60,
+     "conf": "media",
+     "why": "Se esperan 8,5 córners: Borussia Dortmund 4,4 y Internazionale 4,2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "UEFA Champions League",
+   "id": "401915281",
+   "time": "17:00",
+   "home": "LASK Linz",
+   "away": "Fenerbahce",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: LAS 6G 0E 4P · FEN 7G 2E 1P",
+   "picks": [
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 77,
+     "conf": "alta",
+     "why": "Se esperan 2,1 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Fenerbahce o empate",
+     "prob": 71,
+     "conf": "alta",
+     "why": "LASK Linz: 2,2 goles a favor y 1,1 en contra; Fenerbahce: 2,5 y 0,5; el mercado da 41 % a Fenerbahce",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 7.5 córners",
+     "prob": 62,
+     "conf": "media",
+     "why": "Se esperan 8,9 córners: LASK Linz 3,7 y Fenerbahce 5,2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 61,
+     "conf": "media",
+     "why": "Goles esperados: LASK Linz 1,6, Fenerbahce 1,7",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 60,
+     "conf": "media",
+     "why": "Se esperan 3,3 goles; más de 2,5 en 8 de 10 de LASK Linz y 5 de 10 de Fenerbahce",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "UEFA Champions League",
+   "id": "401915370",
+   "time": "17:00",
+   "home": "Lens",
+   "away": "Bodo/Glimt",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: RCL 5G 1E 4P · BODO 7G 1E 2P",
+   "picks": [
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 71,
+     "conf": "alta",
+     "why": "Se esperan 2,7 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Bodo/Glimt o empate",
+     "prob": 69,
+     "conf": "alta",
+     "why": "Lens: 1,6 goles a favor y 1,4 en contra; Bodo/Glimt: 2,3 y 1,1; el mercado da 36 % a Bodo/Glimt",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 8.5 córners",
+     "prob": 63,
+     "conf": "media",
+     "why": "Se esperan 10,1 córners: Lens 4,0 y Bodo/Glimt 6,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Bodo/Glimt saca más córners",
+     "prob": 63,
+     "conf": "media",
+     "why": "Se esperan 10,1 córners: Lens 4,0 y Bodo/Glimt 6,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 62,
+     "conf": "media",
+     "why": "Goles esperados: Lens 1,5, Bodo/Glimt 1,8",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 61,
+     "conf": "media",
+     "why": "Se esperan 3,3 goles; más de 2,5 en 6 de 10 de Lens y 7 de 10 de Bodo/Glimt",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "UEFA Champions League",
+   "id": "401915369",
+   "time": "17:00",
+   "home": "Liverpool",
+   "away": "FC Porto",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: LIV 5G 3E 2P · FCP 8G 0E 2P",
+   "picks": [
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 81,
+     "conf": "alta",
+     "why": "Se esperan 0,7 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Liverpool o empate",
+     "prob": 76,
+     "conf": "alta",
+     "why": "Liverpool: 2,0 goles a favor y 1,5 en contra; FC Porto: 2,2 y 0,6; el mercado da 64 % a Liverpool; cara a cara: LIV domina 4-0-1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 60,
+     "conf": "media",
+     "why": "Goles esperados: Liverpool 1,5, FC Porto 1,7",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 10.5 córners",
+     "prob": 60,
+     "conf": "media",
+     "why": "Se esperan 8,6 córners: Liverpool 3,5 y FC Porto 5,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 59,
+     "conf": "media",
+     "why": "Se esperan 3,2 goles; más de 2,5 en 6 de 10 de Liverpool y 6 de 10 de FC Porto",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "UEFA Champions League",
+   "id": "401915366",
+   "time": "17:00",
+   "home": "PSV Eindhoven",
+   "away": "Atlético Madrid",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: PSV 6G 2E 2P · ATM 5G 1E 4P",
+   "picks": [
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 76,
+     "conf": "alta",
+     "why": "Se esperan 2,3 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Atlético Madrid o empate",
+     "prob": 69,
+     "conf": "alta",
+     "why": "PSV Eindhoven: 3,0 goles a favor y 2,0 en contra; Atlético Madrid: 2,0 y 1,5; el mercado da 50 % a Atlético Madrid; cara a cara: ATM domina 4-0-1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Se esperan 3,8 goles; más de 2,5 en 10 de 10 de PSV Eindhoven y 9 de 10 de Atlético Madrid",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 66,
+     "conf": "alta",
+     "why": "Goles esperados: PSV Eindhoven 2,2, Atlético Madrid 1,6",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 8.5 córners",
+     "prob": 65,
+     "conf": "alta",
+     "why": "Se esperan 6,2 córners: PSV Eindhoven 4,1 y Atlético Madrid 2,2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "PSV Eindhoven saca más córners",
+     "prob": 65,
+     "conf": "alta",
+     "why": "Se esperan 6,2 córners: PSV Eindhoven 4,1 y Atlético Madrid 2,2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "UEFA Champions League",
+   "id": "401915365",
+   "time": "17:00",
+   "home": "VfB Stuttgart",
+   "away": "Lille",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: VFB 6G 0E 4P · LILL 6G 2E 2P",
+   "picks": [
+    {
+     "market": "VfB Stuttgart o empate",
+     "prob": 77,
+     "conf": "alta",
+     "why": "VfB Stuttgart: 2,3 goles a favor y 1,3 en contra; Lille: 1,5 y 0,8; el mercado da 50 % a VfB Stuttgart",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 69,
+     "conf": "alta",
+     "why": "Se esperan 2,9 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 8.5 córners",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Se esperan 10,6 córners: VfB Stuttgart 6,2 y Lille 4,4",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "VfB Stuttgart saca más córners",
+     "prob": 60,
+     "conf": "media",
+     "why": "Se esperan 10,6 córners: VfB Stuttgart 6,2 y Lille 4,4",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 59,
+     "conf": "media",
+     "why": "Goles esperados: VfB Stuttgart 1,8, Lille 1,3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 58,
+     "conf": "media",
+     "why": "Se esperan 3,1 goles; más de 2,5 en 8 de 10 de VfB Stuttgart y 4 de 10 de Lille",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "LALIGA",
+   "id": "401882849",
+   "time": "16:00",
+   "home": "Rayo Vallecano",
+   "away": "Athletic Club",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: RAY 2G 3E 5P · ATH 3G 3E 4P",
+   "picks": [
+    {
+     "market": "Athletic Club o empate",
+     "prob": 73,
+     "conf": "alta",
+     "why": "Rayo Vallecano: 1,2 goles a favor y 2,4 en contra; Athletic Club: 0,9 y 1,2; el mercado da 40 % a Athletic Club; cara a cara: ATH domina 4-0-1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "LALIGA 2",
+   "id": "401883120",
+   "time": "17:00",
+   "home": "Castellón",
+   "away": "Eibar",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: CAS 6G 3E 1P · EIB 7G 1E 2P",
+   "picks": [
+    {
+     "market": "Castellón o empate",
+     "prob": 79,
+     "conf": "alta",
+     "why": "Castellón: 1,3 goles a favor y 0,7 en contra; Eibar: 1,8 y 1,0; el mercado da 58 % a Castellón; cara a cara: CAS domina 3-1-1",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Más de 3.5 tarjetas",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Se esperan 4,8 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 7.5 córners",
+     "prob": 64,
+     "conf": "media",
+     "why": "Se esperan 9,1 córners: Castellón 5,5 y Eibar 3,6",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Castellón saca más córners",
+     "prob": 61,
+     "conf": "media",
+     "why": "Se esperan 9,1 córners: Castellón 5,5 y Eibar 3,6",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "LALIGA 2",
+   "id": "401883122",
+   "time": "17:00",
+   "home": "FC Andorra",
+   "away": "Mallorca",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: AND 3G 0E 7P · MLL 5G 3E 2P",
+   "picks": [
+    {
+     "market": "Mallorca o empate",
+     "prob": 73,
+     "conf": "alta",
+     "why": "FC Andorra: 1,4 goles a favor y 2,0 en contra; Mallorca: 1,4 y 0,4; el mercado da 34 % a Mallorca",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 3.5 tarjetas",
+     "prob": 67,
+     "conf": "alta",
+     "why": "Se esperan 4,7 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 9.5 córners",
+     "prob": 56,
+     "conf": "media",
+     "why": "Se esperan 8,2 córners: FC Andorra 4,8 y Mallorca 3,3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "LALIGA 2",
+   "id": "401883142",
+   "time": "17:00",
+   "home": "Granada",
+   "away": "Tenerife",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: GRA 5G 2E 3P · TEN 3G 4E 3P",
+   "picks": [
+    {
+     "market": "Granada o empate",
+     "prob": 80,
+     "conf": "alta",
+     "why": "Granada: 1,7 goles a favor y 1,1 en contra; Tenerife: 1,1 y 1,0; el mercado da 49 % a Granada; cara a cara: GRA domina 3-2",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Menos de 9.5 córners",
+     "prob": 59,
+     "conf": "media",
+     "why": "Se esperan 7,9 córners: Granada 4,4 y Tenerife 3,4",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 57,
+     "conf": "media",
+     "why": "Se esperan 3,7 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Liga MX Femenil",
+   "id": "401932061",
+   "time": "23:07",
+   "home": "Guadalajara",
+   "away": "Monterrey",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: GUA 7G 0E 3P · MON 9G 0E 1P",
+   "picks": [
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 79,
+     "conf": "alta",
+     "why": "Se esperan 1,7 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Monterrey o empate",
+     "prob": 74,
+     "conf": "alta",
+     "why": "Guadalajara: 2,3 goles a favor y 1,2 en contra; Monterrey: 3,6 y 1,2; el mercado da 46 % a Monterrey",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 64,
+     "conf": "media",
+     "why": "Goles esperados: Guadalajara 1,6, Monterrey 1,9",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 63,
+     "conf": "media",
+     "why": "Se esperan 3,5 goles; más de 2,5 en 6 de 10 de Guadalajara y 10 de 10 de Monterrey",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 10.5 córners",
+     "prob": 59,
+     "conf": "media",
+     "why": "Se esperan 8,7 córners: Guadalajara 4,8 y Monterrey 3,9",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  }
+ ]
+}

@@ -10,7 +10,7 @@
    "time": "21:00",
    "home": "Atlanta Hawks",
    "away": "Boston Celtics",
-   "score": null,
+   "score": "97-111",
    "meta": "hora UTC−3 · ATL 14-8 · BOS 15-8 · Bajas: Luguentz Dort, Asa Newell, CJ McCollum, Mouhamed Gueye, Henri Veesaar",
    "picks": [
     {
@@ -18,8 +18,8 @@
      "prob": 59,
      "conf": "media",
      "why": "58 % según el modelo de ESPN y 65 % según las cuotas",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "97-111",
      "top": false
     },
     {
@@ -27,8 +27,8 @@
      "prob": 61,
      "conf": "media",
      "why": "Diferencia esperada: Hawks +3,9 con los últimos 10 y 10 partidos",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "97-111",
      "top": false
     },
     {
@@ -36,8 +36,8 @@
      "prob": 63,
      "conf": "media",
      "why": "Línea de la casa 20,5; llegó a 21 en 2 de sus últimos 10; promedia 18,5; el mercado da 48 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "20 puntos",
      "top": true
     },
     {
@@ -45,8 +45,8 @@
      "prob": 63,
      "conf": "media",
      "why": "Línea de la casa 8,5; llegó a 9 en 8 de sus últimos 10; promedia 12,4; el mercado da 53 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "8 puntos",
      "top": true
     },
     {
@@ -54,8 +54,8 @@
      "prob": 56,
      "conf": "media",
      "why": "Línea de la casa 21,5; llegó a 22 en 7 de sus últimos 10; promedia 22,3; el mercado da 49 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "14 puntos",
      "top": false
     },
     {
@@ -63,8 +63,8 @@
      "prob": 71,
      "conf": "alta",
      "why": "Línea de la casa 2,5; llegó a 3 en 1 de sus últimos 10; promedia 1,8; el mercado da 42 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "8 asistencias",
      "top": true
     },
     {
@@ -72,8 +72,8 @@
      "prob": 57,
      "conf": "media",
      "why": "Línea de la casa 4,5; llegó a 5 en 4 de sus últimos 10; promedia 4,3; el mercado da 44 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "3 asistencias",
      "top": false
     },
     {
@@ -81,8 +81,8 @@
      "prob": 56,
      "conf": "media",
      "why": "Línea de la casa 5,5; llegó a 6 en 6 de sus últimos 10; promedia 5,9; el mercado da 56 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "4 asistencias",
      "top": false
     },
     {
@@ -90,8 +90,8 @@
      "prob": 77,
      "conf": "alta",
      "why": "Línea de la casa 0,5; llegó a 1 en 3 de sus últimos 10; promedia 0,3; el mercado da 13 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "1 triples",
      "top": true
     },
     {
@@ -99,8 +99,8 @@
      "prob": 69,
      "conf": "alta",
      "why": "Línea de la casa 3,5; llegó a 4 en 1 de sus últimos 10; promedia 2,4; el mercado da 46 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "1 triples",
      "top": true
     },
     {
@@ -108,8 +108,8 @@
      "prob": 63,
      "conf": "media",
      "why": "Línea de la casa 1,5; llegó a 2 en 3 de sus últimos 10; promedia 1,0; el mercado da 40 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "1 triples",
      "top": false
     },
     {
@@ -117,8 +117,8 @@
      "prob": 64,
      "conf": "media",
      "why": "Línea de la casa 7,5; llegó a 8 en 8 de sus últimos 10; promedia 9,2; el mercado da 55 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "10 rebotes",
      "top": true
     },
     {
@@ -126,8 +126,8 @@
      "prob": 62,
      "conf": "media",
      "why": "Línea de la casa 3,5; llegó a 4 en 3 de sus últimos 10; promedia 2,6; el mercado da 42 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "2 rebotes",
      "top": false
     },
     {
@@ -135,8 +135,8 @@
      "prob": 57,
      "conf": "media",
      "why": "Línea de la casa 5,5; llegó a 6 en 4 de sus últimos 10; promedia 5,3; el mercado da 45 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "5 rebotes",
      "top": false
     }
    ]
