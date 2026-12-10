@@ -147,7 +147,7 @@
    "time": "23:30",
    "home": "Memphis Grizzlies",
    "away": "San Antonio Spurs",
-   "score": null,
+   "score": "91-109",
    "meta": "hora UTC−3 · MEM 16-8 · SA 19-5 · Bajas: Jerami Grant, Scotty Pippen Jr., Cameron Boozer, Tobias Harris, Jayden Quaintance",
    "picks": [
     {
@@ -155,8 +155,8 @@
      "prob": 72,
      "conf": "alta",
      "why": "74 % según el modelo de ESPN y 75 % según las cuotas",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "91-109",
      "top": true
     },
     {
@@ -164,8 +164,8 @@
      "prob": 61,
      "conf": "media",
      "why": "Diferencia esperada: Grizzlies +1,2 con los últimos 10 y 10 partidos",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "91-109",
      "top": false
     },
     {
@@ -173,8 +173,8 @@
      "prob": 61,
      "conf": "media",
      "why": "Línea de la casa 16,5; llegó a 17 en 8 de sus últimos 10; promedia 20,2; el mercado da 51 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "20 puntos",
      "top": false
     },
     {
@@ -182,8 +182,8 @@
      "prob": 59,
      "conf": "media",
      "why": "Línea de la casa 10,5; llegó a 11 en 3 de sus últimos 10; promedia 10,9; el mercado da 48 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "7 puntos",
      "top": false
     },
     {
@@ -191,8 +191,8 @@
      "prob": 58,
      "conf": "media",
      "why": "Línea de la casa 8,5; llegó a 9 en 7 de sus últimos 10; promedia 13,0; el mercado da 52 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "6 puntos",
      "top": false
     },
     {
@@ -200,8 +200,8 @@
      "prob": 64,
      "conf": "media",
      "why": "Línea de la casa 4,5; llegó a 5 en 2 de sus últimos 10; promedia 4,5; el mercado da 46 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "0 asistencias",
      "top": true
     },
     {
@@ -209,8 +209,8 @@
      "prob": 63,
      "conf": "media",
      "why": "Línea de la casa 1,5; llegó a 2 en 3 de sus últimos 10; promedia 0,9; el mercado da 41 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "1 asistencias",
      "top": false
     },
     {
@@ -218,8 +218,8 @@
      "prob": 60,
      "conf": "media",
      "why": "Línea de la casa 6,5; llegó a 7 en 8 de sus últimos 10; promedia 8,4; el mercado da 47 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "4 asistencias",
      "top": false
     },
     {
@@ -227,8 +227,8 @@
      "prob": 66,
      "conf": "alta",
      "why": "Línea de la casa 1,5; llegó a 2 en 9 de sus últimos 10; promedia 3,0; el mercado da 62 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "2 triples",
      "top": true
     },
     {
@@ -236,8 +236,8 @@
      "prob": 61,
      "conf": "media",
      "why": "Línea de la casa 1,5; llegó a 2 en 4 de sus últimos 10; promedia 1,1; el mercado da 37 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "0 triples",
      "top": false
     },
     {
@@ -245,8 +245,8 @@
      "prob": 56,
      "conf": "media",
      "why": "Línea de la casa 2,5; llegó a 3 en 5 de sus últimos 10; promedia 2,4; el mercado da 39 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "4 triples",
      "top": false
     },
     {
@@ -254,8 +254,8 @@
      "prob": 65,
      "conf": "alta",
      "why": "Línea de la casa 3,5; llegó a 4 en 8 de sus últimos 10; promedia 5,0; el mercado da 56 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "7 rebotes",
      "top": true
     },
     {
@@ -263,8 +263,8 @@
      "prob": 55,
      "conf": "media",
      "why": "Línea de la casa 3,5; llegó a 4 en 6 de sus últimos 10; promedia 3,8; el mercado da 53 % a más",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "3 rebotes",
      "top": false
     }
    ]
