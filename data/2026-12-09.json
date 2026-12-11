@@ -656,7 +656,7 @@
    "time": "23:07",
    "home": "Guadalajara",
    "away": "Monterrey",
-   "score": null,
+   "score": "1-1",
    "meta": "hora UTC−3 · últimos partidos: GUA 7G 0E 3P · MON 9G 0E 1P",
    "picks": [
     {
@@ -664,8 +664,8 @@
      "prob": 79,
      "conf": "alta",
      "why": "Se esperan 1,7 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "5 tarjetas",
      "top": true
     },
     {
@@ -673,8 +673,8 @@
      "prob": 74,
      "conf": "alta",
      "why": "Guadalajara: 2,3 goles a favor y 1,2 en contra; Monterrey: 3,6 y 1,2; el mercado da 46 % a Monterrey",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "1-1",
      "top": false
     },
     {
@@ -682,8 +682,8 @@
      "prob": 64,
      "conf": "media",
      "why": "Goles esperados: Guadalajara 1,6, Monterrey 1,9",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "1-1",
      "top": false
     },
     {
@@ -691,8 +691,8 @@
      "prob": 63,
      "conf": "media",
      "why": "Se esperan 3,5 goles; más de 2,5 en 6 de 10 de Guadalajara y 10 de 10 de Monterrey",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "2 goles",
      "top": false
     },
     {
@@ -700,8 +700,8 @@
      "prob": 59,
      "conf": "media",
      "why": "Se esperan 8,7 córners: Guadalajara 4,8 y Monterrey 3,9",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "10 córners",
      "top": false
     }
    ]
