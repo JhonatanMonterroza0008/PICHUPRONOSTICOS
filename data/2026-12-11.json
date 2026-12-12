@@ -9,7 +9,7 @@
    "time": "16:30",
    "home": "Almería",
    "away": "Albacete",
-   "score": null,
+   "score": "2-1",
    "meta": "hora UTC−3 · últimos partidos: ALM 8G 0E 2P · ALB 1G 2E 7P",
    "picks": [
     {
@@ -17,8 +17,8 @@
      "prob": 69,
      "conf": "alta",
      "why": "Se esperan 9,7 córners: Almería 4,8 y Albacete 5,0",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "9 córners",
      "top": false
     },
     {
@@ -26,8 +26,8 @@
      "prob": 68,
      "conf": "alta",
      "why": "Se esperan 2,9 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "5 tarjetas",
      "top": false
     },
     {
@@ -35,8 +35,8 @@
      "prob": 66,
      "conf": "alta",
      "why": "Almería: 2,0 goles a favor y 0,4 en contra; Albacete: 0,8 y 1,4; el mercado da 55 % a Almería; cara a cara: empatados 1-1-3",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "2-1",
      "top": false
     }
    ]
@@ -47,7 +47,7 @@
    "time": "17:00",
    "home": "Elche",
    "away": "Sevilla",
-   "score": null,
+   "score": "0-0",
    "meta": "hora UTC−3 · últimos partidos: ELC 2G 4E 4P · SEV 4G 2E 4P",
    "picks": [
     {
@@ -55,8 +55,8 @@
      "prob": 72,
      "conf": "alta",
      "why": "Elche: 1,5 goles a favor y 1,8 en contra; Sevilla: 1,5 y 1,6; el mercado da 49 % a Sevilla; cara a cara: SEV domina 2-0-3",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "0-0",
      "top": true
     },
     {
@@ -64,8 +64,8 @@
      "prob": 65,
      "conf": "alta",
      "why": "Se esperan 5,7 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "3 tarjetas",
      "top": false
     },
     {
@@ -73,8 +73,8 @@
      "prob": 59,
      "conf": "media",
      "why": "Goles esperados: Elche 1,5, Sevilla 1,4",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "0-0",
      "top": false
     },
     {
@@ -82,8 +82,8 @@
      "prob": 56,
      "conf": "media",
      "why": "Se esperan 2,9 goles; más de 2,5 en 6 de 10 de Elche y 7 de 10 de Sevilla",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "0 goles",
      "top": false
     },
     {
@@ -91,8 +91,8 @@
      "prob": 55,
      "conf": "media",
      "why": "Se esperan 8,3 córners: Elche 4,7 y Sevilla 3,7",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "7 córners",
      "top": false
     }
    ]
@@ -103,7 +103,7 @@
    "time": "16:45",
    "home": "Udinese",
    "away": "Frosinone",
-   "score": null,
+   "score": "2-3",
    "meta": "hora UTC−3 · últimos partidos: UDI 3G 2E 5P · FRO 5G 2E 3P",
    "picks": [
     {
@@ -111,8 +111,8 @@
      "prob": 71,
      "conf": "alta",
      "why": "Udinese: 1,2 goles a favor y 1,4 en contra; Frosinone: 1,8 y 1,2; el mercado da 43 % a Frosinone; cara a cara: UDI domina 3-0-2",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "2-3",
      "top": false
     },
     {
@@ -120,8 +120,8 @@
      "prob": 68,
      "conf": "alta",
      "why": "Se esperan 9,6 córners: Udinese 4,5 y Frosinone 5,1",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "12 córners",
      "top": false
     },
     {
@@ -129,8 +129,8 @@
      "prob": 60,
      "conf": "media",
      "why": "Goles esperados: Udinese 1,4, Frosinone 1,6",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "2-3",
      "top": false
     },
     {
@@ -138,8 +138,8 @@
      "prob": 57,
      "conf": "media",
      "why": "Se esperan 3,0 goles; más de 2,5 en 5 de 10 de Udinese y 6 de 10 de Frosinone",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "5 goles",
      "top": false
     },
     {
@@ -147,8 +147,8 @@
      "prob": 56,
      "conf": "media",
      "why": "Se esperan 3,8 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "7 tarjetas",
      "top": false
     }
    ]
@@ -159,7 +159,7 @@
    "time": "14:30",
    "home": "1. FC Magdeburg",
    "away": "1. FC Nürnberg",
-   "score": null,
+   "score": "1-1",
    "meta": "hora UTC−3 · últimos partidos: FCM 6G 1E 3P · FCN 6G 4E 0P",
    "picks": [
     {
@@ -167,8 +167,8 @@
      "prob": 72,
      "conf": "alta",
      "why": "1. FC Magdeburg: 2,3 goles a favor y 1,4 en contra; 1. FC Nürnberg: 2,6 y 1,2; el mercado da 51 % a 1. FC Magdeburg; cara a cara: FCN domina 3-2",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "1-1",
      "top": true
     },
     {
@@ -176,8 +176,8 @@
      "prob": 67,
      "conf": "alta",
      "why": "Goles esperados: 1. FC Magdeburg 1,8, 1. FC Nürnberg 1,8",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "1-1",
      "top": false
     },
     {
@@ -185,8 +185,8 @@
      "prob": 66,
      "conf": "alta",
      "why": "Se esperan 3,6 goles; más de 2,5 en 7 de 10 de 1. FC Magdeburg y 7 de 10 de 1. FC Nürnberg",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "2 goles",
      "top": false
     },
     {
@@ -194,8 +194,8 @@
      "prob": 66,
      "conf": "alta",
      "why": "Se esperan 10,4 córners: 1. FC Magdeburg 6,0 y 1. FC Nürnberg 4,4",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "8 córners",
      "top": false
     },
     {
@@ -203,8 +203,8 @@
      "prob": 66,
      "conf": "alta",
      "why": "Se esperan 4,7 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "1 tarjetas",
      "top": false
     }
    ]
@@ -215,7 +215,7 @@
    "time": "14:30",
    "home": "Arminia Bielefeld",
    "away": "Kaiserslautern",
-   "score": null,
+   "score": "2-2",
    "meta": "hora UTC−3 · últimos partidos: DSC 3G 4E 3P · FCK 5G 4E 1P",
    "picks": [
     {
@@ -223,8 +223,8 @@
      "prob": 73,
      "conf": "alta",
      "why": "Arminia Bielefeld: 1,7 goles a favor y 1,8 en contra; Kaiserslautern: 0,9 y 0,4; el mercado da 47 % a Arminia Bielefeld; cara a cara: empatados 2-2-1",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "2-2",
      "top": true
     },
     {
@@ -232,8 +232,8 @@
      "prob": 67,
      "conf": "alta",
      "why": "Se esperan 12,8 córners: Arminia Bielefeld 6,5 y Kaiserslautern 6,2",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "8 córners",
      "top": false
     },
     {
@@ -241,8 +241,8 @@
      "prob": 67,
      "conf": "alta",
      "why": "Se esperan 4,8 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "6 tarjetas",
      "top": false
     }
    ]
@@ -253,7 +253,7 @@
    "time": "15:30",
    "home": "Austria Lustenau",
    "away": "TSV Hartberg",
-   "score": null,
+   "score": "0-5",
    "meta": "hora UTC−3 · últimos partidos: ALU 3G 2E 5P · HAR 4G 2E 4P",
    "picks": [
     {
@@ -261,8 +261,8 @@
      "prob": 70,
      "conf": "alta",
      "why": "Austria Lustenau: 1,3 goles a favor y 1,6 en contra; TSV Hartberg: 1,6 y 1,8; el mercado da 46 % a TSV Hartberg; cara a cara: empatados 2-2-1",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "0-5",
      "top": false
     },
     {
@@ -270,8 +270,8 @@
      "prob": 63,
      "conf": "media",
      "why": "Se esperan 12,2 córners: Austria Lustenau 7,2 y TSV Hartberg 5,1",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "0 córners",
      "top": false
     },
     {
@@ -279,8 +279,8 @@
      "prob": 61,
      "conf": "media",
      "why": "Goles esperados: Austria Lustenau 1,6, TSV Hartberg 1,5",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "0-5",
      "top": false
     },
     {
@@ -288,8 +288,8 @@
      "prob": 61,
      "conf": "media",
      "why": "Se esperan 12,2 córners: Austria Lustenau 7,2 y TSV Hartberg 5,1",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "0 a 0",
      "top": false
     },
     {
@@ -297,8 +297,8 @@
      "prob": 60,
      "conf": "media",
      "why": "Se esperan 3,5 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "2 tarjetas",
      "top": false
     },
     {
@@ -306,8 +306,8 @@
      "prob": 58,
      "conf": "media",
      "why": "Se esperan 3,1 goles; más de 2,5 en 6 de 10 de Austria Lustenau y 7 de 10 de TSV Hartberg",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "5 goles",
      "top": false
     }
    ]
@@ -318,7 +318,7 @@
    "time": "16:30",
    "home": "Hamburg SV",
    "away": "Schalke 04",
-   "score": null,
+   "score": "1-3",
    "meta": "hora UTC−3 · últimos partidos: HSV 6G 0E 4P · S04 4G 2E 4P",
    "picks": [
     {
@@ -326,8 +326,8 @@
      "prob": 74,
      "conf": "alta",
      "why": "Se esperan 2,3 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "5 tarjetas",
      "top": true
     },
     {
@@ -335,8 +335,8 @@
      "prob": 72,
      "conf": "alta",
      "why": "Hamburg SV: 1,2 goles a favor y 1,7 en contra; Schalke 04: 1,4 y 1,9; el mercado da 41 % a Hamburg SV; cara a cara: HSV domina 2-0-3",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "1-3",
      "top": true
     },
     {
@@ -344,8 +344,8 @@
      "prob": 64,
      "conf": "media",
      "why": "Se esperan 9,1 córners: Hamburg SV 4,9 y Schalke 04 4,2",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "8 córners",
      "top": false
     },
     {
@@ -353,8 +353,8 @@
      "prob": 59,
      "conf": "media",
      "why": "Goles esperados: Hamburg SV 1,6, Schalke 04 1,3",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "1-3",
      "top": false
     },
     {
@@ -362,8 +362,8 @@
      "prob": 56,
      "conf": "media",
      "why": "Se esperan 2,9 goles; más de 2,5 en 6 de 10 de Hamburg SV y 7 de 10 de Schalke 04",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "4 goles",
      "top": false
     }
    ]
@@ -374,7 +374,7 @@
    "time": "16:45",
    "home": "AJ Auxerre",
    "away": "Toulouse",
-   "score": null,
+   "score": "1-1",
    "meta": "hora UTC−3 · últimos partidos: AUX 5G 1E 4P · TOU 2G 3E 5P",
    "picks": [
     {
@@ -382,8 +382,8 @@
      "prob": 70,
      "conf": "alta",
      "why": "AJ Auxerre: 1,5 goles a favor y 2,0 en contra; Toulouse: 1,2 y 2,0; el mercado da 51 % a Toulouse; cara a cara: empatados 1-1-3",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "1-1",
      "top": false
     },
     {
@@ -391,8 +391,8 @@
      "prob": 63,
      "conf": "media",
      "why": "Se esperan 11,1 córners: AJ Auxerre 5,2 y Toulouse 5,9",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "12 córners",
      "top": false
     },
     {
@@ -400,8 +400,8 @@
      "prob": 62,
      "conf": "media",
      "why": "Se esperan 3,4 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "4 tarjetas",
      "top": false
     },
     {
@@ -409,8 +409,8 @@
      "prob": 61,
      "conf": "media",
      "why": "Goles esperados: AJ Auxerre 1,8, Toulouse 1,4",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "1-1",
      "top": false
     },
     {
@@ -418,8 +418,8 @@
      "prob": 59,
      "conf": "media",
      "why": "Se esperan 3,1 goles; más de 2,5 en 7 de 10 de AJ Auxerre y 8 de 10 de Toulouse",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "2 goles",
      "top": false
     }
    ]
@@ -430,7 +430,7 @@
    "time": "16:30",
    "home": "Arbroath",
    "away": "Partick Thistle",
-   "score": null,
+   "score": "1-4",
    "meta": "hora UTC−3 · últimos partidos: ARB 4G 2E 4P · PAR 5G 4E 1P",
    "picks": [
     {
@@ -438,8 +438,8 @@
      "prob": 66,
      "conf": "alta",
      "why": "Arbroath: 0,7 goles a favor y 1,4 en contra; Partick Thistle: 2,3 y 0,5; el mercado da 61 % a Partick Thistle; cara a cara: empatados 1-1-3",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "1-4",
      "top": false
     }
    ]
@@ -450,7 +450,7 @@
    "time": "17:00",
    "home": "Bolton Wanderers",
    "away": "Wrexham",
-   "score": null,
+   "score": "1-0",
    "meta": "hora UTC−3 · últimos partidos: BOL 3G 1E 6P · WXM 3G 3E 4P",
    "picks": [
     {
@@ -458,8 +458,8 @@
      "prob": 70,
      "conf": "alta",
      "why": "Bolton Wanderers: 1,0 goles a favor y 1,6 en contra; Wrexham: 1,0 y 0,9; el mercado da 37 % a Wrexham; cara a cara: WXM domina 1-0-2",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "1-0",
      "top": false
     },
     {
@@ -467,8 +467,8 @@
      "prob": 63,
      "conf": "media",
      "why": "Se esperan 10,1 córners: Bolton Wanderers 5,7 y Wrexham 4,3",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "7 córners",
      "top": false
     },
     {
@@ -476,8 +476,8 @@
      "prob": 63,
      "conf": "media",
      "why": "Se esperan 3,3 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "1 tarjetas",
      "top": false
     }
    ]
@@ -488,7 +488,7 @@
    "time": "02:50",
    "home": "Adelaide United ",
    "away": "Sydney FC ",
-   "score": null,
+   "score": "1-2",
    "meta": "hora UTC−3 · últimos partidos: ADE 0G 3E 2P · SYD 1G 1E 3P",
    "picks": [
     {
@@ -496,8 +496,8 @@
      "prob": 76,
      "conf": "alta",
      "why": "Adelaide United : 0,7 goles a favor y 1,4 en contra; Sydney FC : 1,0 y 2,6; el mercado da 46 % a Adelaide United ; cara a cara: ADE domina 2-0-3",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "1-2",
      "top": true
     },
     {
@@ -505,8 +505,8 @@
      "prob": 75,
      "conf": "alta",
      "why": "Se esperan 2,2 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "1 tarjetas",
      "top": true
     },
     {
@@ -514,8 +514,8 @@
      "prob": 63,
      "conf": "media",
      "why": "Se esperan 8,9 córners: Adelaide United  4,4 y Sydney FC  4,5",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "6 córners",
      "top": false
     },
     {
@@ -523,8 +523,8 @@
      "prob": 57,
      "conf": "media",
      "why": "Goles esperados: Adelaide United  1,8, Sydney FC  1,1",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "1-2",
      "top": false
     },
     {
@@ -532,8 +532,8 @@
      "prob": 56,
      "conf": "media",
      "why": "Se esperan 2,9 goles; más de 2,5 en 1 de 5 de Adelaide United  y 4 de 5 de Sydney FC ",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "3 goles",
      "top": false
     }
    ]
@@ -544,7 +544,7 @@
    "time": "05:40",
    "home": "Adelaide United FC",
    "away": "Macarthur FC",
-   "score": null,
+   "score": "0-1",
    "meta": "hora UTC−3 · últimos partidos: ADL 3G 1E 6P · MAC 3G 2E 2P",
    "picks": [
     {
@@ -552,8 +552,8 @@
      "prob": 68,
      "conf": "alta",
      "why": "Adelaide United FC: 1,2 goles a favor y 1,8 en contra; Macarthur FC: 1,0 y 0,9; el mercado da 37 % a Macarthur FC; cara a cara: empatados 2-2-1",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "0-1",
      "top": false
     },
     {
@@ -561,8 +561,8 @@
      "prob": 57,
      "conf": "media",
      "why": "Goles esperados: Adelaide United FC 1,3, Macarthur FC 1,5",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "0-1",
      "top": false
     }
    ]
@@ -573,7 +573,7 @@
    "time": "07:45",
    "home": "Perth Glory FC",
    "away": "Melbourne City FC",
-   "score": null,
+   "score": "0-1",
    "meta": "hora UTC−3 · últimos partidos: PER 3G 1E 4P · MBC 3G 1E 3P",
    "picks": [
     {
@@ -581,8 +581,8 @@
      "prob": 68,
      "conf": "alta",
      "why": "Perth Glory FC: 1,5 goles a favor y 1,2 en contra; Melbourne City FC: 1,1 y 1,4; el mercado da 31 % a Perth Glory FC; cara a cara: MBC domina 3-1-1",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "0-1",
      "top": false
     },
     {
@@ -590,8 +590,8 @@
      "prob": 68,
      "conf": "alta",
      "why": "Se esperan 2,9 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "2 tarjetas",
      "top": false
     },
     {
@@ -599,8 +599,8 @@
      "prob": 55,
      "conf": "media",
      "why": "Goles esperados: Perth Glory FC 1,6, Melbourne City FC 1,1",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "0-1",
      "top": false
     },
     {
@@ -608,8 +608,8 @@
      "prob": 55,
      "conf": "media",
      "why": "Se esperan 8,4 córners: Perth Glory FC 4,1 y Melbourne City FC 4,3",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "7 córners",
      "top": false
     }
    ]
@@ -620,7 +620,7 @@
    "time": "08:40",
    "home": "Al Qadsiah",
    "away": "Al Fateh",
-   "score": null,
+   "score": "2-1",
    "meta": "hora UTC−3 · últimos partidos: QAD 8G 1E 1P · FAT 1G 3E 6P",
    "picks": [
     {
@@ -628,8 +628,8 @@
      "prob": 82,
      "conf": "alta",
      "why": "Al Qadsiah: 2,8 goles a favor y 0,8 en contra; Al Fateh: 0,5 y 2,0; el mercado da 77 % a Al Qadsiah; cara a cara: QAD domina 2-0-2",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "2-1",
      "top": true
     },
     {
@@ -637,8 +637,8 @@
      "prob": 74,
      "conf": "alta",
      "why": "Se esperan 2,3 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "5 tarjetas",
      "top": true
     },
     {
@@ -646,8 +646,8 @@
      "prob": 69,
      "conf": "alta",
      "why": "Se esperan 9,0 córners: Al Qadsiah 6,0 y Al Fateh 3,0",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "8 a 1",
      "top": false
     },
     {
@@ -655,8 +655,8 @@
      "prob": 65,
      "conf": "alta",
      "why": "Se esperan 3,6 goles; más de 2,5 en 7 de 10 de Al Qadsiah y 6 de 10 de Al Fateh",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "3 goles",
      "top": false
     },
     {
@@ -664,8 +664,8 @@
      "prob": 63,
      "conf": "media",
      "why": "Se esperan 9,0 córners: Al Qadsiah 6,0 y Al Fateh 3,0",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "9 córners",
      "top": false
     }
    ]
