@@ -9,7 +9,7 @@
    "time": "12:00",
    "home": "Fulham",
    "away": "Brentford",
-   "score": null,
+   "score": "0-2",
    "meta": "hora UTC−3 · últimos partidos: FUL 3G 3E 4P · BRE 6G 4E 0P",
    "picks": [
     {
@@ -17,8 +17,8 @@
      "prob": 76,
      "conf": "alta",
      "why": "Fulham: 1,5 goles a favor y 1,5 en contra; Brentford: 3,5 y 1,0; el mercado da 42 % a Brentford; cara a cara: FUL domina 3-0-2",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "0-2",
      "top": true
     },
     {
@@ -26,8 +26,8 @@
      "prob": 60,
      "conf": "media",
      "why": "Se esperan 3,2 goles; más de 2,5 en 6 de 10 de Fulham y 8 de 10 de Brentford",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "2 goles",
      "top": false
     },
     {
@@ -35,8 +35,8 @@
      "prob": 59,
      "conf": "media",
      "why": "Goles esperados: Fulham 1,2, Brentford 2,0",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "0-2",
      "top": false
     }
    ]
@@ -47,7 +47,7 @@
    "time": "12:00",
    "home": "Ipswich Town",
    "away": "Newcastle United",
-   "score": null,
+   "score": "0-3",
    "meta": "hora UTC−3 · últimos partidos: IPS 6G 0E 4P · NEW 4G 3E 3P",
    "picks": [
     {
@@ -55,8 +55,8 @@
      "prob": 70,
      "conf": "alta",
      "why": "Se esperan 2,7 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "6 tarjetas",
      "top": false
     },
     {
@@ -64,8 +64,8 @@
      "prob": 67,
      "conf": "alta",
      "why": "Ipswich Town: 2,4 goles a favor y 1,7 en contra; Newcastle United: 1,5 y 2,0; el mercado da 26 % a Ipswich Town; cara a cara: NEW domina 3-1-1",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "0-3",
      "top": false
     },
     {
@@ -73,8 +73,8 @@
      "prob": 67,
      "conf": "alta",
      "why": "Se esperan 7,9 córners: Ipswich Town 2,7 y Newcastle United 5,1",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "4 a 5",
      "top": false
     },
     {
@@ -82,8 +82,8 @@
      "prob": 62,
      "conf": "media",
      "why": "Se esperan 3,4 goles; más de 2,5 en 8 de 10 de Ipswich Town y 7 de 10 de Newcastle United",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "3 goles",
      "top": false
     },
     {
@@ -91,8 +91,8 @@
      "prob": 61,
      "conf": "media",
      "why": "Goles esperados: Ipswich Town 2,0, Newcastle United 1,3",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "0-3",
      "top": false
     },
     {
@@ -100,8 +100,8 @@
      "prob": 59,
      "conf": "media",
      "why": "Se esperan 7,9 córners: Ipswich Town 2,7 y Newcastle United 5,1",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "9 córners",
      "top": false
     }
    ]
@@ -112,7 +112,7 @@
    "time": "12:00",
    "home": "Liverpool",
    "away": "Leeds United",
-   "score": null,
+   "score": "0-0",
    "meta": "hora UTC−3 · últimos partidos: LIV 5G 3E 2P · LEE 6G 3E 1P",
    "picks": [
     {
@@ -120,8 +120,8 @@
      "prob": 73,
      "conf": "alta",
      "why": "Liverpool: 2,0 goles a favor y 1,5 en contra; Leeds United: 2,0 y 1,0; el mercado da 49 % a Liverpool; cara a cara: LEE domina 2-1-2",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "0-0",
      "top": true
     },
     {
@@ -129,8 +129,8 @@
      "prob": 59,
      "conf": "media",
      "why": "Goles esperados: Liverpool 1,5, Leeds United 1,5",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "0-0",
      "top": false
     },
     {
@@ -138,8 +138,8 @@
      "prob": 57,
      "conf": "media",
      "why": "Se esperan 3,0 goles; más de 2,5 en 6 de 10 de Liverpool y 3 de 10 de Leeds United",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "0 goles",
      "top": false
     }
    ]
@@ -150,7 +150,7 @@
    "time": "14:30",
    "home": "Manchester City",
    "away": "Chelsea",
-   "score": null,
+   "score": "3-3",
    "meta": "hora UTC−3 · últimos partidos: MNC 8G 1E 1P · CHE 6G 2E 2P",
    "picks": [
     {
@@ -158,8 +158,8 @@
      "prob": 78,
      "conf": "alta",
      "why": "Manchester City: 2,1 goles a favor y 1,1 en contra; Chelsea: 2,5 y 1,5; el mercado da 59 % a Manchester City; cara a cara: MNC domina 4-0-1",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "3-3",
      "top": true
     },
     {
@@ -167,8 +167,8 @@
      "prob": 66,
      "conf": "alta",
      "why": "Se esperan 3,0 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "6 tarjetas",
      "top": false
     },
     {
@@ -176,8 +176,8 @@
      "prob": 64,
      "conf": "media",
      "why": "Se esperan 3,5 goles; más de 2,5 en 6 de 10 de Manchester City y 8 de 10 de Chelsea",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "6 goles",
      "top": false
     },
     {
@@ -185,8 +185,8 @@
      "prob": 64,
      "conf": "media",
      "why": "Goles esperados: Manchester City 1,9, Chelsea 1,6",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "3-3",
      "top": false
     },
     {
@@ -194,8 +194,8 @@
      "prob": 55,
      "conf": "media",
      "why": "Se esperan 8,3 córners: Manchester City 3,9 y Chelsea 4,4",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "18 córners",
      "top": false
     }
    ]
@@ -206,7 +206,7 @@
    "time": "10:00",
    "home": "Levante",
    "away": "Alavés",
-   "score": null,
+   "score": "3-3",
    "meta": "hora UTC−3 · últimos partidos: LEV 3G 4E 3P · ALA 3G 3E 4P",
    "picks": [
     {
@@ -214,8 +214,8 @@
      "prob": 69,
      "conf": "alta",
      "why": "Levante: 1,7 goles a favor y 1,7 en contra; Alavés: 1,5 y 1,0; el mercado da 37 % a Alavés; cara a cara: ALA domina 2-1-2",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "3-3",
      "top": false
     },
     {
@@ -223,8 +223,8 @@
      "prob": 63,
      "conf": "media",
      "why": "Se esperan 10,0 córners: Levante 4,5 y Alavés 5,5",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "4 córners",
      "top": false
     },
     {
@@ -232,8 +232,8 @@
      "prob": 58,
      "conf": "media",
      "why": "Se esperan 3,6 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "9 tarjetas",
      "top": false
     },
     {
@@ -241,8 +241,8 @@
      "prob": 56,
      "conf": "media",
      "why": "Goles esperados: Levante 1,4, Alavés 1,4",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "3-3",
      "top": false
     }
    ]
@@ -253,7 +253,7 @@
    "time": "10:00",
    "home": "Leganés",
    "away": "Ceuta",
-   "score": null,
+   "score": "3-3",
    "meta": "hora UTC−3 · últimos partidos: LEG 4G 3E 3P · CEU 2G 2E 6P",
    "picks": [
     {
@@ -261,8 +261,8 @@
      "prob": 81,
      "conf": "alta",
      "why": "Leganés: 1,1 goles a favor y 1,1 en contra; Ceuta: 1,0 y 2,3; el mercado da 51 % a Leganés; cara a cara: LEG domina 2-0",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "3-3",
      "top": true
     }
    ]
@@ -273,7 +273,7 @@
    "time": "12:15",
    "home": "Villarreal",
    "away": "Rayo Vallecano",
-   "score": null,
+   "score": "2-0",
    "meta": "hora UTC−3 · últimos partidos: VIL 4G 2E 4P · RAY 2G 3E 5P",
    "picks": [
     {
@@ -281,8 +281,8 @@
      "prob": 68,
      "conf": "alta",
      "why": "Se esperan 10,7 córners: Villarreal 6,2 y Rayo Vallecano 4,5",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "14 córners",
      "top": false
     },
     {
@@ -290,8 +290,8 @@
      "prob": 67,
      "conf": "alta",
      "why": "Se esperan 4,8 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "5 tarjetas",
      "top": false
     },
     {
@@ -299,8 +299,8 @@
      "prob": 64,
      "conf": "media",
      "why": "Villarreal: 2,0 goles a favor y 1,6 en contra; Rayo Vallecano: 1,2 y 2,4; el mercado da 59 % a Villarreal; cara a cara: VIL domina 3-1-1",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "2-0",
      "top": false
     },
     {
@@ -308,8 +308,8 @@
      "prob": 64,
      "conf": "media",
      "why": "Se esperan 3,5 goles; más de 2,5 en 9 de 10 de Villarreal y 7 de 10 de Rayo Vallecano",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "2 goles",
      "top": false
     },
     {
@@ -317,8 +317,8 @@
      "prob": 61,
      "conf": "media",
      "why": "Goles esperados: Villarreal 2,2, Rayo Vallecano 1,2",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "2-0",
      "top": false
     }
    ]
@@ -329,7 +329,7 @@
    "time": "12:15",
    "home": "Cádiz",
    "away": "CD Sabadell",
-   "score": null,
+   "score": "2-2",
    "meta": "hora UTC−3 · últimos partidos: CAD 1G 4E 5P · CDS 4G 5E 1P",
    "picks": [
     {
@@ -337,8 +337,8 @@
      "prob": 71,
      "conf": "alta",
      "why": "Cádiz: 1,0 goles a favor y 1,5 en contra; CD Sabadell: 1,4 y 0,8; el mercado da 32 % a CD Sabadell",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "2-2",
      "top": true
     },
     {
@@ -346,8 +346,8 @@
      "prob": 70,
      "conf": "alta",
      "why": "Se esperan 6,3 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "2 tarjetas",
      "top": false
     },
     {
@@ -355,8 +355,8 @@
      "prob": 56,
      "conf": "media",
      "why": "Se esperan 7,3 córners: Cádiz 3,3 y CD Sabadell 4,0",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "11 córners",
      "top": false
     },
     {
@@ -364,8 +364,8 @@
      "prob": 55,
      "conf": "media",
      "why": "Se esperan 2,3 goles; más de 2,5 en 5 de 10 de Cádiz y 4 de 10 de CD Sabadell",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "4 goles",
      "top": false
     }
    ]
@@ -376,7 +376,7 @@
    "time": "14:30",
    "home": "Málaga",
    "away": "Barcelona",
-   "score": null,
+   "score": "0-6",
    "meta": "hora UTC−3 · últimos partidos: MCF 1G 4E 5P · BAR 9G 1E 0P",
    "picks": [
     {
@@ -384,8 +384,8 @@
      "prob": 79,
      "conf": "alta",
      "why": "Málaga: 1,3 goles a favor y 1,9 en contra; Barcelona: 3,9 y 1,2; el mercado da 85 % a Barcelona; cara a cara: BAR domina 3-1-1",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "0-6",
      "top": true
     },
     {
@@ -393,8 +393,8 @@
      "prob": 72,
      "conf": "alta",
      "why": "Se esperan 4,1 goles; más de 2,5 en 5 de 10 de Málaga y 9 de 10 de Barcelona",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "6 goles",
      "top": true
     },
     {
@@ -402,8 +402,8 @@
      "prob": 66,
      "conf": "alta",
      "why": "Goles esperados: Málaga 1,4, Barcelona 2,7",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "0-6",
      "top": false
     }
    ]
@@ -414,7 +414,7 @@
    "time": "14:30",
    "home": "Real Oviedo",
    "away": "Real Sociedad II",
-   "score": null,
+   "score": "2-1",
    "meta": "hora UTC−3 · últimos partidos: OVI 5G 2E 3P · RSO2 2G 2E 6P",
    "picks": [
     {
@@ -422,8 +422,8 @@
      "prob": 78,
      "conf": "alta",
      "why": "Real Oviedo: 1,3 goles a favor y 1,0 en contra; Real Sociedad II: 1,3 y 1,8; el mercado da 47 % a Real Oviedo; cara a cara: RSO2 domina 1-0-1",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "2-1",
      "top": true
     },
     {
@@ -431,8 +431,8 @@
      "prob": 69,
      "conf": "alta",
      "why": "Se esperan 9,7 córners: Real Oviedo 5,7 y Real Sociedad II 4,0",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "11 córners",
      "top": false
     },
     {
@@ -440,8 +440,8 @@
      "prob": 68,
      "conf": "alta",
      "why": "Se esperan 5,0 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "5 tarjetas",
      "top": false
     }
    ]
@@ -452,7 +452,7 @@
    "time": "17:00",
    "home": "Real Betis",
    "away": "Racing Santander",
-   "score": null,
+   "score": "1-1",
    "meta": "hora UTC−3 · últimos partidos: BET 7G 1E 2P · RAC 3G 3E 4P",
    "picks": [
     {
@@ -460,8 +460,8 @@
      "prob": 69,
      "conf": "alta",
      "why": "Se esperan 12,0 córners: Real Betis 6,4 y Racing Santander 5,6",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "9 córners",
      "top": false
     },
     {
@@ -469,8 +469,8 @@
      "prob": 67,
      "conf": "alta",
      "why": "Se esperan 3,7 goles; más de 2,5 en 5 de 10 de Real Betis y 8 de 10 de Racing Santander",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "2 goles",
      "top": false
     },
     {
@@ -478,8 +478,8 @@
      "prob": 66,
      "conf": "alta",
      "why": "Goles esperados: Real Betis 2,1, Racing Santander 1,5",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "1-1",
      "top": false
     },
     {
@@ -487,8 +487,8 @@
      "prob": 63,
      "conf": "media",
      "why": "Real Betis: 1,6 goles a favor y 1,2 en contra; Racing Santander: 1,9 y 2,1; el mercado da 64 % a Real Betis; cara a cara: BET domina 4-0-1",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "1-1",
      "top": false
     },
     {
@@ -496,8 +496,8 @@
      "prob": 61,
      "conf": "media",
      "why": "Se esperan 3,4 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "1 tarjetas",
      "top": false
     }
    ]
@@ -508,7 +508,7 @@
    "time": "17:00",
    "home": "Las Palmas",
    "away": "RC Celta Fortuna",
-   "score": null,
+   "score": "1-1",
    "meta": "hora UTC−3 · últimos partidos: LPA 4G 2E 4P · CEL 4G 2E 4P",
    "picks": [
     {
@@ -516,8 +516,8 @@
      "prob": 63,
      "conf": "media",
      "why": "Las Palmas: 1,7 goles a favor y 1,5 en contra; RC Celta Fortuna: 1,6 y 1,3; sin cuotas del mercado",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "1-1",
      "top": false
     },
     {
@@ -525,8 +525,8 @@
      "prob": 63,
      "conf": "media",
      "why": "Se esperan 4,5 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "5 tarjetas",
      "top": false
     },
     {
@@ -534,8 +534,8 @@
      "prob": 61,
      "conf": "media",
      "why": "Se esperan 8,6 córners: Las Palmas 4,1 y RC Celta Fortuna 4,4",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "12 córners",
      "top": false
     },
     {
@@ -543,8 +543,8 @@
      "prob": 59,
      "conf": "media",
      "why": "Goles esperados: Las Palmas 1,6, RC Celta Fortuna 1,4",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "1-1",
      "top": false
     },
     {
@@ -552,8 +552,8 @@
      "prob": 58,
      "conf": "media",
      "why": "Se esperan 3,1 goles; más de 2,5 en 7 de 10 de Las Palmas y 5 de 10 de RC Celta Fortuna",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "2 goles",
      "top": false
     }
    ]
@@ -564,7 +564,7 @@
    "time": "11:00",
    "home": "Cagliari",
    "away": "Venezia",
-   "score": null,
+   "score": "0-0",
    "meta": "hora UTC−3 · últimos partidos: CAG 5G 2E 3P · VEN 2G 1E 7P",
    "picks": [
     {
@@ -572,8 +572,8 @@
      "prob": 71,
      "conf": "alta",
      "why": "Cagliari: 0,7 goles a favor y 0,7 en contra; Venezia: 1,6 y 1,9; el mercado da 33 % a Cagliari; cara a cara: empatados 2-2-1",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "0-0",
      "top": true
     },
     {
@@ -581,8 +581,8 @@
      "prob": 71,
      "conf": "alta",
      "why": "Se esperan 2,6 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "3 tarjetas",
      "top": false
     },
     {
@@ -590,8 +590,8 @@
      "prob": 61,
      "conf": "media",
      "why": "Se esperan 8,6 córners: Cagliari 4,2 y Venezia 4,4",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "12 córners",
      "top": false
     }
    ]
@@ -602,7 +602,7 @@
    "time": "14:00",
    "home": "Lecce",
    "away": "Sassuolo",
-   "score": null,
+   "score": "0-1",
    "meta": "hora UTC−3 · últimos partidos: LEC 4G 0E 6P · SAS 3G 3E 4P",
    "picks": [
     {
@@ -610,8 +610,8 @@
      "prob": 69,
      "conf": "alta",
      "why": "Lecce: 0,9 goles a favor y 1,5 en contra; Sassuolo: 1,9 y 1,7; el mercado da 36 % a Sassuolo; cara a cara: LEC domina 2-1-2",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "0-1",
      "top": false
     },
     {
@@ -619,8 +619,8 @@
      "prob": 66,
      "conf": "alta",
      "why": "Se esperan 3,0 tarjetas entre los dos",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "6 tarjetas",
      "top": false
     },
     {
@@ -628,8 +628,8 @@
      "prob": 65,
      "conf": "alta",
      "why": "Se esperan 9,2 córners: Lecce 4,9 y Sassuolo 4,4",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "9 córners",
      "top": false
     },
     {
@@ -637,8 +637,8 @@
      "prob": 57,
      "conf": "media",
      "why": "Goles esperados: Lecce 1,4, Sassuolo 1,5",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "0-1",
      "top": false
     },
     {
@@ -646,8 +646,8 @@
      "prob": 55,
      "conf": "media",
      "why": "Se esperan 2,9 goles; más de 2,5 en 5 de 10 de Lecce y 8 de 10 de Sassuolo",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "1 goles",
      "top": false
     }
    ]
