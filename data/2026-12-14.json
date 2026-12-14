@@ -1,0 +1,609 @@
+{
+ "date": "2026-12-14",
+ "title": "English Premier League, LALIGA 2, LALIGA, Serie A y más",
+ "note": "Goles con un modelo de Poisson sobre los últimos 10 partidos (los recientes pesan más), mezclado con las cuotas del mercado; córners y tarjetas con los últimos 6 que tienen estadísticas. Cada probabilidad se corrige con el historial de aciertos de ese mercado. Sin datos de árbitros.",
+ "matches": [
+  {
+   "comp": "English Premier League",
+   "id": "401879205",
+   "time": "17:00",
+   "home": "Hull City",
+   "away": "Tottenham Hotspur",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: HUL 2G 5E 3P · TOT 4G 4E 2P",
+   "picks": [
+    {
+     "market": "Tottenham Hotspur o empate",
+     "prob": 78,
+     "conf": "alta",
+     "why": "Hull City: 0,8 goles a favor y 0,9 en contra; Tottenham Hotspur: 1,5 y 0,8; el mercado da 52 % a Tottenham Hotspur; cara a cara: TOT domina 4-0-1",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 73,
+     "conf": "alta",
+     "why": "Se esperan 2,3 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Menos de 9.5 córners",
+     "prob": 59,
+     "conf": "media",
+     "why": "Se esperan 7,9 córners: Hull City 3,4 y Tottenham Hotspur 4,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 2.5 goles",
+     "prob": 55,
+     "conf": "media",
+     "why": "Se esperan 2,3 goles; más de 2,5 en 3 de 10 de Hull City y 4 de 10 de Tottenham Hotspur",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "LALIGA 2",
+   "id": "401882289",
+   "time": "16:30",
+   "home": "Eldense",
+   "away": "FC Andorra",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: ELD 3G 2E 5P · AND 3G 0E 7P",
+   "picks": [
+    {
+     "market": "Eldense o empate",
+     "prob": 71,
+     "conf": "alta",
+     "why": "Eldense: 0,8 goles a favor y 1,3 en contra; FC Andorra: 1,4 y 2,0; el mercado da 36 % a Eldense; cara a cara: empatados 1-1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 7.5 córners",
+     "prob": 69,
+     "conf": "alta",
+     "why": "Se esperan 9,7 córners: Eldense 4,7 y FC Andorra 5,0",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 5.5 tarjetas",
+     "prob": 58,
+     "conf": "media",
+     "why": "Se esperan 4,4 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "LALIGA",
+   "id": "401882772",
+   "time": "17:00",
+   "home": "Espanyol",
+   "away": "Celta Vigo",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: ESP 2G 2E 6P · CEL 1G 6E 3P",
+   "picks": [
+    {
+     "market": "Más de 3.5 tarjetas",
+     "prob": 73,
+     "conf": "alta",
+     "why": "Se esperan 5,5 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Espanyol o empate",
+     "prob": 71,
+     "conf": "alta",
+     "why": "Espanyol: 1,3 goles a favor y 1,6 en contra; Celta Vigo: 0,8 y 0,9; el mercado da 37 % a Espanyol; cara a cara: ESP domina 3-1-1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 8.5 córners",
+     "prob": 57,
+     "conf": "media",
+     "why": "Se esperan 7,2 córners: Espanyol 3,1 y Celta Vigo 4,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Serie A",
+   "id": "401875032",
+   "time": "14:30",
+   "home": "Atalanta",
+   "away": "Genoa",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: ATA 5G 1E 4P · GEN 3G 1E 6P",
+   "picks": [
+    {
+     "market": "Atalanta o empate",
+     "prob": 80,
+     "conf": "alta",
+     "why": "Atalanta: 1,2 goles a favor y 0,8 en contra; Genoa: 1,0 y 1,5; el mercado da 52 % a Atalanta; cara a cara: ATA domina 4-0-1",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 70,
+     "conf": "alta",
+     "why": "Se esperan 2,6 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 10.5 córners",
+     "prob": 60,
+     "conf": "media",
+     "why": "Se esperan 8,7 córners: Atalanta 4,2 y Genoa 4,6",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Serie A",
+   "id": "401874783",
+   "time": "16:45",
+   "home": "Juventus",
+   "away": "Monza",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: JUV 6G 2E 2P · MON 4G 2E 4P",
+   "picks": [
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 73,
+     "conf": "alta",
+     "why": "Se esperan 2,3 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Gana Juventus",
+     "prob": 64,
+     "conf": "media",
+     "why": "Juventus: 1,2 goles a favor y 0,4 en contra; Monza: 2,0 y 1,7; el mercado da 67 % a Juventus; cara a cara: JUV domina 4-1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 10.5 córners",
+     "prob": 62,
+     "conf": "media",
+     "why": "Se esperan 8,5 córners: Juventus 4,0 y Monza 4,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 55,
+     "conf": "media",
+     "why": "Goles esperados: Juventus 1,6, Monza 1,2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Indian Football League",
+   "id": "401930673",
+   "time": "06:30",
+   "home": "Rajasthan United FC",
+   "away": "Bengaluru United FC",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: RAJ 2G 1E 5P · BEN 2G 3E 1P",
+   "picks": [
+    {
+     "market": "Rajasthan United FC o empate",
+     "prob": 59,
+     "conf": "media",
+     "why": "Rajasthan United FC: 0,9 goles a favor y 1,3 en contra; Bengaluru United FC: 1,8 y 1,7; sin cuotas del mercado",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 56,
+     "conf": "media",
+     "why": "Goles esperados: Rajasthan United FC 1,4, Bengaluru United FC 1,4",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Indian Super League",
+   "id": "401925388",
+   "time": "11:00",
+   "home": "Kerala Blasters FC",
+   "away": "Punjab FC",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: KER 3G 3E 1P · PFC 3G 2E 2P",
+   "picks": [
+    {
+     "market": "Kerala Blasters FC o empate",
+     "prob": 72,
+     "conf": "alta",
+     "why": "Kerala Blasters FC: 1,5 goles a favor y 1,2 en contra; Punjab FC: 1,4 y 1,4; el mercado da 38 % a Kerala Blasters FC; cara a cara: PFC domina 3-2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 65,
+     "conf": "alta",
+     "why": "Se esperan 3,1 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 8.5 córners",
+     "prob": 62,
+     "conf": "media",
+     "why": "Se esperan 9,9 córners: Kerala Blasters FC 4,6 y Punjab FC 5,4",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Turkish Super Lig",
+   "id": "401888228",
+   "time": "14:00",
+   "home": "Gaziantep FK",
+   "away": "Besiktas",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: GAZ 2G 2E 6P · BES 7G 1E 2P",
+   "picks": [
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 65,
+     "conf": "alta",
+     "why": "Se esperan 3,1 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Gana Besiktas",
+     "prob": 62,
+     "conf": "media",
+     "why": "Gaziantep FK: 1,0 goles a favor y 1,5 en contra; Besiktas: 1,3 y 0,6; el mercado da 62 % a Besiktas; cara a cara: GAZ domina 2-1-2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 9.5 córners",
+     "prob": 61,
+     "conf": "media",
+     "why": "Se esperan 7,7 córners: Gaziantep FK 3,6 y Besiktas 4,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Greek Super League",
+   "id": "401896711",
+   "time": "14:00",
+   "home": "Kifisia",
+   "away": "OFI Crete",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: KIF 3G 3E 4P · OFI 6G 1E 3P",
+   "picks": [
+    {
+     "market": "Kifisia saca más córners",
+     "prob": 72,
+     "conf": "alta",
+     "why": "Se esperan 6,8 córners: Kifisia 4,8 y OFI Crete 1,9",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Kifisia o empate",
+     "prob": 69,
+     "conf": "alta",
+     "why": "Kifisia: 1,3 goles a favor y 1,6 en contra; OFI Crete: 1,8 y 0,6; el mercado da 47 % a Kifisia; cara a cara: KIF domina 2-1-2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 8.5 córners",
+     "prob": 61,
+     "conf": "media",
+     "why": "Se esperan 6,8 córners: Kifisia 4,8 y OFI Crete 1,9",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 5.5 tarjetas",
+     "prob": 58,
+     "conf": "media",
+     "why": "Se esperan 4,4 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Keuken Kampioen Divisie",
+   "id": "401875828",
+   "time": "16:00",
+   "home": "FC Emmen",
+   "away": "Helmond Sport",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: EMM 6G 1E 3P · HEL 2G 3E 5P",
+   "picks": [
+    {
+     "market": "FC Emmen o empate",
+     "prob": 75,
+     "conf": "alta",
+     "why": "FC Emmen: 2,4 goles a favor y 1,9 en contra; Helmond Sport: 1,6 y 1,8; el mercado da 49 % a FC Emmen; cara a cara: EMM domina 3-1-1",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Más de 3.5 tarjetas",
+     "prob": 72,
+     "conf": "alta",
+     "why": "Se esperan 5,4 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 7.5 córners",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Se esperan 9,6 córners: FC Emmen 5,9 y Helmond Sport 3,6",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 67,
+     "conf": "alta",
+     "why": "Se esperan 3,7 goles; más de 2,5 en 7 de 10 de FC Emmen y 7 de 10 de Helmond Sport",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 66,
+     "conf": "alta",
+     "why": "Goles esperados: FC Emmen 2,1, Helmond Sport 1,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "FC Emmen saca más córners",
+     "prob": 64,
+     "conf": "media",
+     "why": "Se esperan 9,6 córners: FC Emmen 5,9 y Helmond Sport 3,6",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Keuken Kampioen Divisie",
+   "id": "401876062",
+   "time": "16:00",
+   "home": "FC Volendam",
+   "away": "FC Eindhoven",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: VOL 4G 1E 5P · EIN 3G 2E 5P",
+   "picks": [
+    {
+     "market": "FC Volendam o empate",
+     "prob": 78,
+     "conf": "alta",
+     "why": "FC Volendam: 2,2 goles a favor y 2,1 en contra; FC Eindhoven: 1,3 y 2,2; el mercado da 54 % a FC Volendam; cara a cara: VOL domina 2-1-2",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 78,
+     "conf": "alta",
+     "why": "Se esperan 1,5 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 69,
+     "conf": "alta",
+     "why": "Se esperan 3,9 goles; más de 2,5 en 8 de 10 de FC Volendam y 8 de 10 de FC Eindhoven",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 66,
+     "conf": "alta",
+     "why": "Goles esperados: FC Volendam 2,3, FC Eindhoven 1,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 8.5 córners",
+     "prob": 62,
+     "conf": "media",
+     "why": "Se esperan 10,0 córners: FC Volendam 4,9 y FC Eindhoven 5,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Ligue 2",
+   "id": "401876665",
+   "time": "16:45",
+   "home": "Sochaux",
+   "away": "Montpellier",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: SOC 3G 5E 2P · MON 6G 3E 1P",
+   "picks": [
+    {
+     "market": "Montpellier o empate",
+     "prob": 77,
+     "conf": "alta",
+     "why": "Sochaux: 0,7 goles a favor y 1,0 en contra; Montpellier: 1,1 y 0,5; el mercado da 47 % a Montpellier; cara a cara: MON domina 3-2",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Montpellier saca más córners",
+     "prob": 70,
+     "conf": "alta",
+     "why": "Se esperan 9,4 córners: Sochaux 3,1 y Montpellier 6,3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 7.5 córners",
+     "prob": 66,
+     "conf": "alta",
+     "why": "Se esperan 9,4 córners: Sochaux 3,1 y Montpellier 6,3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 2.5 goles",
+     "prob": 59,
+     "conf": "media",
+     "why": "Se esperan 2,1 goles; más de 2,5 en 3 de 10 de Sochaux y 2 de 10 de Montpellier",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 57,
+     "conf": "media",
+     "why": "Se esperan 3,6 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Liga Portugal",
+   "id": "401885368",
+   "time": "17:15",
+   "home": "Benfica",
+   "away": "Braga",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: SLB 7G 2E 1P · SCB 6G 3E 1P",
+   "picks": [
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 73,
+     "conf": "alta",
+     "why": "Se esperan 2,3 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Benfica saca más córners",
+     "prob": 70,
+     "conf": "alta",
+     "why": "Se esperan 5,9 córners: Benfica 4,2 y Braga 1,7",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 8.5 córners",
+     "prob": 69,
+     "conf": "alta",
+     "why": "Se esperan 5,9 córners: Benfica 4,2 y Braga 1,7",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Gana Benfica",
+     "prob": 66,
+     "conf": "alta",
+     "why": "Benfica: 3,3 goles a favor y 1,0 en contra; Braga: 1,5 y 0,4; el mercado da 65 % a Benfica; cara a cara: empatados 1-1-3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 61,
+     "conf": "media",
+     "why": "Se esperan 3,2 goles; más de 2,5 en 9 de 10 de Benfica y 4 de 10 de Braga",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 59,
+     "conf": "media",
+     "why": "Goles esperados: Benfica 2,1, Braga 1,2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  }
+ ]
+}
