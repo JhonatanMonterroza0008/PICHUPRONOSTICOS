@@ -1,0 +1,237 @@
+{
+ "date": "2026-12-15",
+ "sport": "nba",
+ "title": "NBA, 2 partidos",
+ "note": "Jugadores: líneas reales de una casa de apuestas (DraftKings, vía ESPN; en Rushbet suelen ser iguales o variar medio punto), mezclando sus últimos 10 partidos con la cuota. Si un partido aún no tiene líneas, el umbral es propio. Hándicap, total y cuotas: líneas de una casa de apuestas tomadas el día del partido. Cada probabilidad se corrige con el historial de aciertos de ese mercado.",
+ "matches": [
+  {
+   "comp": "NBA",
+   "id": "401910115",
+   "time": "22:00",
+   "home": "Cleveland Cavaliers",
+   "away": "San Antonio Spurs",
+   "score": null,
+   "meta": "hora UTC−3 · CLE 10-15 · SA 21-5 · Bajas: Nae'Qwan Tomlin, Luke Kornet, Jayden Quaintance, De'Aaron Fox, Keldon Johnson",
+   "picks": [
+    {
+     "market": "Gana Spurs",
+     "prob": 64,
+     "conf": "media",
+     "why": "67 % según el modelo de ESPN",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Sam Merrill menos de 7.5 puntos (cuota 1.80)",
+     "prob": 59,
+     "conf": "media",
+     "why": "Línea de la casa 7,5; llegó a 8 en 3 de sus últimos 10; promedia 8,2; el mercado da 48 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Victor Wembanyama 33+ puntos (cuota 1.86)",
+     "prob": 56,
+     "conf": "media",
+     "why": "Línea de la casa 32,5; llegó a 33 en 7 de sus últimos 10; promedia 37,6; el mercado da 51 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Devin Vassell 12+ puntos (cuota 1.88)",
+     "prob": 55,
+     "conf": "media",
+     "why": "Línea de la casa 11,5; llegó a 12 en 7 de sus últimos 10; promedia 12,9; el mercado da 50 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Devin Vassell menos de 3.5 asistencias (cuota 1.58)",
+     "prob": 67,
+     "conf": "alta",
+     "why": "Línea de la casa 3,5; llegó a 4 en 2 de sus últimos 10; promedia 3,2; el mercado da 41 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Victor Wembanyama menos de 3.5 asistencias (cuota 1.72)",
+     "prob": 65,
+     "conf": "alta",
+     "why": "Línea de la casa 3,5; llegó a 4 en 2 de sus últimos 10; promedia 2,9; el mercado da 46 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Donovan Mitchell menos de 4.5 asistencias (cuota 1.78)",
+     "prob": 60,
+     "conf": "media",
+     "why": "Línea de la casa 4,5; llegó a 5 en 3 de sus últimos 10; promedia 4,6; el mercado da 48 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Stephon Castle 2+ triples (cuota 1.59)",
+     "prob": 67,
+     "conf": "alta",
+     "why": "Línea de la casa 1,5; llegó a 2 en 9 de sus últimos 10; promedia 3,2; el mercado da 59 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Donovan Mitchell menos de 2.5 triples (cuota 1.64)",
+     "prob": 66,
+     "conf": "alta",
+     "why": "Línea de la casa 2,5; llegó a 3 en 2 de sus últimos 10; promedia 2,3; el mercado da 43 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Julian Champagnie menos de 2.5 triples (cuota 1.75)",
+     "prob": 64,
+     "conf": "media",
+     "why": "Línea de la casa 2,5; llegó a 3 en 2 de sus últimos 10; promedia 2,2; el mercado da 47 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Peyton Watson 4+ rebotes (cuota 1.60)",
+     "prob": 65,
+     "conf": "alta",
+     "why": "Línea de la casa 3,5; llegó a 4 en 8 de sus últimos 10; promedia 4,3; el mercado da 58 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Julian Champagnie menos de 5.5 rebotes (cuota 1.70)",
+     "prob": 61,
+     "conf": "media",
+     "why": "Línea de la casa 5,5; llegó a 6 en 3 de sus últimos 10; promedia 5,3; el mercado da 45 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Evan Mobley menos de 7.5 rebotes (cuota 1.90)",
+     "prob": 58,
+     "conf": "media",
+     "why": "Línea de la casa 7,5; llegó a 8 en 3 de sus últimos 10; promedia 6,4; el mercado da 51 % a más",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "NBA",
+   "id": "401910116",
+   "time": "01:00",
+   "home": "Portland Trail Blazers",
+   "away": "Denver Nuggets",
+   "score": null,
+   "meta": "hora UTC−3 · POR 15-10 · DEN 13-10 · Bajas: Jrue Holiday, Damian Lillard, Vit Krejci, Shaedon Sharpe, Spencer Jones",
+   "picks": [
+    {
+     "market": "Gana Trail Blazers (cuota 2.05)",
+     "prob": 49,
+     "conf": "baja",
+     "why": "58 % según el modelo de ESPN y 47 % según las cuotas",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Nikola Jokic 15+ puntos",
+     "prob": 88,
+     "conf": "alta",
+     "why": "Lo logró en 10 de sus últimos 10; promedia 23,5",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Ja Morant 10+ puntos",
+     "prob": 88,
+     "conf": "alta",
+     "why": "Lo logró en 10 de sus últimos 10; promedia 17,1",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Jamal Murray 15+ puntos",
+     "prob": 80,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 25,6",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Nikola Jokic 4+ asistencias",
+     "prob": 88,
+     "conf": "alta",
+     "why": "Lo logró en 10 de sus últimos 10; promedia 8,9",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Deni Avdija 4+ asistencias",
+     "prob": 82,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 6,3",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Cameron Johnson 2+ triples",
+     "prob": 71,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 2,4",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Deni Avdija 6+ rebotes",
+     "prob": 81,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 8,7",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Donovan Clingan 10+ rebotes",
+     "prob": 73,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 11,9",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Nikola Jokic 6+ rebotes",
+     "prob": 73,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 10,6",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    }
+   ]
+  }
+ ]
+}

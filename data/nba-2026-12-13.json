@@ -542,7 +542,7 @@
    "time": "23:00",
    "home": "Sacramento Kings",
    "away": "New Orleans Pelicans",
-   "score": null,
+   "score": "110-122",
    "meta": "hora UTC−3 · SAC 3-20 · NO 7-18 · Bajas: Ben Simmons, Karlo Matkovic, Bennedict Mathurin",
    "picks": [
     {
@@ -550,8 +550,8 @@
      "prob": 56,
      "conf": "media",
      "why": "59 % según el modelo de ESPN y 60 % según las cuotas",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "110-122",
      "top": false
     },
     {
@@ -559,8 +559,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 18,4",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "20 puntos",
      "top": true
     },
     {
@@ -568,8 +568,8 @@
      "prob": 81,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 18,5",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "28 puntos",
      "top": false
     },
     {
@@ -577,8 +577,8 @@
      "prob": 81,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 15,3",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "4 puntos",
      "top": false
     },
     {
@@ -586,8 +586,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 6,7",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "5 asistencias",
      "top": true
     },
     {
@@ -595,8 +595,8 @@
      "prob": 73,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 5,4",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "4 asistencias",
      "top": false
     },
     {
@@ -604,8 +604,8 @@
      "prob": 79,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 2,7",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "7 triples",
      "top": false
     },
     {
@@ -613,8 +613,8 @@
      "prob": 71,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 3,3",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "3 triples",
      "top": false
     },
     {
@@ -622,8 +622,8 @@
      "prob": 71,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 2,7",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "3 triples",
      "top": false
     },
     {
@@ -631,8 +631,8 @@
      "prob": 82,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 13,1",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "7 rebotes",
      "top": false
     }
    ]
