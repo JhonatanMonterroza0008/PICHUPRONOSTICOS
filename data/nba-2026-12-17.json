@@ -1,0 +1,320 @@
+{
+ "date": "2026-12-17",
+ "sport": "nba",
+ "title": "NBA, 3 partidos",
+ "note": "Jugadores: líneas reales de una casa de apuestas (DraftKings, vía ESPN; en Rushbet suelen ser iguales o variar medio punto), mezclando sus últimos 10 partidos con la cuota. Si un partido aún no tiene líneas, el umbral es propio. Hándicap, total y cuotas: líneas de una casa de apuestas tomadas el día del partido. Cada probabilidad se corrige con el historial de aciertos de ese mercado.",
+ "matches": [
+  {
+   "comp": "NBA",
+   "id": "401910130",
+   "time": "21:00",
+   "home": "Indiana Pacers",
+   "away": "Portland Trail Blazers",
+   "score": null,
+   "meta": "hora UTC−3 · IND 11-15 · POR 15-11 · Bajas: Johnny Furphy, Quenton Jackson, Ben Sheppard, Yang Hansen, Jrue Holiday, Damian Lillard",
+   "picks": [
+    {
+     "market": "Gana Trail Blazers",
+     "prob": 50,
+     "conf": "media",
+     "why": "54 % según el modelo de ESPN",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Pascal Siakam 10+ puntos",
+     "prob": 88,
+     "conf": "alta",
+     "why": "Lo logró en 10 de sus últimos 10; promedia 20,7",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Ja Morant 10+ puntos",
+     "prob": 88,
+     "conf": "alta",
+     "why": "Lo logró en 10 de sus últimos 10; promedia 17,8",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Deni Avdija 20+ puntos",
+     "prob": 81,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 24,4",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Andrew Nembhard 4+ asistencias",
+     "prob": 82,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 6,9",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Deni Avdija 4+ asistencias",
+     "prob": 82,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 6,4",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Tyrese Haliburton 6+ asistencias",
+     "prob": 71,
+     "conf": "alta",
+     "why": "Lo logró en 7 de sus últimos 8; promedia 7,9 · en duda por lesión",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Tyrese Haliburton 2+ triples",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Lo logró en 7 de sus últimos 8; promedia 2,8 · en duda por lesión",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Donovan Clingan 8+ rebotes",
+     "prob": 81,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 11,4",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ivica Zubac 10+ rebotes",
+     "prob": 72,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 12,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Deni Avdija 6+ rebotes",
+     "prob": 72,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 8,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "NBA",
+   "id": "401910131",
+   "time": "21:00",
+   "home": "Philadelphia 76ers",
+   "away": "Dallas Mavericks",
+   "score": null,
+   "meta": "hora UTC−3 · PHI 18-9 · DAL 15-10 · Bajas: Jaylen Brown, Dean Wade, Ariel Hukporti, P.J. Washington, Tobi Lawal, Jett Howard",
+   "picks": [
+    {
+     "market": "Gana 76ers (cuota 1.36)",
+     "prob": 65,
+     "conf": "alta",
+     "why": "66 % según el modelo de ESPN y 71 % según las cuotas",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Hándicap Mavericks +7.5 (cuota 1.91)",
+     "prob": 61,
+     "conf": "media",
+     "why": "Diferencia esperada: 76ers -3,9 con los últimos 10 y 10 partidos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Joel Embiid 10+ puntos",
+     "prob": 88,
+     "conf": "alta",
+     "why": "Lo logró en 10 de sus últimos 10; promedia 21,5",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Cooper Flagg 20+ puntos",
+     "prob": 81,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 28,6",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Tyrese Maxey 15+ puntos",
+     "prob": 81,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 21,6",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Kyrie Irving 4+ asistencias",
+     "prob": 88,
+     "conf": "alta",
+     "why": "Lo logró en 10 de sus últimos 10; promedia 5,6",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "LeBron James 4+ asistencias",
+     "prob": 82,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 5,9",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "VJ Edgecombe 4+ asistencias",
+     "prob": 82,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 5,5",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Cooper Flagg 6+ rebotes",
+     "prob": 81,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 6,6",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Joel Embiid 6+ rebotes",
+     "prob": 72,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 8,9",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Daniel Gafford 6+ rebotes",
+     "prob": 72,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 7,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "NBA",
+   "id": "401910132",
+   "time": "23:00",
+   "home": "Denver Nuggets",
+   "away": "Atlanta Hawks",
+   "score": null,
+   "meta": "hora UTC−3 · DEN 14-10 · ATL 15-10 · Bajas: Spencer Jones, Mouhamed Gueye, CJ McCollum, Jalen Johnson, Asa Newell, Henri Veesaar",
+   "picks": [
+    {
+     "market": "Gana Nuggets (cuota 1.44)",
+     "prob": 58,
+     "conf": "media",
+     "why": "57 % según el modelo de ESPN y 67 % según las cuotas",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Nikola Jokic 15+ puntos",
+     "prob": 88,
+     "conf": "alta",
+     "why": "Lo logró en 10 de sus últimos 10; promedia 23,9",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Jamal Murray 15+ puntos",
+     "prob": 81,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 25,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Nickeil Alexander-Walker 15+ puntos",
+     "prob": 81,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 18,9",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Nikola Jokic 4+ asistencias",
+     "prob": 88,
+     "conf": "alta",
+     "why": "Lo logró en 10 de sus últimos 10; promedia 8,4",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Dyson Daniels 4+ asistencias",
+     "prob": 74,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 6,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Aaron Wiggins 2+ triples",
+     "prob": 79,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 2,8",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Nickeil Alexander-Walker 2+ triples",
+     "prob": 71,
+     "conf": "alta",
+     "why": "Lo logró en 8 de sus últimos 10; promedia 2,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Dyson Daniels 6+ rebotes",
+     "prob": 81,
+     "conf": "alta",
+     "why": "Lo logró en 9 de sus últimos 10; promedia 9,2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  }
+ ]
+}

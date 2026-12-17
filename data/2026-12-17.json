@@ -1,0 +1,719 @@
+{
+ "date": "2026-12-17",
+ "title": "UEFA Conference League, Copa del Rey",
+ "note": "Goles con un modelo de Poisson sobre los últimos 10 partidos (los recientes pesan más), mezclado con las cuotas del mercado; córners y tarjetas con los últimos 6 que tienen estadísticas. Cada probabilidad se corrige con el historial de aciertos de ese mercado. Sin datos de árbitros.",
+ "matches": [
+  {
+   "comp": "UEFA Conference League",
+   "id": "401915627",
+   "time": "17:00",
+   "home": "AS Monaco",
+   "away": "Lincoln Red Imps",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: MON 8G 1E 1P · LRI 2G 3E 5P",
+   "picks": [
+    {
+     "market": "Gana AS Monaco",
+     "prob": 80,
+     "conf": "alta",
+     "why": "AS Monaco: 1,9 goles a favor y 1,0 en contra; Lincoln Red Imps: 1,1 y 1,4; el mercado da 91 % a AS Monaco",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Menos de 8.5 córners",
+     "prob": 76,
+     "conf": "alta",
+     "why": "Se esperan 4,2 córners: AS Monaco 2,1 y Lincoln Red Imps 2,1",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 66,
+     "conf": "alta",
+     "why": "Se esperan 3,6 goles; más de 2,5 en 5 de 10 de AS Monaco y 5 de 10 de Lincoln Red Imps",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 62,
+     "conf": "media",
+     "why": "Goles esperados: AS Monaco 2,3, Lincoln Red Imps 1,3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 5.5 tarjetas",
+     "prob": 62,
+     "conf": "media",
+     "why": "Se esperan 4,1 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "UEFA Conference League",
+   "id": "401915623",
+   "time": "17:00",
+   "home": "Borac Banja Luka",
+   "away": "Riga FC",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: BBL 4G 3E 3P · RIG 6G 3E 1P",
+   "picks": [
+    {
+     "market": "Menos de 8.5 córners",
+     "prob": 78,
+     "conf": "alta",
+     "why": "Se esperan 1,4 córners: Borac Banja Luka 0,2 y Riga FC 1,2",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Borac Banja Luka o empate",
+     "prob": 72,
+     "conf": "alta",
+     "why": "Borac Banja Luka: 1,6 goles a favor y 1,6 en contra; Riga FC: 1,9 y 1,4; el mercado da 50 % a Borac Banja Luka",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 3.5 tarjetas",
+     "prob": 72,
+     "conf": "alta",
+     "why": "Se esperan 5,4 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 61,
+     "conf": "media",
+     "why": "Goles esperados: Borac Banja Luka 1,6, Riga FC 1,6",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 60,
+     "conf": "media",
+     "why": "Se esperan 3,2 goles; más de 2,5 en 7 de 10 de Borac Banja Luka y 5 de 10 de Riga FC",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "UEFA Conference League",
+   "id": "401915614",
+   "time": "17:00",
+   "home": "Braga",
+   "away": "Egnatia",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: SCB 6G 3E 1P · EGN 2G 6E 2P",
+   "picks": [
+    {
+     "market": "Menos de 8.5 córners",
+     "prob": 78,
+     "conf": "alta",
+     "why": "Se esperan 1,0 córners: Braga 0,4 y Egnatia 0,5",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Gana Braga",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Braga: 1,5 goles a favor y 0,4 en contra; Egnatia: 2,4 y 1,6; el mercado da 77 % a Braga",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 60,
+     "conf": "media",
+     "why": "Goles esperados: Braga 1,8, Egnatia 1,4",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 5.5 tarjetas",
+     "prob": 60,
+     "conf": "media",
+     "why": "Se esperan 4,3 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 59,
+     "conf": "media",
+     "why": "Se esperan 3,1 goles; más de 2,5 en 4 de 10 de Braga y 6 de 10 de Egnatia",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "UEFA Conference League",
+   "id": "401915615",
+   "time": "17:00",
+   "home": "CSKA Sofia",
+   "away": "FC Thun",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: CSKA 3G 3E 4P · THUN 3G 2E 5P",
+   "picks": [
+    {
+     "market": "CSKA Sofia o empate",
+     "prob": 79,
+     "conf": "alta",
+     "why": "CSKA Sofia: 1,3 goles a favor y 1,3 en contra; FC Thun: 1,6 y 2,0; el mercado da 57 % a CSKA Sofia",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Más de 3.5 tarjetas",
+     "prob": 73,
+     "conf": "alta",
+     "why": "Se esperan 5,5 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 8.5 córners",
+     "prob": 71,
+     "conf": "alta",
+     "why": "Se esperan 5,4 córners: CSKA Sofia 3,0 y FC Thun 2,4",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 60,
+     "conf": "media",
+     "why": "Se esperan 3,2 goles; más de 2,5 en 7 de 10 de CSKA Sofia y 6 de 10 de FC Thun",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 60,
+     "conf": "media",
+     "why": "Goles esperados: CSKA Sofia 1,8, FC Thun 1,4",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "UEFA Conference League",
+   "id": "401915625",
+   "time": "17:00",
+   "home": "FC Lugano",
+   "away": "Sint-Truidense",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: LUG 7G 2E 1P · STVV 3G 2E 5P",
+   "picks": [
+    {
+     "market": "FC Lugano o empate",
+     "prob": 77,
+     "conf": "alta",
+     "why": "FC Lugano: 2,4 goles a favor y 1,0 en contra; Sint-Truidense: 1,8 y 1,9; el mercado da 44 % a FC Lugano",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 64,
+     "conf": "media",
+     "why": "Se esperan 3,5 goles; más de 2,5 en 7 de 10 de FC Lugano y 6 de 10 de Sint-Truidense",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 7.5 córners",
+     "prob": 64,
+     "conf": "media",
+     "why": "Se esperan 9,1 córners: FC Lugano 5,2 y Sint-Truidense 3,9",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 62,
+     "conf": "media",
+     "why": "Goles esperados: FC Lugano 2,2, Sint-Truidense 1,3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 60,
+     "conf": "media",
+     "why": "Se esperan 3,4 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "UEFA Conference League",
+   "id": "401915624",
+   "time": "17:00",
+   "home": "FC Twente",
+   "away": "Kairat Almaty",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: TWE 4G 3E 3P · KAI 3G 1E 6P",
+   "picks": [
+    {
+     "market": "Gana FC Twente",
+     "prob": 76,
+     "conf": "alta",
+     "why": "FC Twente: 2,4 goles a favor y 1,4 en contra; Kairat Almaty: 0,9 y 1,2; el mercado da 82 % a FC Twente",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 70,
+     "conf": "alta",
+     "why": "Se esperan 2,7 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 8.5 córners",
+     "prob": 65,
+     "conf": "alta",
+     "why": "Se esperan 6,2 córners: FC Twente 3,9 y Kairat Almaty 2,4",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 63,
+     "conf": "media",
+     "why": "Se esperan 3,4 goles; más de 2,5 en 8 de 10 de FC Twente y 4 de 10 de Kairat Almaty",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 60,
+     "conf": "media",
+     "why": "Goles esperados: FC Twente 2,2, Kairat Almaty 1,2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "UEFA Conference League",
+   "id": "401915621",
+   "time": "17:00",
+   "home": "Jablonec",
+   "away": "Iberia 1999",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: JABL 5G 2E 3P · IBE 2G 4E 4P",
+   "picks": [
+    {
+     "market": "Menos de 8.5 córners",
+     "prob": 78,
+     "conf": "alta",
+     "why": "Se esperan 0,9 córners: Jablonec 0,5 y Iberia 1999 0,4",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Gana Jablonec",
+     "prob": 66,
+     "conf": "alta",
+     "why": "Jablonec: 1,5 goles a favor y 1,0 en contra; Iberia 1999: 1,2 y 1,7; el mercado da 66 % a Jablonec",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 59,
+     "conf": "media",
+     "why": "Se esperan 3,5 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "UEFA Conference League",
+   "id": "401915618",
+   "time": "17:00",
+   "home": "KAA Gent",
+   "away": "SK Brann",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: GENT 6G 4E 0P · SKBR 4G 1E 5P",
+   "picks": [
+    {
+     "market": "KAA Gent o empate",
+     "prob": 77,
+     "conf": "alta",
+     "why": "KAA Gent: 1,0 goles a favor y 0,4 en contra; SK Brann: 2,2 y 1,7; el mercado da 55 % a KAA Gent",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 65,
+     "conf": "alta",
+     "why": "Se esperan 3,0 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 58,
+     "conf": "media",
+     "why": "Goles esperados: KAA Gent 1,6, SK Brann 1,3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 56,
+     "conf": "media",
+     "why": "Se esperan 3,0 goles; más de 2,5 en 3 de 10 de KAA Gent y 8 de 10 de SK Brann",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "UEFA Conference League",
+   "id": "401915620",
+   "time": "17:00",
+   "home": "Kauno Zalgiris",
+   "away": "SC Freiburg",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: ZAL 3G 2E 5P · SCF 9G 1E 0P",
+   "picks": [
+    {
+     "market": "Gana SC Freiburg",
+     "prob": 76,
+     "conf": "alta",
+     "why": "Kauno Zalgiris: 0,9 goles a favor y 1,8 en contra; SC Freiburg: 3,2 y 0,8; el mercado da 78 % a SC Freiburg",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 8.5 córners",
+     "prob": 73,
+     "conf": "alta",
+     "why": "Se esperan 5,0 córners: Kauno Zalgiris 1,5 y SC Freiburg 3,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "SC Freiburg saca más córners",
+     "prob": 70,
+     "conf": "alta",
+     "why": "Se esperan 5,0 córners: Kauno Zalgiris 1,5 y SC Freiburg 3,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Se esperan 2,8 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 61,
+     "conf": "media",
+     "why": "Se esperan 3,2 goles; más de 2,5 en 6 de 10 de Kauno Zalgiris y 8 de 10 de SC Freiburg",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "UEFA Conference League",
+   "id": "401915617",
+   "time": "17:00",
+   "home": "Pafos",
+   "away": "Heart of Midlothian",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: PAF 2G 3E 5P · HOM 3G 3E 4P",
+   "picks": [
+    {
+     "market": "Pafos o empate",
+     "prob": 73,
+     "conf": "alta",
+     "why": "Pafos: 1,6 goles a favor y 1,7 en contra; Heart of Midlothian: 1,6 y 2,4; el mercado da 41 % a Pafos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Heart of Midlothian saca más córners",
+     "prob": 65,
+     "conf": "alta",
+     "why": "Se esperan 7,5 córners: Pafos 2,8 y Heart of Midlothian 4,7",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 63,
+     "conf": "media",
+     "why": "Se esperan 3,4 goles; más de 2,5 en 5 de 10 de Pafos y 8 de 10 de Heart of Midlothian",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 3.5 tarjetas",
+     "prob": 63,
+     "conf": "media",
+     "why": "Se esperan 4,5 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 62,
+     "conf": "media",
+     "why": "Goles esperados: Pafos 2,0, Heart of Midlothian 1,4",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "UEFA Conference League",
+   "id": "401915616",
+   "time": "17:00",
+   "home": "Panathinaikos",
+   "away": "Brighton & Hove Albion",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: PAO 7G 3E 0P · BHA 7G 2E 1P",
+   "picks": [
+    {
+     "market": "Brighton & Hove Albion o empate",
+     "prob": 75,
+     "conf": "alta",
+     "why": "Panathinaikos: 2,1 goles a favor y 1,1 en contra; Brighton & Hove Albion: 2,7 y 1,0; el mercado da 51 % a Brighton & Hove Albion",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 8.5 córners",
+     "prob": 67,
+     "conf": "alta",
+     "why": "Se esperan 10,5 córners: Panathinaikos 4,6 y Brighton & Hove Albion 5,9",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 63,
+     "conf": "media",
+     "why": "Se esperan 3,2 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 60,
+     "conf": "media",
+     "why": "Goles esperados: Panathinaikos 1,5, Brighton & Hove Albion 1,6",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 59,
+     "conf": "media",
+     "why": "Se esperan 3,1 goles; más de 2,5 en 8 de 10 de Panathinaikos y 7 de 10 de Brighton & Hove Albion",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "UEFA Conference League",
+   "id": "401915622",
+   "time": "17:00",
+   "home": "Red Star Belgrade",
+   "away": "Trabzonspor",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: RSB 4G 1E 5P · TRAB 3G 1E 6P",
+   "picks": [
+    {
+     "market": "Red Star Belgrade o empate",
+     "prob": 76,
+     "conf": "alta",
+     "why": "Red Star Belgrade: 1,9 goles a favor y 1,4 en contra; Trabzonspor: 0,8 y 1,5; el mercado da 42 % a Red Star Belgrade; cara a cara: empatados 1-1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 8.5 córners",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Se esperan 5,9 córners: Red Star Belgrade 3,1 y Trabzonspor 2,8",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 66,
+     "conf": "alta",
+     "why": "Se esperan 3,0 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 56,
+     "conf": "media",
+     "why": "Se esperan 3,0 goles; más de 2,5 en 7 de 10 de Red Star Belgrade y 6 de 10 de Trabzonspor",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 55,
+     "conf": "media",
+     "why": "Goles esperados: Red Star Belgrade 1,9, Trabzonspor 1,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Copa del Rey",
+   "id": "401938068",
+   "time": "15:00",
+   "home": "Cádiz",
+   "away": "Sporting Gijón",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: CAD 1G 4E 5P · RSG 4G 1E 5P",
+   "picks": [
+    {
+     "market": "Cádiz o empate",
+     "prob": 71,
+     "conf": "alta",
+     "why": "Cádiz: 1,0 goles a favor y 1,5 en contra; Sporting Gijón: 1,0 y 1,8; el mercado da 35 % a Cádiz; cara a cara: RSG domina 3-2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 5.5 tarjetas",
+     "prob": 62,
+     "conf": "media",
+     "why": "Se esperan 4,1 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 8.5 córners",
+     "prob": 61,
+     "conf": "media",
+     "why": "Se esperan 6,7 córners: Cádiz 3,8 y Sporting Gijón 2,9",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Copa del Rey",
+   "id": "401938073",
+   "time": "15:00",
+   "home": "FC Andorra",
+   "away": "Tenerife",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: AND 3G 0E 7P · TEN 3G 4E 3P",
+   "picks": [
+    {
+     "market": "FC Andorra o empate",
+     "prob": 72,
+     "conf": "alta",
+     "why": "FC Andorra: 1,4 goles a favor y 2,0 en contra; Tenerife: 1,1 y 1,0; el mercado da 47 % a FC Andorra; cara a cara: empatados 1-1-3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 5.5 tarjetas",
+     "prob": 57,
+     "conf": "media",
+     "why": "Se esperan 4,5 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  }
+ ]
+}
