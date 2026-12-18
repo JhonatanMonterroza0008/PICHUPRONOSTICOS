@@ -10,7 +10,7 @@
    "time": "21:00",
    "home": "Indiana Pacers",
    "away": "Portland Trail Blazers",
-   "score": null,
+   "score": "100-108",
    "meta": "hora UTC−3 · IND 11-15 · POR 15-11 · Bajas: Johnny Furphy, Quenton Jackson, Ben Sheppard, Yang Hansen, Jrue Holiday, Damian Lillard",
    "picks": [
     {
@@ -18,8 +18,8 @@
      "prob": 50,
      "conf": "media",
      "why": "54 % según el modelo de ESPN",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "100-108",
      "top": false
     },
     {
@@ -27,8 +27,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 20,7",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "18 puntos",
      "top": true
     },
     {
@@ -36,8 +36,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 17,8",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "21 puntos",
      "top": true
     },
     {
@@ -45,8 +45,8 @@
      "prob": 81,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 24,4",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "22 puntos",
      "top": false
     },
     {
@@ -54,8 +54,8 @@
      "prob": 82,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 6,9",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "9 asistencias",
      "top": true
     },
     {
@@ -63,8 +63,8 @@
      "prob": 82,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 6,4",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "7 asistencias",
      "top": true
     },
     {
@@ -72,8 +72,8 @@
      "prob": 71,
      "conf": "alta",
      "why": "Lo logró en 7 de sus últimos 8; promedia 7,9 · en duda por lesión",
-     "result": "pending",
-     "fact": null,
+     "result": "void",
+     "fact": "No jugó",
      "top": false
     },
     {
@@ -81,8 +81,8 @@
      "prob": 68,
      "conf": "alta",
      "why": "Lo logró en 7 de sus últimos 8; promedia 2,8 · en duda por lesión",
-     "result": "pending",
-     "fact": null,
+     "result": "void",
+     "fact": "No jugó",
      "top": false
     },
     {
@@ -90,8 +90,8 @@
      "prob": 81,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 11,4",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "9 rebotes",
      "top": false
     },
     {
@@ -99,8 +99,8 @@
      "prob": 72,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 12,5",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "10 rebotes",
      "top": false
     },
     {
@@ -108,8 +108,8 @@
      "prob": 72,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 8,1",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "10 rebotes",
      "top": false
     }
    ]
@@ -120,7 +120,7 @@
    "time": "21:00",
    "home": "Philadelphia 76ers",
    "away": "Dallas Mavericks",
-   "score": null,
+   "score": "111-108",
    "meta": "hora UTC−3 · PHI 18-9 · DAL 15-10 · Bajas: Jaylen Brown, Dean Wade, Ariel Hukporti, P.J. Washington, Tobi Lawal, Jett Howard",
    "picks": [
     {
@@ -128,8 +128,8 @@
      "prob": 65,
      "conf": "alta",
      "why": "66 % según el modelo de ESPN y 71 % según las cuotas",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "111-108",
      "top": false
     },
     {
@@ -137,8 +137,8 @@
      "prob": 61,
      "conf": "media",
      "why": "Diferencia esperada: 76ers -3,9 con los últimos 10 y 10 partidos",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "111-108",
      "top": false
     },
     {
@@ -146,8 +146,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 21,5",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "30 puntos",
      "top": true
     },
     {
@@ -155,8 +155,8 @@
      "prob": 81,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 28,6",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "19 puntos",
      "top": false
     },
     {
@@ -164,8 +164,8 @@
      "prob": 81,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 21,6",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "31 puntos",
      "top": false
     },
     {
@@ -173,8 +173,8 @@
      "prob": 88,
      "conf": "alta",
      "why": "Lo logró en 10 de sus últimos 10; promedia 5,6",
-     "result": "pending",
-     "fact": null,
+     "result": "void",
+     "fact": "No jugó",
      "top": true
     },
     {
@@ -182,8 +182,8 @@
      "prob": 82,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 5,9",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "6 asistencias",
      "top": true
     },
     {
@@ -191,8 +191,8 @@
      "prob": 82,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 5,5",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "4 asistencias",
      "top": true
     },
     {
@@ -200,8 +200,8 @@
      "prob": 81,
      "conf": "alta",
      "why": "Lo logró en 9 de sus últimos 10; promedia 6,6",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "13 rebotes",
      "top": false
     },
     {
@@ -209,8 +209,8 @@
      "prob": 72,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 8,9",
-     "result": "pending",
-     "fact": null,
+     "result": "miss",
+     "fact": "3 rebotes",
      "top": false
     },
     {
@@ -218,8 +218,8 @@
      "prob": 72,
      "conf": "alta",
      "why": "Lo logró en 8 de sus últimos 10; promedia 7,5",
-     "result": "pending",
-     "fact": null,
+     "result": "hit",
+     "fact": "8 rebotes",
      "top": false
     }
    ]

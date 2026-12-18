@@ -1,0 +1,638 @@
+{
+ "date": "2026-12-18",
+ "title": "Serie A, 2. Bundesliga, SPFL Championship, EFL Championship y más",
+ "note": "Goles con un modelo de Poisson sobre los últimos 10 partidos (los recientes pesan más), mezclado con las cuotas del mercado; córners y tarjetas con los últimos 6 que tienen estadísticas. Cada probabilidad se corrige con el historial de aciertos de ese mercado. Sin datos de árbitros.",
+ "matches": [
+  {
+   "comp": "Serie A",
+   "id": "401875016",
+   "time": "14:30",
+   "home": "Frosinone",
+   "away": "Lazio",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: FRO 5G 2E 3P · LAZ 7G 2E 1P",
+   "picks": [
+    {
+     "market": "Lazio o empate",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Frosinone: 1,8 goles a favor y 1,2 en contra; Lazio: 1,6 y 1,0; el mercado da 45 % a Lazio; cara a cara: LAZ domina 5-0",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 8.5 córners",
+     "prob": 63,
+     "conf": "media",
+     "why": "Se esperan 10,0 córners: Frosinone 4,2 y Lazio 5,9",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 62,
+     "conf": "media",
+     "why": "Goles esperados: Frosinone 1,8, Lazio 1,5",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 61,
+     "conf": "media",
+     "why": "Se esperan 3,3 goles; más de 2,5 en 6 de 10 de Frosinone y 5 de 10 de Lazio",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 5.5 tarjetas",
+     "prob": 60,
+     "conf": "media",
+     "why": "Se esperan 4,3 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Serie A",
+   "id": "401874996",
+   "time": "16:45",
+   "home": "Lecce",
+   "away": "Internazionale",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: LEC 4G 0E 6P · INT 7G 2E 1P",
+   "picks": [
+    {
+     "market": "Gana Internazionale",
+     "prob": 69,
+     "conf": "alta",
+     "why": "Lecce: 0,9 goles a favor y 1,5 en contra; Internazionale: 1,9 y 1,1; el mercado da 73 % a Internazionale; cara a cara: INT domina 5-0",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 67,
+     "conf": "alta",
+     "why": "Se esperan 2,9 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 58,
+     "conf": "media",
+     "why": "Se esperan 3,1 goles; más de 2,5 en 5 de 10 de Lecce y 6 de 10 de Internazionale",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 58,
+     "conf": "media",
+     "why": "Goles esperados: Lecce 1,2, Internazionale 1,8",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "2. Bundesliga",
+   "id": "401885015",
+   "time": "14:30",
+   "home": "1. FC Nürnberg",
+   "away": "VfL Osnabruck",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: FCN 6G 4E 0P · OSN 4G 1E 5P",
+   "picks": [
+    {
+     "market": "1. FC Nürnberg o empate",
+     "prob": 80,
+     "conf": "alta",
+     "why": "1. FC Nürnberg: 2,6 goles a favor y 1,2 en contra; VfL Osnabruck: 2,0 y 2,5; el mercado da 51 % a 1. FC Nürnberg; cara a cara: FCN domina 4-0-1",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Más de 8.5 córners",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Se esperan 10,7 córners: 1. FC Nürnberg 5,9 y VfL Osnabruck 4,7",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 66,
+     "conf": "alta",
+     "why": "Se esperan 3,6 goles; más de 2,5 en 7 de 10 de 1. FC Nürnberg y 8 de 10 de VfL Osnabruck",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 5.5 tarjetas",
+     "prob": 65,
+     "conf": "alta",
+     "why": "Se esperan 3,9 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 62,
+     "conf": "media",
+     "why": "Goles esperados: 1. FC Nürnberg 2,4, VfL Osnabruck 1,3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "2. Bundesliga",
+   "id": "401885012",
+   "time": "14:30",
+   "home": "Energie Cottbus",
+   "away": "Holstein Kiel",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: COT 2G 4E 4P · KSV 2G 5E 3P",
+   "picks": [
+    {
+     "market": "Holstein Kiel o empate",
+     "prob": 71,
+     "conf": "alta",
+     "why": "Energie Cottbus: 1,8 goles a favor y 2,2 en contra; Holstein Kiel: 1,4 y 1,3; el mercado da 50 % a Holstein Kiel",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 3.5 tarjetas",
+     "prob": 69,
+     "conf": "alta",
+     "why": "Se esperan 5,0 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 10.5 córners",
+     "prob": 65,
+     "conf": "alta",
+     "why": "Se esperan 12,4 córners: Energie Cottbus 6,8 y Holstein Kiel 5,7",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 63,
+     "conf": "media",
+     "why": "Goles esperados: Energie Cottbus 1,7, Holstein Kiel 1,6",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 62,
+     "conf": "media",
+     "why": "Se esperan 3,3 goles; más de 2,5 en 7 de 10 de Energie Cottbus y 4 de 10 de Holstein Kiel",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "SPFL Championship",
+   "id": "401878503",
+   "time": "16:30",
+   "home": "Queen's Park",
+   "away": "Raith Rovers",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: QUE 4G 1E 5P · RRFC 6G 3E 1P",
+   "picks": [
+    {
+     "market": "Raith Rovers o empate",
+     "prob": 78,
+     "conf": "alta",
+     "why": "Queen's Park: 1,5 goles a favor y 1,2 en contra; Raith Rovers: 1,5 y 0,6; el mercado da 56 % a Raith Rovers; cara a cara: RRFC domina 5-0",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Menos de 2.5 goles",
+     "prob": 55,
+     "conf": "media",
+     "why": "Se esperan 2,4 goles; más de 2,5 en 5 de 10 de Queen's Park y 3 de 10 de Raith Rovers",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "EFL Championship",
+   "id": "401880078",
+   "time": "17:00",
+   "home": "West Bromwich Albion",
+   "away": "Sheffield United",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: WBA 5G 2E 3P · SHU 4G 3E 3P",
+   "picks": [
+    {
+     "market": "West Bromwich Albion o empate",
+     "prob": 76,
+     "conf": "alta",
+     "why": "West Bromwich Albion: 2,0 goles a favor y 1,3 en contra; Sheffield United: 1,4 y 0,9; el mercado da 47 % a West Bromwich Albion; cara a cara: empatados 1-1-3",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 75,
+     "conf": "alta",
+     "why": "Se esperan 2,1 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Más de 7.5 córners",
+     "prob": 66,
+     "conf": "alta",
+     "why": "Se esperan 9,4 córners: West Bromwich Albion 5,3 y Sheffield United 4,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "EFL League One",
+   "id": "401880057",
+   "time": "16:45",
+   "home": "Cambridge United",
+   "away": "Stevenage",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: CAM 5G 3E 2P · STE 4G 3E 3P",
+   "picks": [
+    {
+     "market": "Cambridge United o empate",
+     "prob": 75,
+     "conf": "alta",
+     "why": "Cambridge United: 1,7 goles a favor y 1,3 en contra; Stevenage: 1,6 y 1,4; el mercado da 45 % a Cambridge United; cara a cara: STE domina 4-1",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 65,
+     "conf": "alta",
+     "why": "Se esperan 3,1 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 7.5 córners",
+     "prob": 64,
+     "conf": "media",
+     "why": "Se esperan 9,1 córners: Cambridge United 4,9 y Stevenage 4,2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 55,
+     "conf": "media",
+     "why": "Goles esperados: Cambridge United 1,5, Stevenage 1,2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "A-League Men",
+   "id": "401892122",
+   "time": "05:40",
+   "home": "Sydney FC",
+   "away": "Perth Glory FC",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: SYD 3G 3E 1P · PER 3G 1E 5P",
+   "picks": [
+    {
+     "market": "Sydney FC o empate",
+     "prob": 79,
+     "conf": "alta",
+     "why": "Sydney FC: 1,4 goles a favor y 0,8 en contra; Perth Glory FC: 1,4 y 1,2; el mercado da 53 % a Sydney FC; cara a cara: SYD domina 3-0-2",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Menos de 5.5 tarjetas",
+     "prob": 65,
+     "conf": "alta",
+     "why": "Se esperan 3,9 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 9.5 córners",
+     "prob": 56,
+     "conf": "media",
+     "why": "Se esperan 8,0 córners: Sydney FC 4,7 y Perth Glory FC 3,2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Saudi Pro League",
+   "id": "401900849",
+   "time": "10:00",
+   "home": "Al Khaleej",
+   "away": "Al Diriyah",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: KHA 1G 6E 3P · DIR 3G 3E 4P",
+   "picks": [
+    {
+     "market": "Al Diriyah o empate",
+     "prob": 70,
+     "conf": "alta",
+     "why": "Al Khaleej: 0,4 goles a favor y 1,3 en contra; Al Diriyah: 0,9 y 1,3; el mercado da 40 % a Al Diriyah",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 61,
+     "conf": "media",
+     "why": "Se esperan 3,3 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 10.5 córners",
+     "prob": 59,
+     "conf": "media",
+     "why": "Se esperan 8,5 córners: Al Khaleej 3,5 y Al Diriyah 4,9",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Saudi Pro League",
+   "id": "401900846",
+   "time": "11:45",
+   "home": "Al Taawoun",
+   "away": "Al Faisaly",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: TAA 1G 4E 5P · ALF 1G 4E 5P",
+   "picks": [
+    {
+     "market": "Al Taawoun o empate",
+     "prob": 77,
+     "conf": "alta",
+     "why": "Al Taawoun: 0,9 goles a favor y 1,3 en contra; Al Faisaly: 1,0 y 2,2; el mercado da 47 % a Al Taawoun",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Al Taawoun saca más córners",
+     "prob": 71,
+     "conf": "alta",
+     "why": "Se esperan 9,2 córners: Al Taawoun 6,1 y Al Faisaly 3,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Se esperan 2,8 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 7.5 córners",
+     "prob": 65,
+     "conf": "alta",
+     "why": "Se esperan 9,2 córners: Al Taawoun 6,1 y Al Faisaly 3,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "CAF Champions League",
+   "id": "401932134",
+   "time": "13:00",
+   "home": "Pyramids FC",
+   "away": "Al Hilal Omdurman",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: PYR 6G 0E 1P · AHO 4G 2E 0P",
+   "picks": [
+    {
+     "market": "Gana Pyramids FC",
+     "prob": 67,
+     "conf": "alta",
+     "why": "Pyramids FC: 2,5 goles a favor y 0,6 en contra; Al Hilal Omdurman: 1,5 y 0,2; el mercado da 72 % a Pyramids FC",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Coupe de France",
+   "id": "401937565",
+   "time": "14:00",
+   "home": "Nice",
+   "away": "Toulouse",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: NICE 2G 4E 4P · TOU 2G 3E 5P",
+   "picks": [
+    {
+     "market": "Nice o empate",
+     "prob": 74,
+     "conf": "alta",
+     "why": "Nice: 0,4 goles a favor y 1,0 en contra; Toulouse: 1,2 y 2,0; el mercado da 44 % a Nice; cara a cara: TOU domina 3-0-2",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 74,
+     "conf": "alta",
+     "why": "Se esperan 2,2 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 9.5 córners",
+     "prob": 55,
+     "conf": "media",
+     "why": "Se esperan 8,1 córners: Nice 4,6 y Toulouse 3,4",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Turkish Super Lig",
+   "id": "401888363",
+   "time": "14:00",
+   "home": "Amed SFK",
+   "away": "Goztepe",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: AMED 7G 2E 1P · GOZ 4G 3E 3P",
+   "picks": [
+    {
+     "market": "Más de 3.5 tarjetas",
+     "prob": 72,
+     "conf": "alta",
+     "why": "Se esperan 5,4 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Amed SFK o empate",
+     "prob": 70,
+     "conf": "alta",
+     "why": "Amed SFK: 2,4 goles a favor y 1,1 en contra; Goztepe: 2,0 y 1,9; sin cuotas del mercado",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 67,
+     "conf": "alta",
+     "why": "Se esperan 3,7 goles; más de 2,5 en 8 de 10 de Amed SFK y 8 de 10 de Goztepe",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 65,
+     "conf": "alta",
+     "why": "Goles esperados: Amed SFK 2,3, Goztepe 1,4",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 10.5 córners",
+     "prob": 58,
+     "conf": "media",
+     "why": "Se esperan 8,6 córners: Amed SFK 4,3 y Goztepe 4,3",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  },
+  {
+   "comp": "Turkish Super Lig",
+   "id": "401888219",
+   "time": "14:00",
+   "home": "Kasimpasa",
+   "away": "Fenerbahce",
+   "score": null,
+   "meta": "hora UTC−3 · últimos partidos: KAS 5G 4E 1P · FEN 7G 2E 1P",
+   "picks": [
+    {
+     "market": "Fenerbahce saca más córners",
+     "prob": 78,
+     "conf": "alta",
+     "why": "Se esperan 9,6 córners: Kasimpasa 2,5 y Fenerbahce 7,1",
+     "result": "pending",
+     "fact": null,
+     "top": true
+    },
+    {
+     "market": "Más de 7.5 córners",
+     "prob": 68,
+     "conf": "alta",
+     "why": "Se esperan 9,6 córners: Kasimpasa 2,5 y Fenerbahce 7,1",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Gana Fenerbahce",
+     "prob": 63,
+     "conf": "media",
+     "why": "Kasimpasa: 1,7 goles a favor y 0,8 en contra; Fenerbahce: 2,5 y 0,5; el mercado da 64 % a Fenerbahce; cara a cara: FEN domina 3-0-2",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Ambos marcan",
+     "prob": 58,
+     "conf": "media",
+     "why": "Goles esperados: Kasimpasa 1,3, Fenerbahce 1,7",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Más de 2.5 goles",
+     "prob": 57,
+     "conf": "media",
+     "why": "Se esperan 3,0 goles; más de 2,5 en 6 de 10 de Kasimpasa y 5 de 10 de Fenerbahce",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    },
+    {
+     "market": "Menos de 4.5 tarjetas",
+     "prob": 55,
+     "conf": "media",
+     "why": "Se esperan 3,7 tarjetas entre los dos",
+     "result": "pending",
+     "fact": null,
+     "top": false
+    }
+   ]
+  }
+ ]
+}
